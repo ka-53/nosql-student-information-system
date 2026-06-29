@@ -1,0 +1,2073 @@
+student_id,first_name,last_name,email,date_of_birth,gender,enrollment_year,department,phone
+1,Eugenia,Caracciolo,leonegioele@example.org,2002-03-04,M,2019,Economics,+39 345181960
+2,Gian,Giannini,zamoranigaetano@example.net,1997-09-30,M,2020,Mathematics,04387940252
+3,Giampiero,Morandini,cabibbonino@example.org,2002-08-03,Other,2023,Mathematics,3534594071
+4,Amanda,Magnani,aurora31@example.org,2001-08-15,F,2019,Computer Science,+39 3244131645
+5,Napoleone,Norbiato,germanainteriano@example.net,1996-01-19,M,2020,Computer Science,+39 0975283274
+6,Giulietta,Mocenigo,giacconipina@example.org,2001-04-17,M,2024,Medicine,0733413956
+7,Valentina,Sauli,giustinocilea@example.org,1997-06-21,F,2023,Economics,3489696531
+8,Margherita,Bellini,correreliana@example.org,2004-01-29,M,2020,Medicine,0963166978
+9,Giulia,Carocci,marissa51@example.com,1998-10-25,F,2020,Engineering,0375704828
+10,Concetta,Filangieri,nicocusano@example.net,2005-09-25,F,2019,Mathematics,+39 0965570153
+11,Gioacchino,Zola,briccialdilisa@example.com,1999-04-06,M,2021,Law,+39 32082278283
+12,Adriana,Filzi,pasqual57@example.net,2001-10-08,F,2019,Architecture,034433150
+13,Adriano,Bondumier,germanobaldassare@example.org,2001-01-05,M,2022,Mathematics,0198347383
+14,Mercedes,Serraglio,gfavata@example.org,2001-03-11,F,2024,Law,0584667015
+15,Nicoletta,Cantimori,fredofavata@example.net,2001-06-22,M,2024,Mathematics,0364624738
+16,Cirillo,Benussi,cabrinimarcella@example.org,1995-07-07,Other,2020,Economics,+39 0735773600
+17,Ottavio,Impastato,blucchesi@example.net,1995-11-23,M,2019,Medicine,0373343090
+18,Armando,Sinisi,arturotomasetti@example.org,1998-02-12,F,2024,Law,+39 018791361
+19,Donatella,Bragadin,hzetticci@example.com,1996-10-28,F,2021,Engineering,04295346271
+20,Agnolo,Satta,borgheseadele@example.org,2002-07-08,F,2024,Mathematics,0362513548
+21,Irma,Marazzi,vismaraleonardo@example.net,2001-10-31,Other,2020,Engineering,+39 3713241184
+22,Claudia,Fracci,gastone48@example.com,1996-10-31,F,2022,Economics,3511016402
+23,Etta,Iacobucci,luciarossini@example.net,2005-05-18,Other,2024,Engineering,0923011289
+24,Amanda,Comolli,cceravolo@example.com,2002-09-05,F,2019,Engineering,35100533189
+25,Luigina,Costalonga,stefanicutuli@example.org,2004-03-20,M,2021,Medicine,013125634
+26,Orazio,Barozzi,mgaribaldi@example.com,1998-01-01,M,2020,Law,05533036515
+27,Eva,Tommaseo,vvalguarnera@example.org,1997-05-20,Other,2022,Medicine,+39 3791429405
+28,Lina,Mazzini,htornatore@example.com,2004-12-02,Other,2022,Physics,+39 0510608836
+29,Gabriella,Montalcini,francesca14@example.net,1997-12-20,M,2020,Economics,3356564826
+30,Giorgia,Draghi,pellegrino80@example.com,2003-05-18,Other,2022,Medicine,0431699577
+31,Tullio,Sforza,florabrenna@example.com,1999-01-22,M,2020,Architecture,032234332
+32,Gioele,Siffredi,santoropierluigi@example.net,1996-01-08,M,2019,Physics,+39 3406763203
+33,Federigo,Trapani,jbenigni@example.org,2002-01-14,M,2024,Medicine,+39 07832788978
+34,Riccardo,Cundari,qsalgari@example.org,2001-09-08,M,2022,Medicine,32387347135
+35,Lucio,Vecoli,ciciliaenzo@example.org,2001-09-06,F,2023,Economics,3622316656
+36,Geronimo,Pugliese,wantonucci@example.net,2005-11-21,Other,2019,Mathematics,0823054663
+37,Guarino,Roccabonella,ybadoer@example.com,2002-08-24,Other,2021,Law,3422729809
+38,Bruno,Renzi,stefaniascalfaro@example.org,1996-04-01,F,2022,Physics,+39 05216537566
+39,Giosuè,Bragadin,vantonioni@example.net,2000-02-02,M,2024,Economics,+39 371653100
+40,Rosa,Aporti,ginoceci@example.com,2005-11-24,Other,2020,Mathematics,+39 092237452
+41,Lorenzo,Cannizzaro,mazzacuratiaria@example.net,2004-10-05,Other,2021,Engineering,0732319319
+42,Natalia,Zichichi,napolitanovito@example.com,1996-09-18,F,2020,Computer Science,0187850675
+43,Erika,Savorgnan,raffaellinodurante@example.net,2001-09-19,F,2022,Computer Science,0984877695
+44,Rita,Broggini,tonia73@example.com,1996-04-03,F,2021,Engineering,0575075274
+45,Massimiliano,Lippomano,angelina08@example.org,1995-08-26,M,2023,Mathematics,+39 0471678377
+46,Carmelo,Majewski,pellegrinogonzaga@example.com,1995-12-17,Other,2022,Mathematics,08188568574
+47,Giorgio,Gianetti,ferragamoluchino@example.org,2005-12-19,Other,2020,Physics,+39 0424374981
+48,Laureano,Gentili,ferdinando40@example.net,2002-05-26,F,2023,Physics,+39 0535008421
+49,Antonina,Lovato,csoderini@example.com,1997-12-21,Other,2023,Medicine,+39 3779047117
+50,Aurora,Bernetti,enziozanichelli@example.com,2005-10-25,M,2023,Engineering,+39 0491869997
+51,Rembrandt,Malipiero,kmarino@example.net,2002-12-30,F,2022,Law,+39 099133412
+52,Amanda,Borromeo,adamopizzetti@example.com,1999-11-30,Other,2022,Mathematics,054403447
+53,Giustino,Ficino,icarosone@example.org,1997-10-12,M,2019,Law,+39 35124210297
+54,Delfino,Scotti,imelda64@example.net,1995-03-28,Other,2023,Engineering,0774190650
+55,Gianmarco,Argan,aurora02@example.com,2001-08-07,M,2019,Mathematics,38242967155
+56,Ludovico,Campano,marcellopolizzi@example.net,2002-12-09,Other,2019,Engineering,05436807141
+57,Martina,Piovani,venierromolo@example.com,1995-10-04,M,2021,Mathematics,+39 042385977
+58,Goffredo,Vezzali,ivoroncalli@example.net,2000-10-06,M,2021,Architecture,0345093241
+59,Gianluca,Carli,pcasadei@example.org,1997-05-27,Other,2020,Architecture,37604846738
+60,Ennio,Passalacqua,caterinatomasetti@example.net,1997-09-22,F,2022,Engineering,+39 37561465804
+61,Romina,Stein,riccardovasari@example.com,1996-01-22,M,2024,Medicine,057488675
+62,Antonietta,Pasqua,simonettapolani@example.org,1998-12-22,F,2022,Architecture,3477662701
+63,Tatiana,Rossellini,trobbianirolando@example.org,2004-09-08,Other,2019,Mathematics,+39 07352174518
+64,Nino,Mercalli,cvendetti@example.net,1995-09-06,F,2024,Law,+39 0461431612
+65,Griselda,Manolesso,beffamanuel@example.org,2003-12-24,M,2020,Engineering,0585562389
+66,Fausto,Dulbecco,pasolinidonatella@example.net,1997-02-18,Other,2022,Physics,+39 0861923744
+67,Vittoria,Scarpetta,giorgia82@example.org,1999-09-25,M,2021,Architecture,3714594644
+68,Oreste,Soranzo,ginesioorazio@example.net,1997-10-20,M,2022,Mathematics,094144064
+69,Clelia,Tamburi,maura39@example.com,1995-07-27,Other,2023,Computer Science,+39 3517394217
+70,Amico,Ossani,carlomalacarne@example.com,2005-11-13,M,2020,Physics,04032858827
+71,Olga,Malacarne,ninetta17@example.org,1999-07-23,F,2022,Engineering,+39 3833685168
+72,Delfino,Santorio,giada49@example.com,2004-09-11,F,2019,Physics,0341370989
+73,Fabrizia,Bocca,pmarangoni@example.com,1999-04-02,M,2022,Economics,+39 036400471
+74,Vanessa,Valmarana,osvaldosansoni@example.com,2005-05-23,F,2021,Medicine,0961261794
+75,Graziella,Paganini,renzoruggieri@example.org,2002-10-24,Other,2023,Architecture,0331585063
+76,Sandra,Santorio,franzeseeva@example.net,1996-09-26,M,2021,Engineering,+39 016653293
+77,Bianca,Gaggini,marcellocomisso@example.net,2005-11-11,M,2023,Computer Science,+39 053522842
+78,Donatello,Anguillara,monica39@example.com,2003-05-22,F,2019,Computer Science,+39 0404026817
+79,Melania,Orengo,salvotiziano@example.org,2001-07-20,F,2023,Physics,+39 3438470076
+80,Silvestro,Ruffini,bottiglieroludovico@example.net,1995-08-21,Other,2019,Physics,+39 01852499867
+81,Toni,Ricci,carocciserena@example.net,1995-10-08,Other,2019,Engineering,+39 0771736576
+82,Luca,Renault,gabriella45@example.org,1999-07-12,M,2023,Engineering,0187111612
+83,Bianca,Zampa,germana16@example.com,2001-06-29,Other,2019,Mathematics,375704945
+84,Ermanno,Sonnino,rossanacannizzaro@example.com,1999-09-14,Other,2023,Law,0343493680
+85,Filippo,Leblanc,martino50@example.org,2005-06-25,F,2020,Law,+39 0922612016
+86,Rodolfo,Morrocco,napoleonemazzacurati@example.net,1997-09-04,F,2022,Physics,327991022
+87,Guarino,Ruberto,mspanevello@example.com,2002-07-14,Other,2021,Architecture,0532381569
+88,Sergius,Trombetta,antonino36@example.net,1998-07-19,M,2019,Architecture,+39 0113432441
+89,Stefano,Ricci,domenicoparmitano@example.net,2001-12-19,Other,2019,Mathematics,+39 08628516001
+90,Sophia,Mazzi,tpirandello@example.net,2001-01-11,M,2023,Economics,0544160525
+91,Raffaello,Camuccini,raffaellopiccio@example.net,1996-06-26,F,2019,Engineering,+39 073245352
+92,Virgilio,Toninelli,mauranecci@example.com,1999-02-22,F,2020,Architecture,+39 046112432
+93,Federigo,Tafuri,wzarlino@example.net,2004-05-08,Other,2024,Economics,3399955277
+94,Elvira,Marcacci,camilla05@example.net,2001-11-10,Other,2023,Computer Science,+39 0564770051
+95,Diana,Tolentino,lscandone@example.net,2002-06-28,Other,2021,Mathematics,+39 078293597
+96,Roberto,Camiscione,laura18@example.net,2005-07-12,M,2021,Mathematics,+39 0163377885
+97,Ignazio,Pedersoli,rmoretti@example.net,2004-12-23,M,2024,Physics,+39 3805151864
+98,Mariano,Bova,mauriziomastroianni@example.net,1998-01-20,F,2023,Engineering,0362914862
+99,Fabia,Randazzo,aldo54@example.org,2003-01-18,F,2020,Economics,+39 0577733221
+100,Tonino,Vecellio,morandiniteresa@example.net,2000-09-01,F,2021,Computer Science,+39 0963622290
+101,Piergiorgio,Oscuro,renzolucarelli@example.net,1996-01-14,Other,2022,Economics,04583473576
+102,Tiziano,Tron,mcutrufo@example.net,1995-06-30,M,2021,Physics,+39 377040758
+103,Ippazio,Brancaccio,guarinosalata@example.net,2002-02-22,F,2020,Architecture,+39 3710613750
+104,Paolo,Tebaldi,gianpietro61@example.com,2001-03-09,Other,2022,Computer Science,+39 0141515227
+105,Ida,Cignaroli,nsagredo@example.org,1996-04-03,M,2024,Physics,+39 01244328913
+106,Leone,Castelli,giorgettipiero@example.net,2001-02-12,M,2021,Physics,018517980
+107,Lamberto,Riccardi,niscoromnigioacchino@example.net,1999-10-27,M,2019,Economics,0422185187
+108,Antonello,Pederiva,giosue05@example.org,1999-02-02,M,2021,Engineering,04711952082
+109,Rita,Scarpa,zfagiani@example.org,2002-08-25,M,2024,Mathematics,+39 3407043034
+110,Uberto,Pezzali,cgrisoni@example.net,1998-12-19,Other,2022,Physics,+39 05435054167
+111,Virginia,Peano,flavio77@example.com,2005-05-19,M,2020,Physics,3901616925
+112,Bernardo,Mondadori,liberto79@example.net,2004-11-19,F,2019,Physics,0382757054
+113,Benvenuto,Pisani,ubaldo20@example.org,2003-04-05,F,2022,Engineering,015213556
+114,Giovanna,Salgari,niccolo71@example.net,1997-12-28,M,2024,Mathematics,+39 089565431
+115,Telemaco,Trapani,hzampa@example.com,1999-04-16,M,2022,Engineering,368739473
+116,Serena,Borgia,tdossetti@example.com,1997-03-28,F,2021,Economics,+39 3925518842
+117,Nadia,Opizzi,dariofilzi@example.org,2004-03-14,M,2020,Computer Science,+39 3807058958
+118,Daria,Brichese,masperoparide@example.net,2002-05-27,M,2022,Law,08846691217
+119,Giulia,Trapanese,dionigi89@example.org,1998-02-15,M,2021,Law,+39 0771801822
+120,Luigi,Gatto,ugolino41@example.com,2002-03-12,Other,2022,Law,+39 351784249
+121,Carla,Cossiga,floramoresi@example.net,2005-07-14,M,2019,Economics,+39 3793010949
+122,Eugenia,Baglioni,sverga@example.net,1997-01-01,Other,2021,Computer Science,082436471
+123,Ranieri,Praga,nscarpa@example.com,1996-03-20,Other,2022,Law,+39 0565556253
+124,Rosario,Castellitto,roberto32@example.org,2003-03-04,F,2022,Mathematics,+39 05446963293
+125,Mariana,Cuomo,dtosto@example.com,1999-04-27,Other,2020,Economics,086101687
+126,Berenice,Niscoromni,benussiignazio@example.com,1995-07-01,Other,2022,Computer Science,05438016255
+127,Antonino,Piccio,zampafulvio@example.com,2000-10-30,Other,2024,Engineering,019687849
+128,Cipriano,Pertile,nadia58@example.com,1999-01-31,F,2019,Law,+39 042598680
+129,Edoardo,Montecchi,dtraversa@example.org,2001-12-27,F,2024,Mathematics,+39 05729526998
+130,Renata,Tommaseo,tzanichelli@example.com,2003-01-27,F,2023,Economics,+39 0588516944
+131,Filippa,Gentilini,solarifausto@example.net,2002-06-24,F,2021,Medicine,0371309135
+132,Piero,Corbo,afischetti@example.net,2002-10-26,F,2023,Physics,37700283875
+133,Fedele,Savorgnan,alina54@example.net,1997-02-24,F,2024,Medicine,0424348434
+134,Graziella,Stefanelli,sante58@example.net,2002-08-06,Other,2020,Economics,05431986620
+135,Ivo,Bosurgi,rembrandt47@example.org,1999-07-22,Other,2019,Economics,+39 379384842
+136,Gioachino,Benussi,ettagiannini@example.org,1998-03-21,M,2022,Law,+39 0736571207
+137,Sandro,Filippelli,ludovico40@example.org,2000-03-19,F,2022,Engineering,+39 0835026207
+138,Luigina,Luxardo,almagialazzaro@example.net,2000-09-24,F,2024,Physics,+39 35055478824
+139,Fredo,Carducci,ettore74@example.net,2002-05-22,M,2021,Law,+39 01235493261
+140,Pasquale,Caetani,elladiosismondi@example.com,1996-01-18,M,2024,Economics,+39 0114637459
+141,Giulio,Olivetti,augustocasale@example.com,1997-07-09,M,2020,Computer Science,0375684149
+142,Giancarlo,Chiesa,dcorrer@example.net,1995-07-09,M,2022,Mathematics,0737878338
+143,Irma,Opizzi,zecchinicostanzo@example.org,2000-02-09,F,2024,Engineering,+39 0934822581
+144,Letizia,Stefanelli,tonistoriccardo@example.org,2003-01-21,Other,2022,Architecture,0362867904
+145,Paolo,Gualandi,gaitobarbara@example.org,1999-06-25,M,2020,Computer Science,+39 07615180106
+146,Filippo,Chittolini,ypalumbo@example.com,2005-01-04,M,2022,Engineering,0618251288
+147,Lilla,Garobbio,arguriolazzaro@example.com,1996-12-21,Other,2023,Architecture,0835633753
+148,Teresa,Carfagna,puccidiana@example.org,1995-07-25,Other,2020,Mathematics,+39 042911907
+149,Lucia,Battisti,orosiello@example.net,2000-02-13,M,2022,Law,+39 38302843993
+150,Leone,Cociarelli,piergiuseppemantegna@example.com,2005-08-27,F,2023,Medicine,+39 0933926876
+151,Michela,Trezzini,ida66@example.org,2004-04-25,Other,2022,Physics,06287334206
+152,Anita,Turati,osvaldogolino@example.com,2003-05-05,F,2022,Economics,+39 057317518
+153,Graziano,Paolucci,bonomofrancesco@example.net,2003-06-07,M,2024,Economics,+39 082335403
+154,Ludovica,Soderini,idafittipaldi@example.com,2003-08-03,Other,2022,Engineering,+39 09325467845
+155,Ubaldo,Tamburini,zcaironi@example.net,1998-01-29,F,2019,Economics,320535560
+156,Alderano,Gulotta,jmalacarne@example.org,1997-08-18,F,2021,Law,04456937847
+157,Romeo,Dibiasi,fabrizio28@example.com,2005-01-05,Other,2019,Physics,+39 3828080102
+158,Rosaria,Gianinazzi,coppolaagnolo@example.org,1996-09-09,M,2022,Physics,0590997700
+159,Alderano,Trussardi,adelasia40@example.net,2002-12-03,M,2019,Medicine,3912118235
+160,Goffredo,Petrucci,palombipellegrino@example.com,1999-07-28,F,2023,Architecture,+39 36334101660
+161,Etta,Aloisio,brunotartaglia@example.com,1999-08-31,M,2020,Medicine,0922180334
+162,Benvenuto,Liverotti,erraniserafina@example.com,1999-05-15,Other,2024,Computer Science,+39 3776392612
+163,Antonella,Pellegrini,oreste21@example.net,2004-08-10,Other,2022,Architecture,0171163155
+164,Emma,Leblanc,ostorladi@example.com,1995-01-25,F,2021,Medicine,0771296193
+165,Bruno,Interminelli,ninocossiga@example.net,2004-07-27,F,2023,Engineering,05665110451
+166,Donatello,Broschi,pucciosalandra@example.net,2000-06-22,M,2021,Medicine,0332015816
+167,Lamberto,Porcellato,ubrenna@example.net,2000-06-12,M,2022,Law,+39 09348262247
+168,Ennio,Bocca,raffaellinoleopardi@example.com,2002-07-02,Other,2022,Physics,0824154371
+169,Durante,Marinetti,petrassimariano@example.net,2004-06-04,F,2020,Computer Science,3905756925
+170,Sante,Mazzocchi,paridemeucci@example.com,2005-03-03,F,2023,Computer Science,3779935645
+171,Annetta,Filippini,giulianavidoni@example.org,1995-12-10,Other,2022,Physics,37143741623
+172,Giosuè,Cossiga,epaolucci@example.com,2004-09-20,F,2020,Computer Science,0956886808
+173,Corrado,Grassi,fabio90@example.net,1997-12-01,F,2021,Engineering,3779561013
+174,Riccardo,Palumbo,xscaramucci@example.net,2000-02-06,F,2021,Medicine,+39 057807146
+175,Rita,Civaschi,lorenzo57@example.org,1998-02-13,F,2021,Mathematics,0583717750
+176,Paloma,Carosone,mozartfabrizia@example.org,2000-04-10,M,2024,Computer Science,+39 37603828287
+177,Gianni,Pirelli,flaviorighi@example.com,2005-09-04,F,2020,Mathematics,+39 345937966
+178,Geronimo,Ligorio,camanninicoletta@example.net,2003-10-05,Other,2019,Computer Science,+39 05875371489
+179,Osvaldo,Perini,nattamauro@example.com,2005-08-25,M,2020,Computer Science,+39 393499125
+180,Liberto,Caruso,nicocipolla@example.net,2001-12-19,M,2020,Physics,0759296628
+181,Angelina,Depero,ilussu@example.org,2000-04-23,Other,2019,Engineering,3703790502
+182,Patrizia,Pastine,rpizziol@example.com,2000-03-19,Other,2021,Law,3817721900
+183,Guglielmo,Gasperi,fabrizio79@example.net,1996-11-18,Other,2023,Mathematics,0931819148
+184,Maria,Rossi,pietrocamicione@example.net,2003-09-21,M,2021,Mathematics,+39 0547074511
+185,Giacobbe,Nicolini,ndelle@example.org,2001-06-28,M,2021,Medicine,+39 3933095844
+186,Jacopo,Interminei,chittoliniluisa@example.com,1999-06-13,Other,2020,Mathematics,+39 0535223257
+187,Elmo,Ioppi,cpanicucci@example.org,2001-08-22,Other,2024,Engineering,+39 0734845779
+188,Stella,Caboto,eodescalchi@example.net,1996-02-22,Other,2021,Mathematics,0434637455
+189,Annunziata,Spallanzani,vincenza00@example.org,2003-12-06,Other,2019,Law,0124127703
+190,Tonia,Marangoni,tatianaleonardi@example.org,2000-12-22,F,2024,Law,0501520641
+191,Irma,Cadorna,fuselisandro@example.org,1995-10-10,Other,2024,Law,+39 09623870012
+192,Sandro,Bondumier,orestebruno@example.net,1995-02-21,F,2022,Mathematics,+39 033255426
+193,Bartolomeo,Turchetta,dallararanieri@example.com,1999-11-11,F,2024,Architecture,+39 351526973
+194,Elladio,Castioni,bnicolucci@example.com,2002-12-07,M,2022,Physics,+39 04941389903
+195,Ugolino,Tommaseo,ludovicapergolesi@example.com,2003-03-25,Other,2024,Economics,+39 329376137
+196,Michelotto,Mercalli,osvaldopuglisi@example.com,2001-11-27,Other,2022,Architecture,+39 3227109103
+197,Atenulf,Pezzali,eliana86@example.com,1999-11-20,Other,2023,Economics,0318892411
+198,Ornella,Cremonesi,ottone91@example.com,1998-08-13,M,2019,Economics,3433031619
+199,Lodovico,Duodo,anastasiisabella@example.org,2004-11-20,F,2020,Architecture,+39 0376758842
+200,Luigina,Ioppi,badogliomario@example.com,2001-05-23,Other,2024,Medicine,08841491780
+201,Telemaco,Zito,nannicristoforetti@example.com,1998-10-09,M,2022,Law,+39 350591380
+202,Gioele,Beffa,yortolani@example.org,1997-01-14,F,2020,Law,+39 3760086355
+203,Greco,Bosio,dante80@example.org,2003-12-12,F,2021,Economics,+39 3908061745
+204,Angelica,Saracino,pacillogalasso@example.com,2004-11-14,Other,2024,Economics,346937597
+205,Enzo,Alboni,oariosto@example.net,2001-03-26,M,2023,Engineering,351705064
+206,Virgilio,Giolitti,dstucchi@example.org,1995-12-17,M,2024,Medicine,0322038651
+207,Toni,Chiesa,lborromeo@example.net,2000-06-24,Other,2020,Architecture,+39 07732344557
+208,Guarino,Giannotti,fioravantidurante@example.net,2002-03-30,Other,2022,Architecture,+39 03731277513
+209,Rocco,Mascagni,hiannuzzi@example.org,2003-11-22,M,2019,Economics,+39 391490352
+210,Michele,Petrocelli,mannoiagiulio@example.org,1997-06-26,F,2024,Engineering,+39 3716678831
+211,Ninetta,Cilibrasi,ammanitiaugusto@example.org,1998-06-08,Other,2023,Law,+39 0425651991
+212,Baccio,Fibonacci,fcerquiglini@example.com,2000-04-22,Other,2023,Law,+39 0163702967
+213,Orazio,Regge,michelangelogabbana@example.org,1999-10-09,Other,2023,Law,0536720997
+214,Piergiorgio,Vigliotti,fbignardi@example.com,1998-12-12,Other,2022,Economics,0364638385
+215,Sante,Verdi,kmuratori@example.net,1998-06-09,F,2020,Mathematics,072142059
+216,Virginia,Lollobrigida,serlupivirgilio@example.com,2003-02-02,M,2021,Mathematics,+39 378321334
+217,Aria,Pedroni,rosa22@example.org,2003-05-01,Other,2024,Physics,391590599
+218,Romina,Surian,federico70@example.org,1997-02-23,M,2024,Architecture,+39 0459308709
+219,Olga,Ceschi,letizia25@example.org,1998-02-06,Other,2023,Economics,+39 0371921856
+220,Bianca,Callegaro,leone52@example.org,2005-12-30,M,2020,Economics,380752895
+221,Nicolò,Martinelli,dionigi20@example.net,1997-07-20,F,2020,Economics,377890295
+222,Stefano,Cimini,lucrezia13@example.com,1995-02-27,Other,2023,Physics,038215704
+223,Greca,Boito,girolamo10@example.org,1998-01-28,M,2019,Economics,07746267681
+224,Renata,Soffici,ettoresalvini@example.org,2002-10-27,M,2024,Architecture,+39 05450541122
+225,Lisa,Borromeo,moretticarolina@example.net,1996-02-25,M,2023,Economics,368062962
+226,Marco,Florio,pierangelovisintini@example.net,2000-04-06,F,2022,Law,3344431062
+227,Michelotto,Agazzi,sbrugnaro@example.net,1997-01-25,M,2021,Architecture,0426103241
+228,Livio,Petruzzi,qstefanelli@example.com,1996-04-12,M,2022,Architecture,+39 35198625620
+229,Giuseppe,Rosselli,oiannelli@example.com,1995-10-31,Other,2024,Computer Science,+39 037211586
+230,Rosalia,Pederiva,rungaretti@example.com,1996-09-13,M,2023,Economics,+39 081416089
+231,Maria,Salandra,fabiofranscini@example.org,1995-12-15,M,2019,Medicine,+39 0163616325
+232,Calogero,Pedrazzini,uvillarosa@example.com,2001-10-19,Other,2023,Engineering,3820998612
+233,Antonella,Callegari,zanichellimelina@example.org,2003-09-13,Other,2022,Architecture,37578564690
+234,Fedele,Leonetti,ncolletti@example.net,2005-03-10,F,2021,Medicine,0161653075
+235,Martino,Marcacci,hugo71@example.org,1998-06-04,Other,2023,Computer Science,+39 054775469
+236,Rembrandt,Franceschi,wspadafora@example.net,2001-11-02,Other,2019,Engineering,3773082142
+237,Fedele,Ferragamo,rominabevilacqua@example.org,2002-01-06,M,2021,Mathematics,+39 07830534581
+238,Giulia,Baglioni,niccolostefanelli@example.net,1996-10-05,M,2020,Mathematics,04179855210
+239,Orlando,Benedetti,silviagabba@example.org,1996-10-03,M,2022,Architecture,+39 3383468002
+240,Cecilia,Alighieri,giosuemarino@example.net,2002-09-24,Other,2022,Economics,07616574349
+241,Claudio,Alfieri,annamaria99@example.com,1995-05-14,M,2021,Economics,36017154543
+242,Enzio,Trapanese,vittoriabettin@example.net,2002-11-19,F,2019,Engineering,33452074460
+243,Berenice,Faugno,liliana38@example.net,2005-05-12,F,2024,Engineering,3512584281
+244,Sabatino,Ceri,liliana82@example.net,1999-10-08,M,2023,Engineering,33113534659
+245,Lando,Scarfoglio,segrearnulfo@example.net,2002-04-06,M,2021,Physics,+39 0803816840
+246,Edoardo,Filogamo,pierangelo97@example.org,1995-10-20,M,2020,Economics,3755217520
+247,Rocco,Legnante,mariadisdero@example.net,2001-09-03,Other,2023,Economics,+39 08321296666
+248,Adelmo,Barillaro,lisapalombi@example.org,1999-12-04,M,2022,Economics,3838300334
+249,Claudio,Passalacqua,fabio10@example.com,2002-11-06,F,2021,Architecture,0783898567
+250,Micheletto,Farinelli,paolapininfarina@example.org,1999-11-29,M,2023,Computer Science,+39 044423098
+251,Mirko,Baresi,xguarana@example.net,2004-12-22,F,2024,Law,+39 09630100171
+252,Allegra,Grimani,ncorrer@example.net,2001-10-08,F,2019,Mathematics,+39 0549618491
+253,Tullio,Casagrande,damiano17@example.org,1997-07-26,Other,2023,Computer Science,+39 328483564
+254,Allegra,Tamburello,gloriasolimena@example.com,2003-07-30,Other,2021,Computer Science,+39 010011972
+255,Lidia,Calvo,evangelista37@example.com,2003-07-23,M,2022,Architecture,07890120451
+256,Cesare,Beccheria,ciciliafrancesca@example.net,2005-04-10,F,2020,Medicine,+39 0573579415
+257,Damiano,Piccio,rsaraceno@example.com,2002-02-13,F,2019,Architecture,3896212029
+258,Saverio,Roncalli,cristinaparisi@example.com,1998-11-26,F,2021,Law,+39 3755277160
+259,Giulio,Mazzocchi,trezzinimarisa@example.net,2002-07-07,M,2020,Law,+39 37725889135
+260,Francesca,Pavanello,rosazaccagnini@example.net,1999-08-14,Other,2022,Economics,+39 0122287725
+261,Gioacchino,Montalti,armando83@example.net,2002-06-06,F,2023,Computer Science,07343177917
+262,Luchino,Casaleggio,gantonello@example.com,2000-02-06,M,2021,Economics,0161880198
+263,Filippa,Saraceno,mirco03@example.com,1998-08-17,M,2022,Computer Science,092399757
+264,Maria,Gargallo,mortatimichelangelo@example.net,2002-05-17,Other,2022,Medicine,09318510221
+265,Giovanni,Ferrazzi,danteperozzo@example.org,1995-08-11,M,2023,Law,3793351607
+266,Flora,Terragni,telemacoagnesi@example.net,2001-12-25,F,2024,Architecture,+39 093269782
+267,Coluccio,Pedersoli,toni66@example.net,2003-07-10,M,2020,Economics,+39 0535654729
+268,Imelda,Toscani,rosaria85@example.net,2001-02-27,M,2021,Architecture,+39 0426394521
+269,Maria,Niggli,rpriuli@example.net,2004-11-16,Other,2022,Mathematics,3791608102
+270,Germana,Bertoni,goffredocuriel@example.com,1995-04-29,Other,2023,Engineering,0371043807
+271,Dina,Zampa,lucianazamorani@example.com,2002-12-17,M,2021,Computer Science,+39 0874406668
+272,Alberico,Gregorio,donatellaruberto@example.org,2001-03-12,F,2019,Engineering,3839893342
+273,Flavio,Dovara,paolucciannibale@example.com,2004-06-08,M,2022,Mathematics,0933422947
+274,Jolanda,Costanzi,corteseluigi@example.net,2002-04-07,M,2022,Economics,+39 3279479858
+275,Giancarlo,Falier,tirabassiermes@example.com,2000-09-15,Other,2021,Medicine,0322533554
+276,Marcella,Turchetta,wzamorani@example.net,2004-05-12,F,2022,Engineering,+39 034357399
+277,Giuliana,Micheletti,ycarli@example.com,2000-02-14,Other,2020,Medicine,01318588703
+278,Ludovico,Tosi,cafarchiafabio@example.net,1997-02-19,Other,2023,Physics,+39 3515133611
+279,Ludovica,Cortese,sauroletizia@example.com,2004-09-09,M,2021,Medicine,+39 032110248
+280,Giuliano,Pistoletto,osalvemini@example.com,1998-10-24,Other,2021,Computer Science,056506180
+281,Imelda,Bonolis,tiziano14@example.net,1998-03-04,Other,2021,Architecture,0975147662
+282,Vittorio,Galtarossa,ludovicapepe@example.net,2004-09-14,M,2022,Architecture,377424508
+283,Ansaldo,Agostini,jvalmarana@example.org,1998-11-14,F,2023,Medicine,043153682
+284,Gianfrancesco,Grimani,damianofabrizi@example.net,2000-02-09,F,2020,Engineering,+39 3778878141
+285,Gaetano,Spinola,michele23@example.org,2001-05-31,F,2020,Medicine,35131357799
+286,Eraldo,Ziani,ornella56@example.org,1995-06-28,F,2024,Architecture,+39 0565336457
+287,Romolo,Rusticucci,matilda47@example.net,2002-11-28,F,2022,Physics,+39 0409142831
+288,Victoria,Antonini,pirellimarissa@example.net,2000-07-21,M,2020,Law,+39 35120848826
+289,Gianfranco,Maderna,ronaldotasso@example.net,2004-10-02,M,2022,Mathematics,+39 073258039
+290,Riccardo,Cuomo,annunziataziani@example.net,2000-11-24,F,2019,Physics,+39 3457503735
+291,Gianpaolo,Bataglia,ugolinoonisto@example.com,1999-08-07,Other,2020,Mathematics,3827005184
+292,Nicola,Pareto,bianca18@example.com,2000-04-07,F,2021,Medicine,3783386557
+293,Temistocle,Cignaroli,odelle@example.org,2002-04-15,M,2021,Medicine,043222259
+294,Pierluigi,Montalcini,sommarugagianna@example.com,2005-09-13,F,2024,Architecture,043192603
+295,Antonina,Curiel,elisatoscani@example.org,2004-10-13,Other,2019,Mathematics,+39 0183242861
+296,Giampiero,Salandra,ksommaruga@example.org,1997-08-19,Other,2024,Economics,09652929827
+297,Cassandra,Bombieri,nicolopavarotti@example.org,1997-07-20,Other,2019,Medicine,+39 012438862
+298,Salvi,Barozzi,cabotosantino@example.net,2005-12-21,M,2024,Mathematics,+39 3510980685
+299,Ilaria,Turati,zgiacconi@example.com,1999-12-23,M,2024,Economics,0583991627
+300,Sole,Brancaccio,caterina86@example.com,2005-02-17,M,2019,Law,+39 01109818036
+301,Milo,Canetta,pompeogritti@example.com,2003-12-06,M,2021,Law,09225946382
+302,Napoleone,Zacchia,tgritti@example.net,1999-03-16,F,2020,Engineering,327621372
+303,Torquato,Piccio,nina89@example.net,2000-12-15,F,2023,Physics,+39 0376601271
+304,Giuseppe,Gargallo,bernardo90@example.net,1996-11-27,M,2019,Medicine,376069849
+305,Eugenia,Tagliafierro,maltera@example.net,2001-12-13,Other,2020,Architecture,042409883
+306,Michelotto,Giovine,cristoforetticalogero@example.com,2005-03-27,Other,2020,Engineering,058466938
+307,Carlo,Vianello,liliana89@example.com,2000-03-03,Other,2021,Architecture,3776439379
+308,Giulio,Dulbecco,gtognazzi@example.net,1997-11-11,Other,2019,Architecture,+39 08624518479
+309,Saverio,Gonzaga,maura77@example.net,2005-02-08,F,2024,Physics,+39 0824141636
+310,Mauro,Tozzo,iannelligionata@example.com,1995-10-30,F,2021,Economics,+39 0733518275
+311,Vincenza,Jacuzzi,ludovicafavata@example.com,2002-03-02,F,2024,Economics,+39 0461343332
+312,Melania,Canetta,bossigiorgia@example.net,2000-02-15,F,2020,Medicine,09840807577
+313,Fiorenzo,Torlonia,paride39@example.org,2004-07-27,F,2019,Engineering,+39 0884678086
+314,Roman,Casellati,smennea@example.org,1999-04-12,Other,2021,Economics,+39 33736915523
+315,Graziano,Serao,mirko27@example.com,2002-11-04,F,2019,Medicine,+39 075556472
+316,Paoletta,Calgari,ninetta38@example.com,1998-01-29,M,2023,Computer Science,0425227027
+317,Vincenza,Traetta,michela74@example.com,2005-03-18,Other,2024,Architecture,+39 07321203415
+318,Giulio,Onisto,annalisa84@example.com,2004-05-04,F,2020,Law,+39 0736159395
+319,Manuel,Tonisto,fsaffi@example.com,1997-06-16,Other,2020,Economics,0789225691
+320,Ernesto,Munari,lucamercalli@example.net,2002-08-08,Other,2024,Physics,3814964756
+321,Fiorino,Ariasso,lillagianvecchio@example.net,2002-01-17,M,2024,Computer Science,371313261
+322,Tina,Sforza,aulentimarta@example.com,1998-06-19,F,2019,Law,+39 0332492163
+323,Loredana,Loredan,iceci@example.net,2003-03-19,M,2019,Economics,+39 01410557782
+324,Ilaria,Vattimo,camillasaracino@example.net,1998-08-31,Other,2022,Physics,088484578
+325,Rembrandt,Marzorati,piergiuseppe42@example.com,1997-04-02,M,2023,Law,+39 0108254787
+326,Leonardo,Almagià,mmaglio@example.org,2000-12-14,Other,2021,Physics,+39 0931536863
+327,Lauretta,Pellico,qgaluppi@example.org,1997-11-18,F,2021,Law,3515389446
+328,Serena,Bombieri,duranteluzi@example.org,2004-01-08,M,2022,Mathematics,3513749730
+329,Armando,Ughi,fantoniclaudio@example.com,1996-07-30,M,2024,Medicine,03570312036
+330,Lorenzo,Tarantini,ronaldo05@example.org,2005-11-05,Other,2021,Mathematics,+39 018346187
+331,Virginia,Greggio,hanastasi@example.net,2003-11-13,F,2019,Economics,+39 0717303716
+332,Giulia,Mazzanti,ermes08@example.net,2001-01-06,M,2022,Law,+39 050743503
+333,Emma,Rizzo,alberto24@example.net,2002-07-18,Other,2024,Economics,+39 0732300971
+334,Gionata,Cristoforetti,rbuscetta@example.net,2001-07-22,F,2024,Law,376000528
+335,Sergius,Giannini,anita57@example.net,1996-03-19,Other,2020,Architecture,+39 01256524078
+336,Ida,Stoppani,antonellafanucci@example.net,1995-04-13,Other,2023,Law,057174982
+337,Roberto,Malaparte,alessandra57@example.org,2005-04-06,Other,2020,Mathematics,34420959313
+338,Venancio,Tamburini,darialonghena@example.com,2002-02-15,F,2024,Economics,351951181
+339,Ferdinando,Bajardi,coriolanospanevello@example.org,2002-04-13,F,2019,Physics,+39 01596789903
+340,Clelia,Bondumier,fornaciarifilippa@example.com,1995-07-05,M,2021,Architecture,+39 0790586508
+341,Livia,Bonaventura,beppe38@example.org,1996-04-20,M,2020,Physics,+39 342386338
+342,Anita,Zaccagnini,xcamuccini@example.net,1999-05-11,F,2021,Medicine,33776122882
+343,Vittorio,Ruberto,luchino85@example.com,2001-08-02,Other,2024,Physics,3226593988
+344,Lucrezia,Grossi,rocco76@example.org,2004-12-05,F,2024,Mathematics,+39 0541908243
+345,Giampaolo,Medici,leopardiangelica@example.net,2004-05-07,F,2023,Medicine,+39 0324075225
+346,Gianpaolo,Guarato,carmelo96@example.net,2005-07-13,F,2019,Law,+39 3441572790
+347,Lisa,Paruta,bertoluccimarta@example.com,1997-06-08,F,2022,Engineering,3792661390
+348,Liberto,Trevisani,meucciadriana@example.net,2004-08-04,F,2019,Law,+39 0572832069
+349,Gianfrancesco,Rienzo,michela62@example.org,2001-02-08,Other,2021,Computer Science,0317908648
+350,Raffaellino,Ceschi,santinozacchia@example.org,1999-06-19,F,2020,Mathematics,073293898
+351,Benedetto,Innocenti,rmissoni@example.net,2005-08-23,F,2019,Engineering,+39 0342665535
+352,Marta,Marini,maurizioroth@example.net,2002-03-13,Other,2023,Computer Science,+39 077403352
+353,Loretta,Berrè,donatellacomisso@example.com,1995-07-27,F,2020,Physics,+39 0577147703
+354,Gastone,Vergerio,allegra79@example.net,2003-10-29,Other,2020,Mathematics,+39 362069804
+355,Ippazio,Filzi,arnulfo70@example.org,2004-04-21,Other,2020,Engineering,3344510468
+356,Jolanda,Calbo,sebastiano98@example.org,2004-02-13,M,2021,Physics,+39 0425878005
+357,Severino,Persico,aldonadi@example.net,2003-11-05,Other,2019,Economics,0584438406
+358,Angelina,Littizzetto,enzomortati@example.com,2004-08-17,M,2020,Economics,+39 032168936
+359,Pompeo,Mazzanti,ricciotti82@example.org,2003-12-15,M,2019,Computer Science,+39 0942832482
+360,Filippa,Zeffirelli,lucianoboito@example.net,1996-06-23,M,2021,Engineering,+39 04225205644
+361,Enzo,Farina,chedafiorino@example.org,2001-08-08,F,2019,Physics,097599393
+362,Micheletto,Botta,gchigi@example.net,1997-12-22,M,2020,Medicine,385526772
+363,Gianluca,Balbo,ranguillara@example.com,2000-11-24,M,2024,Mathematics,+39 34733127953
+364,Pompeo,Pirelli,parpinelliana@example.com,2000-05-04,F,2021,Mathematics,0999988087
+365,Ramona,Basso,ugolinovanvitelli@example.com,2000-01-26,Other,2020,Computer Science,+39 09336803464
+366,Romolo,Dellucci,nmajewski@example.org,2003-02-26,Other,2023,Economics,+39 0789718126
+367,Luigi,Salvemini,endrizzirodolfo@example.net,2000-02-20,Other,2019,Computer Science,+39 379271452
+368,Damiano,Salata,calcedonio86@example.net,2000-05-15,F,2022,Mathematics,+39 068602592
+369,Ferdinando,Bergoglio,tmarzorati@example.net,2000-07-01,Other,2022,Mathematics,05432123007
+370,Silvia,Tarantino,taccolagilberto@example.org,2005-01-31,M,2021,Physics,078367199
+371,Tonia,Verri,donatella83@example.org,1995-09-27,M,2021,Law,+39 0371050205
+372,Armando,Cantimori,kemo@example.net,1999-04-10,Other,2023,Economics,0999982790
+373,Marissa,Mannoia,nanni61@example.com,2000-02-02,Other,2023,Medicine,+39 0544721458
+374,Ida,Forza,cantimoriantonietta@example.net,1996-02-11,Other,2019,Engineering,+39 08249469582
+375,Diana,Zanichelli,utravia@example.net,1999-10-28,F,2020,Medicine,085293430
+376,Rosario,Casagrande,nicolettapozzecco@example.com,1998-10-20,F,2022,Medicine,+39 0574583034
+377,Livio,Mantegazza,marisa01@example.net,2003-03-08,M,2021,Medicine,0577699025
+378,Giada,Soffici,pbarberini@example.org,1998-07-04,Other,2021,Law,0373785769
+379,Liliana,Mennea,follieroaurora@example.net,2005-09-10,M,2024,Architecture,3895124058
+380,Antonietta,Pelli,carolinacaruso@example.com,1995-10-02,M,2019,Mathematics,38104617373
+381,Venancio,Marazzi,costanzopalumbo@example.org,1999-11-04,M,2024,Law,+39 373178078
+382,Massimiliano,Sordi,maura52@example.org,2004-02-08,M,2023,Computer Science,+39 0429076810
+383,Giuseppina,Broschi,ruggero01@example.net,2001-07-30,Other,2023,Law,0125943534
+384,Vito,Meucci,rcasadei@example.org,2002-07-07,M,2022,Law,+39 053510988
+385,Alessandra,Nicoletti,greco24@example.net,2004-10-18,Other,2022,Computer Science,+39 039149587
+386,Alphons,Semitecolo,camuccinioreste@example.org,2005-11-10,F,2023,Economics,+39 07656299743
+387,Laura,Ubaldi,scarponiantonella@example.org,1998-12-11,M,2023,Engineering,+39 393717477
+388,Emilio,Guglielmi,ottone25@example.com,1996-09-25,Other,2022,Engineering,0825017157
+389,Ignazio,Navarria,torquatocamilleri@example.com,2004-07-02,M,2021,Law,+39 05728148793
+390,Donatella,Gori,santinopastine@example.org,1996-04-15,F,2023,Engineering,043196695
+391,Francesca,Bosio,lcarocci@example.net,2004-01-20,F,2023,Computer Science,0572817241
+392,Giulietta,Parini,simone01@example.org,2001-10-30,Other,2024,Economics,+39 35019022763
+393,Geronimo,Mercalli,antonia46@example.net,1995-04-29,M,2021,Economics,0321909860
+394,Napoleone,Vezzali,abateirma@example.net,2005-05-02,F,2021,Computer Science,03424036956
+395,Orazio,Rocca,francescadovara@example.com,1997-01-13,M,2023,Medicine,+39 0423865622
+396,Agostino,Bongiorno,collettilicia@example.com,1995-10-13,M,2024,Computer Science,3783212679
+397,Rodolfo,Tommaseo,cvillarosa@example.com,1996-01-11,Other,2023,Engineering,04442690936
+398,Alina,Ovadia,barillaroantonella@example.com,1999-03-21,F,2022,Law,0342971287
+399,Valerio,Brunello,sabatinobosio@example.net,1996-10-06,F,2021,Law,09905807796
+400,Mauro,Majorana,fabio09@example.net,2003-09-17,Other,2023,Mathematics,3439407929
+401,Alfredo,Ludovisi,ibragaglia@example.net,2004-11-27,M,2020,Physics,+39 3778442944
+402,Lucia,Caracciolo,camillacoppola@example.net,2003-06-18,Other,2019,Mathematics,0588243721
+403,Ennio,Cossiga,xpontecorvo@example.com,1998-01-19,F,2024,Medicine,+39 3347239501
+404,Fabio,Scarlatti,tsimeoni@example.com,2000-06-12,Other,2022,Medicine,+39 0706742867
+405,Orazio,Mennea,cagnottovito@example.net,1998-01-23,M,2023,Mathematics,37726945419
+406,Ottone,Scalera,liviaferraris@example.net,1998-11-14,F,2019,Economics,3382580011
+407,Venancio,Cammarata,onicolucci@example.net,2002-08-09,Other,2023,Architecture,050300910
+408,Isabella,Casarin,cesarottinicola@example.net,2000-11-28,Other,2021,Computer Science,+39 3509124474
+409,Marissa,Renault,girolamo21@example.com,1997-06-22,F,2023,Computer Science,+39 07065044213
+410,Cristina,Perozzo,fabiastucchi@example.org,1995-02-01,M,2021,Engineering,+39 091639174
+411,Benito,Bonaventura,maura70@example.com,2003-08-10,M,2021,Economics,+39 3310064259
+412,Uberto,Storladi,zroero@example.net,1998-09-05,M,2019,Architecture,+39 09130671956
+413,Arsenio,Buonauro,vittorio51@example.com,2003-05-18,F,2020,Physics,3520328066
+414,Virginia,Canetta,sergius17@example.net,1999-04-07,Other,2024,Engineering,+39 0364030936
+415,Morena,Veltroni,telemaco87@example.org,2000-08-11,Other,2024,Law,+39 0575050618
+416,Enzio,Giannone,bareselolita@example.org,1995-10-23,F,2024,Computer Science,331079032
+417,Elvira,Benigni,pina17@example.net,1999-11-22,M,2022,Mathematics,+39 377791117
+418,Ninetta,Fioravanti,zmorellato@example.net,2004-09-01,F,2023,Medicine,057219825
+419,Carla,Dovara,azeglio14@example.org,2001-06-06,F,2024,Medicine,039582739
+420,Ciro,Paoletti,alderanospinola@example.org,1998-03-31,M,2022,Computer Science,+39 011219467
+421,Emilio,Juvara,ppolizzi@example.org,2005-11-01,F,2020,Architecture,+39 0963279146
+422,Anita,Gigli,daniloturati@example.org,2004-04-30,Other,2021,Mathematics,3755883730
+423,Costanzo,Contarini,ltamburini@example.org,1999-11-24,M,2020,Medicine,+39 01715436490
+424,Coluccio,Bernardi,ermenegildobadoer@example.com,2001-08-09,F,2023,Mathematics,+39 0193799563
+425,Melania,Capone,gianluigi13@example.net,1999-06-10,F,2024,Law,37573631702
+426,Giampiero,Santorio,osvaldopalombi@example.org,1997-06-26,F,2020,Mathematics,341354352
+427,Hugo,Cianciolo,scarponiroman@example.com,2000-09-21,Other,2019,Engineering,+39 320534929
+428,Calogero,Polizzi,lgagliano@example.com,2005-02-27,F,2021,Physics,0536063359
+429,Victoria,Contarini,procacciantonello@example.org,1997-08-25,M,2020,Economics,3448068677
+430,Gioacchino,Brambilla,pisanogian@example.org,1997-03-19,M,2023,Physics,0545310749
+431,Ludovica,Armani,xscarfoglio@example.org,2003-07-11,Other,2019,Physics,0422570168
+432,Laureano,Redi,ilaria98@example.net,2005-09-01,Other,2022,Architecture,+39 355195085
+433,Oreste,Ossola,xbarzini@example.com,2003-06-18,Other,2023,Architecture,+39 3520818323
+434,Federica,Sobrero,marcellagatto@example.com,2002-08-21,Other,2024,Law,3509486405
+435,Rocco,Speri,segnijolanda@example.net,2004-09-09,Other,2021,Physics,078295137
+436,Ottone,Endrizzi,beppe12@example.com,1999-12-07,M,2022,Architecture,+39 3632723806
+437,Salvatore,Nadi,vruggeri@example.net,2002-01-30,F,2021,Computer Science,+39 05443103865
+438,Sebastiano,Turati,tsatriani@example.net,1998-12-12,Other,2019,Economics,+39 3509424374
+439,Enrico,Nitti,rolando29@example.org,2000-03-06,F,2019,Computer Science,0421222319
+440,Dino,Rossetti,napoleone23@example.net,1999-02-19,F,2019,Mathematics,+39 3355525781
+441,Alfio,Pirandello,dcolumbo@example.com,2001-11-24,Other,2023,Medicine,+39 0118854745
+442,Gloria,Carducci,ibartoli@example.net,2000-03-10,Other,2023,Computer Science,+39 0550693750
+443,Concetta,Ferraris,melissalettiere@example.org,2000-01-17,Other,2024,Engineering,+39 0318718635
+444,Gelsomina,Onisto,tcomisso@example.com,1998-08-09,Other,2022,Physics,0715045548
+445,Giampiero,Ruggeri,srubbia@example.org,2005-09-27,M,2022,Mathematics,3436299127
+446,Stella,Trillini,baccio96@example.org,2004-02-04,F,2024,Mathematics,+39 073546287
+447,Flavio,Paruta,angelica70@example.com,2000-08-28,Other,2020,Computer Science,08587300241
+448,Fiamma,Lupo,ferrani@example.net,1997-10-11,Other,2022,Architecture,+39 01411471999
+449,Raffaello,Guglielmi,xcasalodi@example.net,2000-11-16,Other,2023,Physics,+39 3534429027
+450,Michele,Dalla,lattuadamichelotto@example.com,1999-01-30,F,2021,Medicine,016644818
+451,Marina,Caccioppoli,alessiamimun@example.com,1999-08-02,F,2024,Computer Science,053251895
+452,Edoardo,Travaglia,niccolo76@example.com,2003-11-07,Other,2024,Law,+39 0332328337
+453,Beppe,Carullo,alderanosokolov@example.com,1995-09-27,F,2019,Medicine,3615279850
+454,Lucrezia,Casale,dionigicoardi@example.net,1998-03-09,F,2024,Physics,+39 055232161
+455,Matilda,Sorrentino,mbataglia@example.org,1998-09-27,M,2023,Physics,+39 388890714
+456,Leone,Altera,catalanochiara@example.org,2005-04-12,F,2021,Medicine,+39 0422501245
+457,Silvia,Tasca,toniboldu@example.org,1996-06-12,Other,2024,Mathematics,+39 089334280
+458,Toni,Sibilia,ilaria92@example.com,1998-06-22,Other,2022,Law,+39 0421566381
+459,Maria,Mazzocchi,schiaparellicostantino@example.net,2004-02-13,M,2024,Mathematics,+39 08554801514
+460,Rolando,Mazzacurati,jgelli@example.com,2002-03-31,Other,2022,Law,353363175
+461,Gianna,Strangio,petrocelliraimondo@example.net,1995-03-16,F,2021,Physics,+39 034426691
+462,Mirco,Filangieri,galasso96@example.org,2005-08-31,M,2021,Architecture,+39 33116749967
+463,Gelsomina,Pirandello,rtornatore@example.org,1997-02-25,M,2020,Physics,034114773
+464,Cirillo,Bernardini,tarantinigiovanna@example.org,1995-11-13,F,2019,Computer Science,+39 070952499
+465,Fortunata,Travia,mschiaparelli@example.com,2002-06-04,F,2023,Physics,083284858
+466,Puccio,Casaleggio,usalgari@example.com,2001-09-12,F,2020,Physics,0784002846
+467,Donato,Mazzanti,wsquarcione@example.org,1997-01-10,Other,2023,Physics,333889778
+468,Ottone,Iannelli,npapafava@example.net,2003-02-01,F,2019,Medicine,3234500905
+469,Paloma,Babati,nino16@example.com,1999-02-01,Other,2024,Engineering,0736503339
+470,Gloria,Bodoni,damiano52@example.org,2005-11-15,F,2023,Economics,01617698609
+471,Alessio,Mercalli,upennetta@example.net,2003-06-09,Other,2022,Engineering,+39 39171357825
+472,Raffaello,Finotto,iborromini@example.org,2000-12-27,M,2021,Architecture,052204963
+473,Carla,Morandini,baldassare98@example.com,2005-02-19,M,2021,Architecture,04315148483
+474,Pierluigi,Pignatti,eleanora87@example.net,2000-03-06,F,2022,Medicine,+39 3792082974
+475,Etta,Tuzzolino,uzichichi@example.net,2005-11-01,M,2020,Physics,+39 0883357236
+476,Piergiorgio,Metella,fioruccirossana@example.com,2004-10-15,F,2019,Architecture,3773424933
+477,Enzio,Ferrabosco,govoninedda@example.com,2004-10-20,F,2023,Mathematics,0825866032
+478,Alphons,Guicciardini,flora82@example.net,2002-12-23,Other,2019,Economics,+39 37767001515
+479,Germana,Bulzoni,pcimarosa@example.org,1995-12-10,M,2021,Architecture,+39 088398471
+480,Martina,Mazzi,roberta96@example.net,2005-02-25,Other,2020,Medicine,+39 3711632127
+481,Pierangelo,Grossi,storladivittorio@example.com,1996-01-11,M,2022,Law,+39 0566867347
+482,Lauretta,Pacelli,alessandro90@example.net,2005-06-08,M,2022,Computer Science,+39 361348645
+483,Sole,Rubbia,zalfonsi@example.com,1999-06-12,Other,2021,Engineering,0322343276
+484,Guglielmo,Botticelli,vsemitecolo@example.com,1999-05-01,M,2021,Engineering,34061248167
+485,Griselda,Babato,falierelisa@example.com,1995-04-26,F,2019,Law,+39 010634591
+486,Gionata,Tozzo,rossanapoerio@example.com,2003-11-16,M,2020,Computer Science,0823242953
+487,Pierluigi,Pace,panfilopaolucci@example.net,1998-03-21,F,2024,Physics,+39 01250893132
+488,Armando,Pietrangeli,jguinizzelli@example.org,2003-07-06,Other,2022,Architecture,0399108671
+489,Laura,Fiorucci,sophiainnocenti@example.com,2001-11-25,M,2019,Computer Science,0702639342
+490,Pierangelo,Combi,maccanelligiuseppe@example.org,1997-11-14,M,2020,Medicine,3512359712
+491,Sylvia,Missoni,tfranzese@example.com,1996-03-31,F,2020,Economics,3459411803
+492,Sabatino,Nolcini,agostinigiosue@example.net,1996-05-14,M,2020,Medicine,0549652802
+493,Tiziano,Tacchini,tina72@example.org,2002-03-02,Other,2022,Mathematics,381862415
+494,Telemaco,Lollobrigida,puccio44@example.net,1996-03-30,F,2023,Computer Science,0882562570
+495,Francesco,Condoleo,giacomettifiorenzo@example.org,2002-02-01,Other,2023,Engineering,0521276175
+496,Jolanda,Zamengo,fsatriani@example.org,2003-01-22,M,2021,Medicine,+39 0345513429
+497,Victoria,Franzese,trobbianimarisa@example.net,1995-01-07,Other,2021,Engineering,+39 0737137151
+498,Panfilo,Paltrinieri,missonieraldo@example.org,2001-05-26,F,2020,Mathematics,+39 07847749005
+499,Lisa,Cerutti,sophiabello@example.net,2000-11-14,F,2019,Computer Science,0571018964
+500,Ferdinando,Giulietti,bbruno@example.org,1999-05-19,F,2019,Medicine,+39 07216421469
+501,Donatello,Oliboni,paceubaldo@example.org,1999-03-10,F,2024,Computer Science,07766749915
+502,Diana,Fantozzi,fredi@example.org,1999-01-02,M,2021,Engineering,3783732787
+503,Raffaello,Botta,jmantegna@example.org,2003-03-22,Other,2024,Mathematics,370338649
+504,Antonino,Toselli,tonistopietro@example.com,2003-08-27,Other,2024,Law,+39 078994549
+505,Damiano,Scandone,michelafagiani@example.com,1996-06-30,M,2021,Law,+39 0316459775
+506,Giacomo,Fantini,guidottisylvia@example.net,2004-02-15,Other,2020,Architecture,+39 077380061
+507,Filippa,Sismondi,qpirelli@example.net,2005-12-31,Other,2022,Physics,054999564
+508,Durante,Angeli,costanzoanichini@example.net,2004-02-06,M,2019,Architecture,+39 373037236
+509,Leone,Scarfoglio,salvatorequerini@example.org,1995-06-01,F,2020,Computer Science,+39 0382277709
+510,Gaspare,Majorana,vberengario@example.org,2003-11-15,M,2019,Law,+39 35166679906
+511,Sebastiano,Toselli,tgiannelli@example.org,2005-06-20,F,2023,Medicine,+39 0761958147
+512,Simone,Nadi,broero@example.org,2004-02-22,Other,2022,Economics,3423757389
+513,Serena,Scotti,valentinamagnani@example.net,1995-05-30,Other,2020,Economics,3774657291
+514,Gelsomina,Soprano,fedelefilippelli@example.org,1999-01-02,M,2024,Law,033167433
+515,Micheletto,Gulotta,giorgia22@example.net,1998-01-24,M,2021,Medicine,+39 391156193
+516,Sergius,Guglielmi,mercedes50@example.net,2004-12-22,F,2024,Architecture,3509289107
+517,Coriolano,Camanni,tolentinocoluccio@example.org,2005-01-12,F,2021,Physics,+39 3757352471
+518,Fabrizia,Ortese,pierina21@example.org,2000-07-25,Other,2022,Law,3701603758
+519,Calcedonio,Infantino,lauretta65@example.net,2005-05-13,Other,2021,Mathematics,+39 03728632668
+520,Nadia,Opizzi,rubbiaennio@example.org,2003-02-26,F,2019,Medicine,+39 0315562600
+521,Aria,Bevilacqua,piero68@example.com,2001-10-03,M,2023,Economics,3512504897
+522,Evangelista,Florio,zmusatti@example.net,1998-08-08,M,2019,Law,32734108523
+523,Carmelo,Tornatore,umberto52@example.org,2002-05-31,F,2021,Architecture,+39 3501894348
+524,Lisa,Bianchini,giuliano85@example.org,2001-10-04,Other,2022,Physics,+39 3831749073
+525,Maurizio,Mannoia,gelsomina92@example.net,2002-09-26,F,2021,Architecture,0883315897
+526,Cirillo,Comencini,fpolizzi@example.org,1995-06-23,Other,2021,Medicine,+39 07612737189
+527,Annalisa,Travaglio,liannotti@example.com,1998-01-29,Other,2019,Mathematics,0774762287
+528,Domenico,Toselli,frescobaldirolando@example.com,2002-07-12,Other,2022,Law,+39 348285196
+529,Napoleone,Luzi,tresoldieraldo@example.org,2000-10-02,Other,2024,Physics,0555447020
+530,Vincenza,Marini,giampiero27@example.org,2005-09-07,M,2020,Architecture,+39 09315106795
+531,Melissa,Paolucci,wchiappetta@example.org,1995-05-23,M,2019,Engineering,3207725196
+532,Vittoria,Petralli,adriana07@example.net,2003-09-24,Other,2021,Law,352012094
+533,Fredo,Venditti,trentinfrancesco@example.com,1999-04-18,Other,2019,Physics,+39 0344820431
+534,Ornella,Ubaldi,pasquale90@example.com,2002-08-13,F,2021,Law,+39 05776260861
+535,Damiano,Calbo,ivancolletti@example.org,1999-12-24,M,2023,Physics,3231246202
+536,Laura,Biagi,ottavio15@example.org,2000-12-08,F,2022,Law,350554610
+537,Marcella,Ginese,wtomasini@example.net,2002-04-14,F,2020,Mathematics,37161405710
+538,Pier,Giannotti,jacuzziangelica@example.net,1995-04-17,Other,2020,Architecture,+39 049824967
+539,Melissa,Coardi,adriana23@example.net,2000-10-21,F,2023,Mathematics,3776870072
+540,Atenulf,Sonnino,caterina46@example.com,1997-12-08,F,2024,Architecture,+39 0958402891
+541,Paolo,Castiglione,lilianaviviani@example.com,1997-05-28,Other,2021,Architecture,0431985544
+542,Francesca,Migliaccio,giacobbe79@example.com,1997-03-30,M,2020,Mathematics,+39 3732097008
+543,Virginia,Stefanelli,fvarano@example.net,2000-01-26,M,2024,Architecture,+39 0900715696
+544,Rosa,Alighieri,scandonenapoleone@example.org,1995-12-26,Other,2021,Law,0122304533
+545,Gianpaolo,Tafuri,amleto47@example.net,2002-12-16,M,2023,Economics,+39 0113614982
+546,Flora,Ziani,baccioceri@example.net,2004-12-29,F,2020,Physics,+39 0354938438
+547,Valentina,Sansoni,renaulteva@example.net,2003-11-25,F,2023,Engineering,+39 35335664178
+548,Maria,Battelli,antoniolettiere@example.com,1996-05-12,M,2020,Engineering,056506351
+549,Graziella,Randazzo,grecogabriele@example.org,2003-11-12,F,2019,Law,0564110764
+550,Gioffre,Canil,vgiorgetti@example.org,2001-03-19,Other,2021,Architecture,0883319979
+551,Delfino,Briccialdi,balotellinicolo@example.com,2004-01-05,Other,2020,Mathematics,+39 3292070491
+552,Giorgia,Bertolucci,majoranaserafina@example.com,1995-09-27,F,2022,Architecture,0324963996
+553,Ronaldo,Rensi,morosinifernanda@example.net,2000-11-23,F,2022,Mathematics,+39 078385931
+554,Carolina,Boito,antoninaceci@example.net,1996-05-28,F,2024,Mathematics,058467972
+555,Nedda,Battisti,ceravololorenzo@example.net,2000-01-18,F,2024,Law,0881549824
+556,Chiara,Mozart,nanni08@example.net,1996-06-09,Other,2024,Physics,+39 0183388063
+557,Eugenia,Finetti,mortatifrancesco@example.net,2003-08-11,M,2022,Computer Science,36279599562
+558,Coluccio,Santi,tamborinigiancarlo@example.org,2004-04-28,M,2023,Physics,+39 3623793376
+559,Pasqual,Fallaci,orsiniagostino@example.org,1998-05-30,M,2020,Law,0141812470
+560,Amadeo,Filangieri,ippaziodraghi@example.org,2005-06-25,Other,2020,Law,341258323
+561,Rosaria,Iacobucci,arganrita@example.net,2005-08-16,Other,2021,Mathematics,+39 0701534735
+562,Vincentio,Ritacca,casaleemilio@example.org,1997-10-23,M,2024,Economics,+39 0424865593
+563,Mariana,Fattori,monica25@example.org,1996-05-27,Other,2021,Mathematics,+39 351642897
+564,Mercedes,Segrè,desiotorquato@example.com,2000-08-20,Other,2020,Physics,08618725574
+565,Beatrice,Pietrangeli,fogazzarogiancarlo@example.org,1996-12-02,Other,2023,Law,3755363469
+566,Rosaria,Palumbo,amalia12@example.org,2004-06-13,Other,2019,Computer Science,07758539086
+567,Roberto,Schicchi,xpizziol@example.com,1995-11-29,M,2024,Economics,05326027311
+568,Lando,Tassoni,lercarigianluigi@example.org,2002-04-21,M,2023,Medicine,+39 01950835344
+569,Franco,Cicala,agnolo44@example.com,2001-12-06,Other,2019,Architecture,3715690783
+570,Gianluigi,Foscari,hgiannotti@example.net,2004-12-20,Other,2023,Economics,34175153637
+571,Serena,Zaccagnini,panattaelladio@example.net,2002-03-14,F,2022,Engineering,+39 05507553665
+572,Bianca,Ariasso,cignarolieraldo@example.com,2004-01-10,Other,2022,Economics,07036186319
+573,Rocco,Marinetti,donacoluccio@example.net,2000-02-01,M,2024,Computer Science,+39 0159702314
+574,Gianpaolo,Maderno,santorioarturo@example.com,1996-10-09,F,2022,Architecture,+39 0395662127
+575,Ottavio,Foa,susannafo@example.com,2000-03-17,M,2021,Physics,3977299494
+576,Gaspare,Alfieri,riccardoboccherini@example.com,1998-07-04,Other,2021,Law,+39 088459777
+577,Ivo,Saraceno,imelda46@example.net,2005-12-09,F,2020,Law,+39 0737329672
+578,Panfilo,Battelli,valeriacuda@example.com,2000-10-10,Other,2019,Law,3351376811
+579,Toni,Modugno,ksalvemini@example.com,1997-09-17,F,2019,Economics,+39 08650701753
+580,Paride,Barillaro,gregoridamiano@example.net,2000-01-16,M,2020,Mathematics,+39 0572777112
+581,Sabatino,Liguori,faustoantonello@example.net,1995-07-27,F,2022,Medicine,+39 0414186212
+582,Ranieri,Odescalchi,giampierobaracca@example.net,1997-10-13,M,2021,Law,+39 0775081640
+583,Antonio,Paolucci,gionatapanatta@example.org,1997-02-16,M,2022,Architecture,+39 032206005
+584,Giancarlo,Caffarelli,lidiadesio@example.org,2000-08-04,F,2022,Computer Science,0881155836
+585,Dante,Giannetti,coriolanonotarbartolo@example.com,1996-01-04,F,2023,Architecture,+39 0123650633
+586,Flavia,Ligorio,antonello13@example.com,2005-11-03,M,2020,Law,32397189216
+587,Giovanna,Chiaramonte,federico57@example.org,1995-07-19,M,2021,Architecture,012499768
+588,Gianpaolo,Argentero,mascheronigilberto@example.net,2001-09-13,Other,2024,Architecture,3833910254
+589,Enzo,Panzera,evabarillaro@example.org,1998-03-16,Other,2019,Mathematics,3465245084
+590,Gianmarco,Montanari,gioachino38@example.org,1999-11-01,M,2021,Law,+39 3903968520
+591,Susanna,Strangio,ferragamoarnaldo@example.net,2003-07-26,F,2021,Computer Science,+39 371332129
+592,Tonino,Bossi,tschiavone@example.org,1999-06-29,M,2023,Engineering,+39 04816293493
+593,Guarino,Sollima,olivettiparide@example.com,1999-01-24,Other,2021,Mathematics,+39 08076896206
+594,Silvia,Brambilla,carolina82@example.net,1999-05-02,Other,2022,Economics,+39 05167474612
+595,Lauretta,Seddio,ermannofaugno@example.org,2004-04-03,Other,2024,Mathematics,+39 37558576657
+596,Livio,Bondumier,hbarozzi@example.com,1996-06-11,M,2022,Law,+39 04246458706
+597,Lolita,Gradenigo,sandrobaracca@example.com,2003-11-30,F,2023,Law,+39 363249724
+598,Alberico,Caruso,pausiniparide@example.net,2003-06-20,M,2020,Medicine,+39 08823626489
+599,Livio,Polesel,cantimorierika@example.net,2000-08-10,M,2019,Computer Science,3932436400
+600,Cipriano,Bonatti,atrillini@example.net,1996-07-15,Other,2021,Architecture,3446225222
+601,Tiziano,Capone,nzola@example.org,2000-10-28,F,2020,Physics,+39 018423467
+602,Bernardo,Magnani,papafavadelfino@example.com,1998-09-05,Other,2021,Physics,+39 057709377
+603,Augusto,Infantino,bassicipriano@example.org,1999-05-29,Other,2024,Economics,+39 06984775955
+604,Luchino,Giradello,gabriella66@example.net,2001-08-28,F,2023,Architecture,+39 3783551072
+605,Chiara,Castiglione,imelda35@example.com,2002-12-12,Other,2021,Architecture,08816305007
+606,Gianpaolo,Spadafora,wbova@example.com,2004-02-24,M,2021,Law,333164932
+607,Stefano,Broschi,roberta87@example.org,2002-07-22,M,2022,Economics,377217833
+608,Marcella,Bruscantini,rizzolilauretta@example.org,2003-12-08,Other,2024,Computer Science,+39 3505564341
+609,Vittorio,Stucchi,montesylvia@example.org,2001-09-10,F,2021,Engineering,+39 351956686
+610,Giuliano,Carpaccio,calogero11@example.com,2003-02-02,M,2023,Architecture,+39 3471952560
+611,Camilla,Ungaretti,rossanapedrazzini@example.com,1996-11-29,Other,2024,Medicine,3245289930
+612,Adele,Scaduto,ennio43@example.com,1996-08-28,Other,2020,Computer Science,0371942094
+613,Guglielmo,Sobrero,simonemaderno@example.net,2001-06-03,Other,2019,Engineering,0184523306
+614,Leonardo,Cuomo,vespaottone@example.com,1995-03-19,F,2021,Medicine,3387566184
+615,Imelda,Vespa,icagnotto@example.com,1996-09-12,F,2024,Engineering,+39 37784729272
+616,Giacobbe,Gaito,lolitaalmagia@example.com,1999-08-08,Other,2023,Architecture,+39 3382662017
+617,Arnaldo,Casadei,carla62@example.net,2004-10-15,Other,2024,Computer Science,0481013679
+618,Fiamma,Panicucci,scarfogliostefani@example.net,2002-11-30,M,2023,Engineering,053575011
+619,Severino,Tommaseo,alessiosokolov@example.com,2001-04-16,F,2024,Architecture,+39 388926764
+620,Manuel,Boccaccio,pellegrinoantonucci@example.com,2000-11-22,F,2021,Physics,018589813
+621,Sophia,Errigo,vittadelloriccardo@example.com,2000-02-26,Other,2021,Law,+39 0163293210
+622,Delfino,Tognazzi,mirco82@example.com,2002-07-31,Other,2024,Economics,+39 0494084875
+623,Valerio,Niggli,gloriacalarco@example.net,2001-11-03,F,2020,Engineering,+39 046103243
+624,Camilla,Oliboni,dionigi96@example.org,1998-02-16,Other,2021,Engineering,0521626716
+625,Adelasia,Fischetti,jacuzziemma@example.net,2005-07-23,F,2021,Engineering,+39 3855989266
+626,Nino,Aulenti,beppejovinelli@example.org,2002-09-28,Other,2022,Law,+39 3608615154
+627,Stella,Gelli,agostino16@example.org,2000-05-19,F,2023,Economics,37161128419
+628,Stefania,Lombardo,concetta10@example.org,1998-03-24,M,2023,Medicine,3715625887
+629,Giuliano,Aloisio,flaviaceci@example.org,2005-01-17,F,2021,Physics,0925405397
+630,Raimondo,Nitto,stebaldi@example.com,1998-04-04,M,2021,Mathematics,0883341461
+631,Beppe,Giulietti,deleddaaria@example.org,1998-11-19,F,2024,Economics,+39 3474870687
+632,Uberto,Tutino,pisacanealberto@example.net,2003-05-20,F,2020,Engineering,+39 3730685382
+633,Gianna,Trevisan,federicoborromeo@example.com,2004-04-14,Other,2021,Economics,+39 0881506761
+634,Martino,Greco,maccanellileonardo@example.com,1996-07-16,M,2023,Engineering,0522309638
+635,Ronaldo,Sraffa,nordioadriano@example.net,1997-09-20,M,2024,Engineering,0573451055
+636,Agnolo,Calvo,mstucchi@example.org,2002-02-26,M,2019,Mathematics,+39 0736170246
+637,Nico,Mannoia,pomponio28@example.com,1999-08-20,F,2024,Architecture,+39 0774722563
+638,Costantino,Faugno,annibale26@example.com,1996-02-16,Other,2020,Computer Science,3510023747
+639,Amalia,Taliercio,manuelpiazzi@example.net,2005-10-25,Other,2020,Medicine,0362110228
+640,Marisa,Ginese,moruccipomponio@example.net,2002-04-28,F,2022,Engineering,+39 0773744713
+641,Lina,Tornatore,gionatalollobrigida@example.org,2003-06-24,F,2021,Economics,366363718
+642,Silvia,Condoleo,dantecherubini@example.com,2002-03-30,M,2019,Engineering,+39 053532609
+643,Stefani,Berengario,hpistoletto@example.com,2000-12-31,Other,2024,Computer Science,+39 04385670801
+644,Graziano,Ortese,maurizio63@example.com,2005-03-29,M,2022,Physics,+39 04210005379
+645,Ciro,Ricciardi,giosuestrangio@example.com,2005-06-22,M,2022,Architecture,05491108259
+646,Vincenzo,Palazzo,federicaleopardi@example.org,1997-02-02,Other,2021,Computer Science,032112910
+647,Irma,Rusticucci,borromeoalina@example.net,1995-02-07,F,2023,Mathematics,054973820
+648,Piero,Vigliotti,victoria85@example.com,2005-05-30,F,2021,Architecture,351616176
+649,Caterina,Leonardi,jacopobeccheria@example.net,2002-03-11,Other,2023,Architecture,+39 3883678818
+650,Oreste,Zanazzo,mpiccio@example.com,2004-12-21,M,2023,Architecture,+39 0422029398
+651,Isabella,Trillini,leopoldo34@example.net,1998-01-22,M,2019,Law,0932123080
+652,Eugenia,Comolli,donato40@example.net,1996-10-27,Other,2022,Economics,+39 3773381055
+653,Isa,Vezzali,licia26@example.net,2003-01-22,M,2019,Law,0572005340
+654,Adele,Canali,ogucci@example.net,2003-11-13,F,2023,Engineering,+39 39773543923
+655,Lina,Ritacca,enrico71@example.com,1996-12-19,Other,2024,Medicine,+39 0784223970
+656,Lodovico,Cuzzocrea,paulinapertini@example.net,2004-04-10,F,2023,Law,+39 0187216371
+657,Lilla,Ammaniti,papafavaoreste@example.org,1995-12-22,F,2024,Mathematics,+39 3793002312
+658,Morena,Aloisio,venezianololita@example.com,1997-01-26,M,2022,Law,+39 04262797252
+659,Gioachino,Bertolucci,eliana81@example.org,2005-06-30,M,2019,Economics,+39 033284186
+660,Gianfranco,Armani,pompeopavarotti@example.org,1999-04-21,M,2022,Economics,331436172
+661,Claudio,Lombardo,beppe95@example.org,2005-09-12,F,2021,Computer Science,35001092289
+662,Filippo,Raurica,vincenzamanzoni@example.net,1997-12-07,Other,2021,Engineering,058314754
+663,Sophia,Condoleo,luciocomisso@example.com,1995-09-12,Other,2019,Architecture,341711964
+664,Luigi,Ceravolo,marisapavanello@example.com,1998-06-10,M,2022,Economics,0856769526
+665,Amalia,Tamburini,itutino@example.org,2002-09-28,M,2024,Economics,0319689310
+666,Gastone,Antonelli,anita72@example.org,1999-02-14,Other,2020,Engineering,+39 3735524723
+667,Ramona,Garzoni,cicaladanilo@example.net,2005-09-26,M,2022,Physics,+39 0606501919
+668,Amadeo,Comencini,elmo13@example.org,2000-02-07,Other,2023,Law,+39 09256227275
+669,Renzo,Andreozzi,costantino20@example.net,1999-08-31,Other,2023,Architecture,+39 09742820679
+670,Temistocle,Marrone,piersanticrispi@example.com,2003-06-30,Other,2024,Engineering,+39 088362369
+671,Ottone,Falier,scottisandro@example.com,2003-07-18,M,2024,Mathematics,3793620561
+672,Coluccio,Bosio,chiara50@example.org,2000-11-22,F,2023,Law,0376811393
+673,Amanda,Finotto,giuntigraziano@example.org,1995-11-16,Other,2019,Computer Science,+39 09227005104
+674,Paride,Tartini,luchinopepe@example.net,2004-04-17,Other,2023,Engineering,378321568
+675,Alfio,Pascarella,sbaresi@example.org,2001-06-03,Other,2020,Physics,+39 3397113327
+676,Michela,Chechi,jacopo59@example.com,1998-09-05,Other,2022,Mathematics,+39 350563399
+677,Antonella,Tamburini,anguillaraemilio@example.com,2002-08-18,M,2024,Architecture,+39 086117524
+678,Hugo,Ortese,camillo12@example.net,1996-01-08,Other,2022,Computer Science,05217472104
+679,Pasquale,Pizziol,ranieriovadia@example.net,2000-02-01,M,2023,Medicine,059168740
+680,Imelda,Zamengo,costalongaserena@example.org,2000-02-15,Other,2019,Architecture,0629613677
+681,Ruggero,Ughi,fcantimori@example.org,2002-07-18,F,2024,Computer Science,+39 38266365153
+682,Iolanda,Simeoni,ligoriorodolfo@example.org,1999-06-10,F,2019,Engineering,+39 3715723590
+683,Ornella,Opizzi,nsforza@example.org,2001-06-26,M,2019,Medicine,+39 375706442
+684,Bartolomeo,Legnante,tbragadin@example.net,1998-11-12,Other,2019,Computer Science,377068342
+685,Virginia,Renzi,marcella42@example.org,2005-06-25,M,2022,Computer Science,37146778250
+686,Annamaria,Fieramosca,collodiluigi@example.net,1998-03-21,F,2020,Physics,0123272754
+687,Umberto,Agazzi,ocavanna@example.com,2003-08-03,Other,2024,Medicine,+39 01613368233
+688,Franco,Angiolello,paoletta50@example.com,1999-03-14,F,2022,Medicine,08621776658
+689,Marina,Morabito,duranteroman@example.com,1999-03-19,M,2024,Physics,04189286669
+690,Simonetta,Calbo,cammaratacamillo@example.net,2002-04-30,F,2019,Physics,+39 0984617988
+691,Beatrice,Balbo,serena63@example.org,2001-01-09,F,2023,Physics,09326137176
+692,Adriano,Panatta,toninolopresti@example.com,2003-03-01,M,2019,Computer Science,055630600
+693,Monica,Palumbo,mario29@example.com,2005-12-21,F,2022,Medicine,+39 09336396022
+694,Patrizio,Merisi,raffaellogianinazzi@example.org,2000-12-18,F,2020,Engineering,+39 0865196483
+695,Carmelo,Cabrini,romanoagostino@example.net,2000-03-01,F,2020,Economics,+39 014198196
+696,Rodolfo,Odescalchi,ginogargallo@example.com,1997-02-11,Other,2019,Computer Science,+39 090364041
+697,Etta,Camiscione,saurocassandra@example.org,2004-01-29,Other,2022,Computer Science,+39 0365442115
+698,Ottone,Callegaro,aargenti@example.org,1997-09-12,M,2019,Mathematics,3774136652
+699,Lazzaro,Alonzi,florazola@example.net,2001-08-29,M,2022,Computer Science,+39 034455799
+700,Valerio,Gualandi,ferragamoclelia@example.org,1997-09-29,Other,2019,Medicine,+39 088282351
+701,Marcantonio,Cicilia,brunocelentano@example.com,1999-12-03,M,2023,Engineering,08243158478
+702,Pasqual,Ferragni,fedele34@example.com,2003-06-17,M,2020,Economics,+39 09594237665
+703,Donna,Canil,mriccardi@example.net,1997-08-17,Other,2023,Law,05917208446
+704,Amadeo,Carocci,palomamimun@example.com,2001-06-23,Other,2024,Law,+39 0585313551
+705,Agnolo,Metella,monduzzigiampaolo@example.com,1997-08-28,F,2020,Engineering,351038164
+706,Claudio,Zamengo,lauretta91@example.net,1999-08-21,F,2021,Computer Science,3396553307
+707,Guglielmo,Pulci,catenazzirocco@example.org,2001-03-30,Other,2024,Physics,096263904
+708,Romolo,Lovato,rosaliapinamonte@example.org,2002-01-08,Other,2022,Architecture,+39 05750171645
+709,Pasqual,Bottaro,silvio90@example.com,1995-07-12,F,2024,Medicine,363771591
+710,Antonio,Altera,colucciominiati@example.net,2003-10-24,Other,2021,Medicine,044421358
+711,Giuliano,Battaglia,belluccileopoldo@example.org,1999-07-31,M,2021,Medicine,0573964221
+712,Lucio,Comolli,qsaffi@example.org,1997-01-23,Other,2022,Engineering,+39 094177457
+713,Giustino,Malatesta,niscoromnianita@example.org,2004-07-10,M,2021,Physics,+39 3621170306
+714,Francesco,Squarcione,morriconegiacinto@example.net,2004-01-14,F,2019,Medicine,3204728126
+715,Rocco,Toselli,melinapiccinni@example.org,2005-11-08,F,2023,Physics,+39 0536624911
+716,Lucrezia,Capone,alderanoscaduto@example.org,1999-05-10,M,2021,Engineering,014178754
+717,Michelangelo,Ricolfi,enzopetrucci@example.net,1998-09-14,Other,2019,Architecture,087450745
+718,Federica,Pasolini,sferrara@example.org,2004-07-01,F,2019,Engineering,0419489781
+719,Fabia,Grasso,galileidamiano@example.org,1995-07-31,F,2022,Computer Science,+39 09414318136
+720,Panfilo,Calvo,liviainzaghi@example.com,2004-10-18,M,2020,Engineering,+39 039354940
+721,Tiziano,Sinisi,serena32@example.com,2000-05-17,M,2021,Economics,+39 03822572060
+722,Federigo,Iannotti,donatonigiovanna@example.org,2005-09-24,M,2020,Engineering,3701790731
+723,Pierina,Antonelli,romana38@example.net,2005-10-15,Other,2019,Architecture,+39 38321145757
+724,Giosuè,Oscuro,wandreozzi@example.com,2005-04-03,M,2024,Engineering,350589714
+725,Piergiorgio,Galuppi,micheletanzini@example.org,1999-06-13,M,2023,Law,+39 09416531318
+726,Vittoria,Salata,giustinonavone@example.com,2003-09-12,F,2022,Architecture,0961644309
+727,Raffaele,Santorio,ivo10@example.com,2000-12-25,Other,2021,Economics,+39 07928498271
+728,Nicoletta,Majorana,sansoniannibale@example.org,1997-12-07,F,2023,Architecture,3793910745
+729,Fortunata,Abate,gregorioedoardo@example.com,2000-03-23,M,2024,Architecture,3558821429
+730,Biagio,Maderna,amedeosforza@example.com,2003-07-17,F,2020,Law,+39 39266614425
+731,Ninetta,Cilea,giorgiochittolini@example.com,1998-07-05,F,2019,Engineering,+39 0549414976
+732,Cipriano,Cicilia,gmazzi@example.net,2003-04-25,M,2019,Economics,079567667
+733,Marisa,Pulci,cimarosadiana@example.com,2001-03-16,Other,2023,Medicine,+39 09428529802
+734,Patrizio,Albertini,dtrapani@example.org,1998-04-24,M,2020,Law,+39 01834159195
+735,Stefani,Bignardi,torlonialoretta@example.net,1997-07-31,F,2023,Engineering,+39 366382872
+736,Leone,Mattarella,spallanzanieleanora@example.net,2000-08-07,Other,2024,Law,+39 034310291
+737,Gastone,Cammarata,garmellini@example.com,1997-11-20,F,2024,Architecture,0183146729
+738,Giulia,Rosmini,righiennio@example.net,2000-03-02,M,2024,Law,+39 0422232887
+739,Jacopo,Luxardo,tacchininanni@example.net,1996-11-24,M,2024,Architecture,073161766
+740,Ippazio,Saragat,zecchiniottavio@example.org,1997-01-23,Other,2024,Computer Science,0159705274
+741,Ermes,Nugnes,mauriliotrillini@example.com,2000-11-16,M,2019,Computer Science,+39 04025957241
+742,Rosa,Sordi,mserlupi@example.net,2003-07-28,M,2022,Physics,+39 09418842591
+743,Antonino,Badoglio,giannicaffarelli@example.net,2004-06-13,Other,2020,Mathematics,+39 0861753316
+744,Azeglio,Bixio,damiano01@example.com,2002-12-06,M,2019,Engineering,0975025172
+745,Gabriele,Grimani,rromiti@example.com,2000-09-02,F,2021,Computer Science,+39 042626831
+746,Gastone,Balotelli,vincenzaagostini@example.com,2001-12-05,Other,2024,Architecture,0925815283
+747,Antonietta,Sgalambro,michele98@example.org,2002-05-24,F,2019,Computer Science,+39 0774661911
+748,Danilo,Tarantino,arnaldoveltroni@example.com,2000-12-19,Other,2022,Computer Science,+39 0444446511
+749,Vittorio,Goldoni,pasqual90@example.net,1995-03-10,Other,2024,Economics,+39 09574005630
+750,Elladio,Fittipaldi,maria03@example.com,2001-01-03,F,2019,Medicine,+39 3919905162
+751,Greco,Bassi,barberinistefano@example.net,2004-01-16,M,2019,Mathematics,+39 330567430
+752,Matilda,Ferrazzi,jantonetti@example.com,2000-11-17,M,2020,Engineering,+39 072162668
+753,Raimondo,Casagrande,mauro35@example.com,2001-12-13,Other,2021,Law,+39 0461319038
+754,Nina,Anguillara,paolettabettin@example.org,1997-12-30,F,2019,Law,+39 0357240552
+755,Clelia,Petruzzi,qcastellitto@example.org,2005-10-04,F,2022,Engineering,+39 05083753753
+756,Vincentio,Interminei,ilaria88@example.org,2002-10-26,M,2021,Mathematics,+39 057869741
+757,Rosalia,Treccani,libertovirgilio@example.org,2002-05-01,Other,2019,Mathematics,+39 0592037710
+758,Greco,Lettiere,fmantegna@example.org,1999-07-19,F,2022,Architecture,3533967067
+759,Gianfranco,Fo,qfallaci@example.com,1995-08-18,Other,2019,Physics,+39 3344085094
+760,Maria,Babato,liliana96@example.com,1995-12-05,F,2022,Law,+39 39118648792
+761,Orazio,Schicchi,donatelloanguissola@example.com,2001-05-06,M,2023,Computer Science,0313845965
+762,Graziano,Gregori,catenazzilivio@example.net,1997-07-30,M,2024,Architecture,33114277000
+763,Micheletto,Solari,pierangelobiagi@example.net,1998-01-15,M,2019,Economics,+39 0535985174
+764,Giuliano,Taliani,gianluigidruso@example.org,2005-01-31,Other,2023,Computer Science,+39 0451028790
+765,Augusto,Guidone,alderano58@example.net,1997-01-04,F,2019,Engineering,+39 0965351181
+766,Gilberto,Fischetti,antonietta56@example.org,2001-08-01,M,2024,Medicine,37914205955
+767,Ruggiero,Majewski,curcinanni@example.org,2005-06-01,M,2021,Physics,3760290198
+768,Lauretta,Tomasetti,giampiero69@example.org,2001-04-28,M,2023,Medicine,+39 0701139898
+769,Rossana,Tron,sermontiflora@example.net,2002-08-05,Other,2021,Medicine,05664394333
+770,Rolando,Medici,giustirenzo@example.net,2003-06-22,Other,2020,Mathematics,0586158817
+771,Ricciotti,Proietti,antoniacavalcanti@example.net,2000-08-13,Other,2021,Computer Science,+39 3276929445
+772,Biagio,Pizzetti,jtirabassi@example.net,1996-02-05,F,2020,Mathematics,3516327024
+773,Marina,Vismara,icallegaro@example.org,1998-10-27,Other,2023,Medicine,01312128862
+774,Pasquale,Volta,laramagnani@example.org,2005-11-12,F,2019,Economics,350959991
+775,Loretta,Nonis,opizziol@example.com,2003-10-15,F,2022,Engineering,054472298
+776,Virginia,Alfieri,gianna76@example.com,1998-12-28,Other,2022,Medicine,0418941345
+777,Annetta,Trapani,ulucchesi@example.com,1997-01-30,Other,2023,Medicine,38322036891
+778,Mattia,Lucarelli,danilolupo@example.com,1995-12-18,Other,2021,Engineering,077432449
+779,Gelsomina,Ligorio,ciprianofoconi@example.net,2002-12-30,M,2019,Economics,+39 0141908830
+780,Napoleone,Fiorucci,antonietta67@example.net,1996-09-23,F,2024,Physics,+39 37107411771
+781,Stefani,Ciani,lisa15@example.org,2003-04-18,F,2021,Law,+39 3431528548
+782,Isa,Medici,rismondociro@example.net,1996-03-12,M,2019,Economics,0423800323
+783,Giustino,Segni,sebastianofaranda@example.net,1999-12-27,F,2021,Mathematics,0541231831
+784,Silvestro,Zabarella,jolandaemanuelli@example.org,1996-06-26,M,2020,Medicine,3614969358
+785,Tina,Mantegazza,teresamaggioli@example.net,2000-01-13,Other,2023,Medicine,0832695871
+786,Costanzo,Luna,usaffi@example.org,1996-02-28,M,2019,Law,03432751527
+787,Cecilia,Polizzi,alphonsmaderna@example.com,2001-03-20,M,2023,Law,+39 35016085467
+788,Pietro,Piacentini,arnulfo47@example.net,2004-09-07,F,2019,Economics,+39 057504763
+789,Melina,Capone,domenico98@example.org,1999-08-22,F,2019,Engineering,+39 390615581
+790,Milo,Ungaretti,ermenegildovalentino@example.com,2001-05-31,Other,2020,Medicine,+39 054425563
+791,Amleto,Aporti,tassoniparide@example.com,1996-11-25,M,2021,Economics,+39 0375440331
+792,Paoletta,Papafava,vchechi@example.com,1998-01-04,F,2020,Mathematics,+39 021860089
+793,Lolita,Peranda,ritamazzanti@example.com,1996-11-15,F,2021,Medicine,0881044739
+794,Sabatino,Paolini,pomponio13@example.com,1998-05-12,F,2019,Law,0824488366
+795,Niccolò,Vergerio,samelegianfranco@example.net,1997-10-27,M,2024,Architecture,+39 0732375795
+796,Emilio,Brancaccio,zamengofabrizio@example.org,2001-08-29,Other,2020,Architecture,0962312698
+797,Atenulf,Taccola,piergiorgio45@example.org,1996-03-14,M,2021,Computer Science,+39 0571996048
+798,Telemaco,Mazzi,ludovicoscalera@example.net,2005-08-22,F,2021,Medicine,0881811612
+799,Ernesto,Travia,delluccigaetano@example.com,2004-01-07,F,2022,Law,+39 0161672876
+800,Agnolo,Malenchini,roccalando@example.net,1999-10-30,Other,2023,Physics,0883595928
+801,Giulietta,Fittipaldi,ugolino94@example.com,1998-05-15,F,2023,Engineering,0431522876
+802,Ferdinando,Conti,aboitani@example.com,2000-05-16,F,2020,Medicine,+39 0426187519
+803,Ermenegildo,Boiardo,erika83@example.com,2005-11-11,F,2021,Architecture,+39 35053446954
+804,Annamaria,Vendetti,beppecorradi@example.org,2005-11-07,Other,2020,Law,+39 05362491259
+805,Gemma,Sforza,fabrizioacerbi@example.org,1999-03-21,F,2022,Law,+39 0322922271
+806,Virginia,Berlusconi,tulliorosselli@example.com,1996-04-11,Other,2020,Physics,05724813867
+807,Michelangelo,Mazzacurati,virgilio19@example.org,2002-08-24,Other,2019,Architecture,+39 3715426874
+808,Anita,Rocca,ferdinando05@example.com,2005-07-29,Other,2020,Architecture,3436398362
+809,Gabriele,Roth,vincentio30@example.net,2003-12-12,F,2024,Mathematics,05731548007
+810,Paride,Battelli,guglielmo09@example.org,2004-03-08,F,2024,Architecture,097577278
+811,Napoleone,Badoer,isaeco@example.org,1996-07-24,Other,2021,Engineering,+39 0751070513
+812,Mariano,Mercalli,biancaottino@example.net,1997-10-31,Other,2020,Medicine,+39 3713660131
+813,Fedele,Ruffini,leonetticoncetta@example.org,2003-11-07,F,2019,Architecture,0400448517
+814,Annunziata,Scaramucci,carullocarlo@example.org,2001-09-15,F,2023,Medicine,+39 0422590207
+815,Biagio,Gradenigo,romina32@example.com,2000-12-28,Other,2024,Medicine,+39 0704242953
+816,Guarino,Filippelli,laureanoguidotti@example.net,2001-02-04,M,2021,Mathematics,05221759582
+817,Amleto,Pavarotti,adelefracci@example.net,1996-03-23,M,2024,Law,0578435881
+818,Giuliano,Gaito,cgulotta@example.org,1996-11-12,Other,2023,Computer Science,+39 0812795599
+819,Luigi,Campano,susanna02@example.com,2001-04-25,Other,2024,Medicine,0574512548
+820,Flavio,Argenti,lsaraceno@example.net,2005-11-04,F,2022,Mathematics,34467345974
+821,Annibale,Giannuzzi,pulcipompeo@example.com,1995-02-13,M,2021,Engineering,096202824
+822,Domenico,Montecchi,buonaurolodovico@example.org,2000-09-22,Other,2023,Engineering,078462702
+823,Leone,Martucci,falloppiogianpietro@example.org,1999-12-31,F,2022,Architecture,03223285021
+824,Sabatino,Vidoni,efrescobaldi@example.net,2003-08-30,Other,2023,Physics,37107316225
+825,Viridiana,Longhena,ipertile@example.org,1998-11-13,M,2022,Mathematics,0832903925
+826,Massimiliano,Tasso,pezzalibeppe@example.net,1998-04-25,F,2019,Mathematics,+39 03647303416
+827,Fiamma,Errigo,scontrafatto@example.com,2004-04-28,Other,2020,Law,3377046228
+828,Rosario,Bramante,giuseppina16@example.org,1998-07-01,F,2022,Engineering,+39 0566298676
+829,Piersanti,Berrè,pietro41@example.net,2000-11-04,F,2021,Architecture,086257585
+830,Pietro,Turci,jbottaro@example.org,1996-02-04,F,2024,Architecture,3715943896
+831,Ronaldo,Lombardi,cassarastella@example.com,1998-07-30,M,2021,Computer Science,0587095464
+832,Alessandra,Interminei,landonotarbartolo@example.com,2004-02-01,Other,2019,Computer Science,+39 07765409103
+833,Federico,Branciforte,cecililla@example.org,2004-07-10,F,2024,Mathematics,0771457930
+834,Marcantonio,Palmisano,comenciniconcetta@example.net,2002-08-05,M,2024,Engineering,+39 070815466
+835,Ludovica,Guarneri,rismondodaniele@example.org,2000-10-14,M,2023,Physics,05499883093
+836,Maria,Romagnoli,ludovica24@example.net,1998-09-17,Other,2022,Architecture,+39 0974624403
+837,Melissa,Porzio,guglielmointeriano@example.com,1997-08-07,F,2024,Physics,0324330539
+838,Ramona,Scaduto,imonduzzi@example.com,1997-02-02,Other,2024,Medicine,3760805557
+839,Romolo,Tarantino,vitodonati@example.net,1999-06-09,M,2024,Engineering,0516091781
+840,Ludovica,Trussardi,leopoldo45@example.com,2000-01-16,Other,2022,Medicine,01412992996
+841,Marina,Ariasso,angelina73@example.com,1995-01-19,Other,2020,Engineering,+39 0691163312
+842,Marisa,Pietrangeli,wnievo@example.org,1998-02-14,Other,2019,Mathematics,35109455183
+843,Sole,Piovani,sscarlatti@example.com,2003-12-19,Other,2020,Law,+39 3500264087
+844,Giuliana,Caironi,aprodi@example.com,1998-08-28,M,2022,Mathematics,+39 3517093290
+845,Manuel,Greco,antoniaserlupi@example.net,1997-12-10,Other,2022,Law,+39 371650968
+846,Roman,Pacillo,federicosermonti@example.net,2001-09-11,F,2023,Medicine,+39 0571241037
+847,Giulietta,Ruffini,nataliaeco@example.com,2001-08-01,M,2021,Law,+39 390952371
+848,Giuliana,Pisano,epavarotti@example.com,2004-06-25,F,2023,Physics,3500819807
+849,Lamberto,Pezzali,ortesepasqual@example.net,2004-02-16,Other,2024,Economics,076511249
+850,Mirko,Pontecorvo,elmo37@example.org,2005-04-20,Other,2023,Mathematics,03245177357
+851,Marco,Salieri,antonella49@example.org,2002-07-15,M,2021,Mathematics,+39 03718403542
+852,Antonella,Marini,rrosselli@example.com,1997-09-04,F,2019,Physics,+39 347229464
+853,Serafina,Franscini,enrico90@example.com,1999-03-10,Other,2020,Medicine,34188679228
+854,Nico,Papetti,hdoglioni@example.com,1999-09-10,Other,2020,Medicine,+39 0824601533
+855,Enzio,Lettiere,ferruccimichele@example.com,1999-09-29,M,2022,Physics,0925083351
+856,Marcello,Tomaselli,lamborghiniangelica@example.net,2001-03-22,M,2022,Economics,+39 3701079832
+857,Graziella,Gotti,graziellasaraceno@example.org,1996-07-28,M,2021,Architecture,+39 097548413
+858,Valerio,Marcacci,folettigianluigi@example.org,2001-12-12,M,2021,Computer Science,0789180511
+859,Rembrandt,Brambilla,gfibonacci@example.net,2000-06-07,M,2020,Medicine,+39 09657490913
+860,Bianca,Saraceno,gremesemargherita@example.com,2005-10-22,Other,2023,Architecture,0852587844
+861,Massimiliano,Leone,elena71@example.org,1999-08-03,Other,2022,Medicine,0115877224
+862,Cesare,Ruberto,etta82@example.org,2002-12-18,F,2022,Physics,+39 32233484519
+863,Giacobbe,Costalonga,ermenegildo36@example.org,1995-12-05,Other,2019,Engineering,+39 09925879637
+864,Simonetta,Marconi,ennio45@example.net,1998-04-11,M,2021,Engineering,3710574696
+865,Mariana,Piovani,pizziolmichelangelo@example.net,2001-01-11,F,2020,Architecture,+39 37837403340
+866,Ludovico,Renier,jmodugno@example.net,2001-05-05,Other,2022,Mathematics,+39 389398741
+867,Ernesto,Modigliani,csegni@example.net,2001-06-03,M,2021,Law,361734996
+868,Arsenio,Moschino,adele57@example.com,2001-01-29,M,2024,Architecture,+39 0802156229
+869,Annamaria,Brunelleschi,ugovoni@example.net,2001-02-15,M,2022,Mathematics,09338402153
+870,Fiorino,Micheletti,dgentilini@example.com,2003-04-03,Other,2020,Economics,0425449026
+871,Paolo,Spinelli,trottaatenulf@example.net,2004-10-23,M,2022,Economics,01249608541
+872,Lolita,Borromini,zaccagninimelina@example.org,1998-11-28,M,2022,Mathematics,+39 3898197934
+873,Rosario,Salvini,fernandamontalcini@example.org,2003-09-12,M,2020,Law,+39 3520957869
+874,Lando,Alboni,aantonini@example.org,2004-08-27,Other,2023,Medicine,07652439539
+875,Eraldo,Farnese,geronimomascagni@example.org,1996-11-10,Other,2020,Engineering,+39 01318902815
+876,Gianmarco,Fornaciari,leopoldodalla@example.com,2004-02-15,M,2019,Law,04535027103
+877,Nino,Bembo,zrosiello@example.org,2000-12-20,F,2023,Physics,+39 324691128
+878,Maria,Foscari,stefanellilucia@example.net,1998-08-18,Other,2021,Economics,34856331878
+879,Costanzo,Saracino,aldobrandinino@example.com,2001-06-03,F,2023,Mathematics,3776155414
+880,Iolanda,Branciforte,bserao@example.com,1996-07-09,F,2019,Economics,016523290
+881,Elladio,Segni,binaghicassandra@example.org,2004-09-21,Other,2020,Physics,059962622
+882,Mirco,Capecchi,amadeotamburini@example.org,1997-10-19,M,2024,Law,0734549500
+883,Veronica,Segrè,collinapier@example.org,2004-04-16,M,2024,Medicine,3229822103
+884,Piero,Boezio,silvestrironaldo@example.com,2000-06-27,M,2023,Economics,03639047728
+885,Mirko,Caffarelli,vtacchini@example.net,2002-01-15,F,2022,Architecture,+39 0353822314
+886,Vanessa,Campise,gianlucagregori@example.org,1995-11-06,Other,2019,Medicine,05737988926
+887,Nico,Columbo,pavanelloelvira@example.org,2000-10-12,Other,2021,Law,+39 0421020325
+888,Antonietta,Solimena,mmuratori@example.net,2000-02-06,F,2021,Computer Science,07823794818
+889,Martino,Morellato,giovannimorrocco@example.com,2004-09-29,Other,2019,Architecture,3341584150
+890,Cesare,Gentili,hcapuana@example.net,2002-02-13,Other,2024,Law,0355476818
+891,Fulvio,Civaschi,mauraantonacci@example.org,2004-07-14,M,2023,Medicine,0884929888
+892,Gianmarco,Turchi,nicocundari@example.org,1997-06-11,F,2020,Architecture,+39 35179328930
+893,Pasquale,Malenchini,atrentin@example.com,1998-01-04,F,2021,Law,0571240143
+894,Atenulf,Poerio,emiliosolimena@example.org,2001-02-19,Other,2020,Architecture,+39 0731266931
+895,Gianluca,Leopardi,vincenzapigafetta@example.org,2003-11-03,F,2024,Computer Science,+39 0429724508
+896,Claudio,Semitecolo,fortunataroncalli@example.com,1995-07-08,M,2024,Architecture,+39 0919721544
+897,Costanzo,Schiavo,tdibiasi@example.net,1995-03-08,M,2020,Architecture,32043811936
+898,Pierpaolo,Bettin,littizzettorosaria@example.net,2000-02-13,M,2022,Engineering,3511485641
+899,Ciro,Spanevello,bettinataliani@example.org,2002-09-21,M,2024,Economics,33541789990
+900,Chiara,Canil,cadornadanilo@example.org,1996-10-13,F,2019,Law,0942966057
+901,Pasqual,Rienzo,gagginiantonella@example.org,1997-10-22,M,2021,Physics,+39 35165146045
+902,Mauro,Grasso,riccardo05@example.com,1995-08-01,F,2024,Economics,32323885621
+903,Mariano,Nievo,lucianomarrone@example.org,2003-02-21,Other,2020,Medicine,+39 35186597237
+904,Maurizio,Morellato,wopizzi@example.org,2002-05-08,M,2024,Mathematics,+39 0571013948
+905,Paride,Borroni,carmelobuonauro@example.net,1995-01-05,M,2022,Mathematics,35334258521
+906,Rosina,Magrassi,mocciagianluca@example.com,1996-06-27,Other,2020,Architecture,+39 048182407
+907,Gioele,Gelli,jgaggini@example.org,1995-02-08,M,2024,Law,0481097762
+908,Sandra,Travaglio,vpederiva@example.com,2004-02-29,M,2022,Physics,3904655351
+909,Ludovico,Gradenigo,ciprianotomaselli@example.net,2000-05-10,M,2020,Medicine,0905193584
+910,Aria,Bernardini,fromiti@example.net,1996-01-01,Other,2019,Mathematics,0185208787
+911,Stella,Comisso,nolcinibaccio@example.net,1998-07-07,F,2021,Physics,0925409763
+912,Fortunata,Salvo,adele45@example.org,1999-04-17,M,2024,Physics,0365895099
+913,Dante,Bondumier,trussardipiergiuseppe@example.net,1995-10-08,Other,2023,Computer Science,+39 34433922011
+914,Cesare,Pininfarina,ypistoletto@example.net,2001-11-04,Other,2020,Architecture,0364521454
+915,Telemaco,Buonauro,giuliopigafetta@example.org,1998-12-09,Other,2020,Physics,+39 0583157180
+916,Anita,Bianchi,cesare20@example.net,2005-04-25,F,2023,Architecture,+39 0115640991
+917,Francesco,Tarantini,adelasiagaleati@example.com,2004-08-23,M,2019,Mathematics,+39 3770295922
+918,Paoletta,Russo,barozziadele@example.org,1996-07-27,M,2023,Medicine,371141529
+919,Stefano,Ferragni,dariamorellato@example.com,1998-12-10,F,2021,Physics,3297181532
+920,Paulina,Stradivari,nadiapiovani@example.org,1997-10-11,F,2024,Mathematics,01847918188
+921,Evangelista,Filzi,ludovico27@example.org,1997-10-13,Other,2023,Economics,37146666101
+922,Ludovico,Zamorani,tpellegrini@example.com,2003-09-26,Other,2019,Economics,3240803140
+923,Vittorio,Babbo,marcacciorlando@example.org,1997-04-21,Other,2023,Engineering,3776806880
+924,Giampaolo,Calarco,ofantoni@example.net,2003-05-22,F,2021,Computer Science,0193739903
+925,Vittoria,Carullo,adelmo35@example.org,2003-10-16,M,2022,Medicine,379335602
+926,Donna,Guglielmi,nmastandrea@example.net,1996-04-06,M,2022,Mathematics,0735066644
+927,Cecilia,Altera,sbassi@example.com,2000-12-03,M,2021,Law,+39 334311127
+928,Adelasia,Monaco,lorettaguariento@example.net,1996-06-24,F,2023,Medicine,054184494
+929,Paolo,Finotto,vittadellorossana@example.com,1999-02-05,Other,2024,Physics,+39 035807711
+930,Roberta,Pedrazzini,brunoboito@example.org,2003-07-22,F,2019,Computer Science,098457279
+931,Marissa,Foà,antonello90@example.org,2001-08-02,M,2019,Economics,3755425736
+932,Eraldo,Maffei,gattofiorino@example.net,1997-06-02,M,2019,Medicine,+39 0574707138
+933,Emilio,Verri,arturo11@example.com,2000-09-06,F,2024,Medicine,+39 351325502
+934,Adriano,Parri,zanichelliarturo@example.com,1999-10-01,Other,2022,Mathematics,+39 37330981094
+935,Giuseppina,Pederiva,rgioberti@example.com,2002-03-08,Other,2023,Physics,0578772783
+936,Ivan,Druso,kguarneri@example.com,1998-02-10,M,2021,Mathematics,+39 0771420762
+937,Rosalia,Niscoromni,pellegrinopulci@example.com,2000-09-25,M,2020,Law,3447767556
+938,Lidia,Turati,gioelegagliardi@example.net,1999-05-20,Other,2024,Mathematics,+39 09253957853
+939,Panfilo,Cipolla,icanova@example.net,1998-06-24,Other,2022,Engineering,0547960338
+940,Flora,Pausini,cesposito@example.org,1995-08-26,M,2019,Medicine,+39 071924926
+941,Piergiorgio,Mercalli,vgozzano@example.org,1996-04-20,F,2023,Computer Science,056599801
+942,Alessandro,Alighieri,montanariserena@example.org,1998-06-20,Other,2024,Physics,3760532349
+943,Luchino,Sabbatini,tmorgagni@example.org,1996-05-04,M,2024,Physics,05491822212
+944,Annamaria,Viola,slollobrigida@example.org,2002-11-13,M,2020,Architecture,+39 33427102662
+945,Marisa,Antonucci,ranieri99@example.org,2005-09-08,F,2023,Economics,3505079551
+946,Federigo,Chinnici,giorgia62@example.org,1996-11-14,F,2020,Economics,+39 37765415902
+947,Mirco,Grimani,ubaldolittizzetto@example.net,2003-03-22,M,2019,Law,+39 08325203475
+948,Annibale,Lattuada,vbotticelli@example.net,2004-01-19,F,2021,Mathematics,+39 03629090436
+949,Osvaldo,Barcaccia,ida65@example.com,1997-12-13,Other,2023,Mathematics,0735525484
+950,Goffredo,Brambilla,zbrenna@example.net,2000-07-25,F,2023,Law,375581021
+951,Federigo,Palombi,cossigaantonietta@example.org,1995-08-16,F,2023,Physics,+39 375610059
+952,Berenice,Scaduto,michela19@example.org,1999-02-15,M,2021,Mathematics,+39 3682312113
+953,Giacobbe,Benigni,pederivaludovico@example.net,2005-01-10,Other,2024,Mathematics,+39 0813792742
+954,Tonino,Albertini,durantegaetano@example.com,1997-07-24,Other,2023,Computer Science,+39 379189311
+955,Sandra,Migliaccio,ettoreperuzzi@example.net,1995-06-30,M,2020,Computer Science,0965684365
+956,Virgilio,Aldobrandi,ignazio21@example.org,2000-04-16,F,2022,Physics,+39 085509617
+957,Lucio,Opizzi,iacovellililla@example.com,1997-01-03,M,2023,Medicine,0585757478
+958,Gianluigi,Donatoni,niscoromnipierangelo@example.com,1997-07-08,F,2020,Medicine,0572677726
+959,Alfio,Cilea,orazio26@example.com,2005-04-09,Other,2021,Economics,+39 077322923
+960,Ottone,Sermonti,grecomorellato@example.org,2004-04-06,M,2023,Law,+39 086162484
+961,Sergius,Tarchetti,krocca@example.com,1996-05-04,Other,2024,Computer Science,+39 0584115792
+962,Ugolino,Tagliafierro,piermariastorladi@example.org,1997-01-04,M,2023,Computer Science,351625496
+963,Virgilio,Lombardo,liliana52@example.com,2005-09-12,F,2019,Architecture,0185075633
+964,Sylvia,Mazzeo,jliverotti@example.com,2004-09-17,F,2021,Law,363325939
+965,Severino,Zanzi,uantonioni@example.net,1995-12-20,Other,2022,Computer Science,+39 07129518791
+966,Roberto,Pelli,morenaleopardi@example.net,1999-02-20,M,2021,Economics,+39 05870733058
+967,Ennio,Lattuada,sebastiano59@example.net,2003-04-18,Other,2020,Architecture,+39 377339914
+968,Venancio,Terragni,gionata66@example.net,1999-02-17,Other,2022,Engineering,+39 0547432401
+969,Nanni,Scarpetta,riccardopascarella@example.net,2003-03-20,Other,2020,Physics,+39 09637514734
+970,Ettore,Cerquiglini,alderano10@example.com,1995-01-27,F,2019,Engineering,05882568052
+971,Marcantonio,Baracca,luigi99@example.org,2001-01-27,F,2024,Computer Science,+39 342271122
+972,Laura,Gibilisco,ommamichele@example.com,2005-08-31,F,2019,Medicine,+39 0736517686
+973,Griselda,Costanzi,fogazzaroricciotti@example.org,2004-07-09,Other,2024,Economics,+39 322433080
+974,Sante,Basso,galiazzomaria@example.org,1996-03-01,M,2023,Engineering,+39 37722855607
+975,Alfio,Pozzecco,bartoligalasso@example.net,1999-09-16,F,2019,Physics,+39 0431397058
+976,Vittoria,Dallara,jfrescobaldi@example.net,2002-12-24,F,2019,Computer Science,+39 3829448582
+977,Margherita,Guarato,gabriele54@example.com,2005-05-01,M,2023,Medicine,+39 3304707983
+978,Costanzo,Bassi,vcanetta@example.org,2002-11-10,F,2022,Mathematics,+39 3209439450
+979,Antonella,Grifeo,tullioariosto@example.com,2001-07-06,M,2023,Physics,+39 04342537679
+980,Marcella,Deledda,jsolari@example.net,2002-02-23,F,2019,Computer Science,388319100
+981,Guglielmo,Abatantuono,renzo69@example.org,1999-11-17,Other,2020,Engineering,+39 0171533656
+982,Fiamma,Argento,marta01@example.com,1998-04-09,F,2021,Medicine,+39 052273107
+983,Costanzo,Brichese,rolandovolterra@example.com,2002-11-10,Other,2021,Law,0125971236
+984,Amadeo,Baresi,drighi@example.com,2000-01-29,F,2020,Mathematics,+39 3783090147
+985,Nina,Interminei,lancisisylvia@example.org,2005-07-31,M,2020,Mathematics,+39 3617009683
+986,Ivan,Ortolani,pacerolando@example.com,1996-09-28,M,2020,Architecture,+39 05958825525
+987,Ruggero,Napolitano,enrico78@example.com,2000-03-23,F,2022,Mathematics,37766194257
+988,Marcella,Vattimo,veronicabataglia@example.com,2001-01-04,F,2020,Architecture,+39 0965582921
+989,Priscilla,Pucci,tassoalessia@example.org,1998-06-16,F,2021,Mathematics,+39 0941048237
+990,Manuel,Palombi,qtreves@example.com,1996-01-06,M,2024,Economics,+39 094156137
+991,Lauretta,Abate,taliercioemilio@example.org,2004-04-07,Other,2024,Computer Science,047164381
+992,Alderano,Bajamonti,dante32@example.net,1997-05-30,F,2020,Mathematics,+39 01874716505
+993,Osvaldo,Panatta,leopoldorenzi@example.net,2002-12-22,M,2021,Medicine,35179907050
+994,Giovanni,Sforza,xvasari@example.org,2000-10-04,M,2024,Economics,3619957061
+995,Salvi,Grifeo,bramantegioele@example.net,1997-12-01,M,2019,Medicine,+39 0783653974
+996,Amanda,Salvini,dianapoerio@example.org,2004-08-01,F,2023,Engineering,+39 3602908714
+997,Ida,Zetticci,pvalentino@example.net,1996-01-23,F,2019,Physics,+39 0509187272
+998,Jacopo,Montanari,rcapecchi@example.org,1996-05-12,M,2019,Engineering,+39 0425773060
+999,Leone,Fagotto,massimilianotaccola@example.org,1996-06-19,M,2022,Law,3911122297
+1000,Mirko,Riccati,trilliniviridiana@example.net,2002-09-12,Other,2024,Mathematics,35178167061
+1001,Baccio,Broschi,tina57@example.com,2001-07-13,Other,2021,Mathematics,+39 351221021
+1002,Riccardo,Vergassola,anita47@example.org,1995-03-31,M,2020,Architecture,+39 0956180332
+1003,Ludovica,Pepe,palazzoatenulf@example.net,2004-01-28,M,2019,Law,+39 03428498023
+1004,Sonia,Solari,francescosibilia@example.com,1996-05-16,M,2022,Computer Science,043212688
+1005,Gelsomina,Cendron,soniaboldu@example.com,1996-11-19,Other,2022,Medicine,+39 0922236536
+1006,Marcella,Rienzo,michelangelimelina@example.com,2000-07-25,M,2022,Medicine,+39 0424567939
+1007,Monica,Tommaseo,pcristoforetti@example.net,1996-12-08,F,2020,Physics,086116906
+1008,Irma,Combi,pacomiogustavo@example.com,1998-01-31,F,2022,Physics,07895489576
+1009,Maria,Zaguri,ruggieromorellato@example.org,1995-05-22,Other,2023,Engineering,37835889144
+1010,Carolina,Toselli,lucamoccia@example.org,2002-04-05,F,2022,Medicine,+39 05834358643
+1011,Marissa,Cilea,franco58@example.net,2004-11-24,Other,2022,Computer Science,0429798213
+1012,Caterina,Morellato,vanessatamburi@example.com,1995-12-26,F,2022,Physics,+39 07317497829
+1013,Benedetto,Grimani,paolinipaoletta@example.net,1999-09-14,M,2024,Engineering,01013477883
+1014,Goffredo,Berengario,mstein@example.org,2002-01-27,Other,2019,Medicine,0773651220
+1015,Ansaldo,Bonatti,corrado88@example.com,2003-10-08,Other,2021,Architecture,+39 329163090
+1016,Martino,Lerner,puccio33@example.org,2001-02-08,F,2021,Law,3505853203
+1017,Olga,Pasqua,alessandraantonelli@example.org,1999-05-10,F,2020,Computer Science,+39 0934947113
+1018,Gioacchino,Savorgnan,victoriadovara@example.org,1998-07-30,Other,2020,Computer Science,0341034697
+1019,Gianni,Callegari,pizzettilara@example.com,2005-01-17,F,2019,Architecture,03726960836
+1020,Monica,Trevisani,ludovico07@example.net,2000-12-08,F,2023,Engineering,3311793522
+1021,Milena,Piovani,gianmazzocchi@example.com,2005-12-03,M,2019,Engineering,0535343690
+1022,Fabia,Boccioni,yargenti@example.net,2002-05-14,M,2021,Computer Science,05866076714
+1023,Maurilio,Germano,mirko47@example.org,2003-07-27,M,2023,Medicine,+39 0438989835
+1024,Antonio,Germano,cundaricarmelo@example.net,1998-12-24,M,2020,Engineering,+39 0501847244
+1025,Susanna,Fantoni,pierangelomazzacurati@example.org,2001-08-23,F,2024,Law,+39 0451909246
+1026,Gianpietro,Antonelli,chiaraborsiere@example.org,2005-04-01,Other,2019,Law,+39 0523281782
+1027,Vittorio,Fanucci,michelaalighieri@example.com,2005-08-17,Other,2023,Physics,+39 3234808802
+1028,Antonio,Scotto,rossanacherubini@example.org,2001-04-25,M,2022,Economics,093447372
+1029,Ernesto,Basso,paoluccidurante@example.org,1996-12-20,F,2019,Mathematics,07848768888
+1030,Michelangelo,Pirelli,venancio62@example.net,1995-08-19,M,2023,Engineering,0350319546
+1031,Nicola,Manolesso,alfio57@example.org,1995-03-23,Other,2022,Computer Science,+39 0434627926
+1032,Elmo,Antelami,raimondogrimani@example.com,1998-09-20,Other,2020,Physics,079753726
+1033,Ennio,Calvo,nico05@example.com,1998-10-27,Other,2020,Law,35016194501
+1034,Mauro,Montanari,lodovicotoldo@example.org,1995-09-01,M,2020,Physics,+39 0331284000
+1035,Ricciotti,Pininfarina,nedda97@example.com,2003-09-07,M,2023,Law,05415089178
+1036,Amleto,Vespa,corteseraffaella@example.com,2005-10-09,M,2021,Medicine,33474223143
+1037,Ansaldo,Battisti,alberico23@example.com,2001-07-28,M,2021,Economics,+39 073726894
+1038,Baccio,Dalla,impastatolilla@example.com,1998-08-14,M,2020,Medicine,+39 04387271157
+1039,Giuliano,Zaccagnini,elvira58@example.org,2003-11-18,Other,2022,Law,39193306757
+1040,Lidia,Pirandello,mantegnanina@example.com,1996-12-14,Other,2023,Law,+39 3773283332
+1041,Ilaria,Veneziano,piergiuseppe66@example.net,1997-07-03,Other,2023,Physics,0547132970
+1042,Raffaello,Pisani,acossiga@example.com,1999-03-30,F,2024,Economics,+39 0574514376
+1043,Pellegrino,Riccati,ivangonzaga@example.net,1996-06-05,M,2024,Computer Science,+39 057529596
+1044,Bruno,Bragaglia,contiadriana@example.com,2005-08-22,Other,2023,Medicine,350912007
+1045,Donato,Maderno,giovanna59@example.org,2004-07-16,Other,2019,Physics,+39 038245109
+1046,Diana,Abatantuono,monicadonati@example.com,2001-10-03,F,2023,Engineering,0341494982
+1047,Baccio,Scamarcio,ermenegildo81@example.com,2002-03-04,Other,2019,Architecture,+39 36140652754
+1048,Fiamma,Pietrangeli,ygibilisco@example.com,1996-07-30,F,2024,Mathematics,043137220
+1049,Bianca,Casagrande,corradosalandra@example.org,1997-09-01,F,2021,Physics,+39 34214559361
+1050,Evangelista,Villarosa,jolanda37@example.net,2002-02-18,M,2024,Law,+39 058726351
+1051,Rosalia,Grifeo,ffanucci@example.com,2000-01-04,M,2021,Engineering,329572565
+1052,Susanna,Dallara,pierluigi17@example.com,1997-10-19,Other,2019,Law,+39 0163238973
+1053,Piermaria,Baroffio,oniolara@example.com,1997-11-17,M,2024,Computer Science,057501783
+1054,Mariano,Tirabassi,virgilio68@example.net,1995-07-17,F,2022,Medicine,+39 07730798405
+1055,Aldo,Pistoletto,sgarbirenata@example.com,2005-11-13,M,2022,Architecture,38299359340
+1056,Paulina,Giacconi,paolo40@example.net,2004-11-20,F,2021,Medicine,+39 0163373600
+1057,Nina,Legnante,gantelami@example.net,1996-02-20,F,2023,Engineering,3239079381
+1058,Ottavio,Zamengo,federigo83@example.org,1996-10-28,F,2019,Computer Science,03053701224
+1059,Pierluigi,Cutrufo,ufischetti@example.org,1998-04-22,M,2021,Economics,032444881
+1060,Tatiana,Cassarà,giradellobaccio@example.com,2005-09-03,M,2019,Law,+39 0343751888
+1061,Santino,Lettiere,nosigliamilena@example.org,1996-11-27,F,2020,Mathematics,041638409
+1062,Ettore,Combi,ernesto88@example.org,2001-02-18,M,2021,Architecture,3500505663
+1063,Fabio,Favata,vboitani@example.org,2002-11-25,M,2022,Physics,093376553
+1064,Rocco,Farinelli,norbiatoalderano@example.net,2001-10-23,F,2020,Computer Science,330560571
+1065,Carolina,Treccani,ciampisalvatore@example.com,1996-02-19,F,2020,Engineering,0344905344
+1066,Sole,Canetta,mantegazzagabriella@example.org,1999-08-04,Other,2023,Economics,39362456114
+1067,Loretta,Mantegazza,bargurio@example.com,2002-05-29,F,2021,Engineering,0422128991
+1068,Cesare,Iannucci,luciano12@example.net,1996-01-28,M,2022,Architecture,+39 0951304488
+1069,Flavia,Malpighi,pininfarinamarcella@example.org,1996-09-21,M,2021,Computer Science,378061540
+1070,Cesare,Agnesi,sinisiansaldo@example.com,1999-10-18,M,2021,Architecture,073481429
+1071,Mario,Dibiasi,federicacammarata@example.net,1997-03-28,M,2019,Engineering,+39 0803228369
+1072,Nadia,Farina,pversace@example.org,1996-11-30,Other,2021,Mathematics,04329638429
+1073,Piergiorgio,Lupo,gionata91@example.net,2000-04-23,M,2021,Medicine,0519701692
+1074,Aurora,Fallaci,grassodonatello@example.net,2000-04-12,F,2024,Economics,+39 0453016231
+1075,Fernanda,Foà,angelipiergiuseppe@example.org,1996-01-09,Other,2023,Medicine,04297221568
+1076,Giulia,Leone,ofinetti@example.org,1997-01-27,F,2022,Law,+39 0721533776
+1077,Giosuè,Adinolfi,kscarfoglio@example.org,1997-02-03,F,2019,Economics,+39 34878436124
+1078,Federigo,Redi,sforzamichela@example.net,1999-12-07,F,2021,Engineering,+39 0961754377
+1079,Ottavio,Jilani,santegaluppi@example.com,2004-05-21,F,2023,Computer Science,+39 012437638
+1080,Graziano,Pagliaro,graziella14@example.net,1996-09-11,Other,2024,Mathematics,3486019134
+1081,Maria,Vivaldi,elianatamburi@example.net,1995-12-18,Other,2021,Medicine,+39 03720586903
+1082,Flavio,Canova,licia64@example.net,2005-11-20,Other,2020,Computer Science,09613699917
+1083,Eleanora,Ferrazzi,manuelbeccheria@example.com,2004-06-05,F,2023,Medicine,080385736
+1084,Claudio,Zetticci,giannipolani@example.org,2005-10-30,Other,2024,Architecture,+39 079681187
+1085,Loredana,Gabbana,napoleonecagnin@example.org,2001-06-03,M,2022,Economics,0122961493
+1086,Massimiliano,Ginese,cabriniolga@example.com,1995-11-20,F,2024,Computer Science,+39 01657482035
+1087,Ciro,Brunello,arialetta@example.org,2000-08-18,Other,2023,Physics,363557820
+1088,Gelsomina,Leone,fedelecrispi@example.org,1996-05-07,F,2020,Physics,+39 34423332403
+1089,Dolores,Chindamo,casagrandeliliana@example.net,2005-11-25,M,2020,Physics,+39 0587462126
+1090,Fausto,Panatta,tuzzolinofederico@example.net,1995-06-24,F,2019,Medicine,03411231213
+1091,Imelda,Dellucci,laura88@example.net,1997-04-07,Other,2020,Economics,3500729896
+1092,Fedele,Russo,luchino49@example.org,1998-08-02,Other,2019,Mathematics,+39 042564687
+1093,Natalia,Celentano,giacomettiloredana@example.net,1999-05-09,Other,2022,Law,+39 092376920
+1094,Nicoletta,Ceci,armandotomasini@example.net,2004-08-09,F,2023,Architecture,+39 0471881584
+1095,Mariano,Vezzali,ramonaemo@example.org,2005-04-14,M,2024,Medicine,0832323181
+1096,Piersanti,Vergerio,milanesiromeo@example.org,1996-04-05,F,2020,Physics,353450000
+1097,Bruno,Mimun,mariabova@example.org,2001-05-09,Other,2023,Mathematics,+39 082417850
+1098,Mauro,Mazzeo,ycarosone@example.net,2005-05-16,M,2023,Mathematics,34944218248
+1099,Marissa,Borsellino,federicolussu@example.net,2003-10-24,F,2023,Law,+39 0565670860
+1100,Caterina,Bembo,gussonivaleria@example.org,2004-11-04,F,2021,Medicine,0578515846
+1101,Annetta,Castiglione,piergiuseppecontarini@example.com,2002-05-06,F,2023,Architecture,+39 0571505420
+1102,Elena,Segni,pisanogiacinto@example.org,1995-06-03,M,2021,Medicine,097498795
+1103,Dino,Boccioni,interminellinina@example.org,1996-08-12,Other,2023,Medicine,+39 3756648184
+1104,Simonetta,Einaudi,ptarantini@example.net,1995-06-08,F,2021,Engineering,+39 063816432
+1105,Ida,Piccinni,liliana28@example.net,1995-07-21,Other,2022,Economics,0735420368
+1106,Puccio,Gabba,mastandreamelania@example.com,2005-01-22,F,2019,Law,+39 07890646250
+1107,Flavio,Pincherle,liciapacillo@example.com,2004-03-02,F,2021,Economics,+39 05453017664
+1108,Ubaldo,Turchetta,gellilisa@example.org,2004-06-14,F,2024,Mathematics,04718882429
+1109,Rita,Bixio,angelo40@example.com,2005-11-27,M,2020,Economics,+39 04293353891
+1110,Paolo,Gargallo,olgacamicione@example.org,2005-12-04,Other,2022,Law,+39 385978718
+1111,Gioacchino,Buscetta,silviogagliano@example.org,1998-01-08,Other,2022,Mathematics,351953060
+1112,Luisa,Tirabassi,ymonaco@example.org,1997-02-08,F,2020,Medicine,377486880
+1113,Giacinto,Avogadro,canettamario@example.com,2003-04-23,F,2023,Law,+39 09312980357
+1114,Giustino,Lopresti,pradaadamo@example.net,2004-03-16,M,2023,Physics,+39 0731595209
+1115,Benedetto,Castioni,corrado84@example.org,1995-09-26,F,2024,Medicine,+39 0732875093
+1116,Fausto,Cristoforetti,cleliatogliatti@example.org,1996-07-09,Other,2023,Computer Science,+39 047174556
+1117,Giovanni,Barcella,domenico88@example.com,1996-12-12,M,2020,Computer Science,+39 37105053760
+1118,Ugolino,Cafarchia,cerquiglinipompeo@example.org,1997-10-18,M,2022,Computer Science,+39 3714308356
+1119,Paulina,Babati,rcossiga@example.com,2005-04-18,F,2024,Engineering,+39 0571312345
+1120,Paulina,Riccati,raffaellocanova@example.com,1998-01-27,F,2022,Medicine,0761829384
+1121,Daniele,Goldstein,virginia80@example.net,2002-02-15,M,2024,Computer Science,3283543780
+1122,Giacomo,Giannotti,diana10@example.org,1997-09-17,F,2022,Architecture,0782090854
+1123,Antonina,Faggiani,sandigiovanni@example.net,1996-12-28,F,2023,Law,+39 07349996941
+1124,Veronica,Trentini,ennio85@example.net,1998-11-11,M,2021,Mathematics,3518932590
+1125,Martina,Tartini,antonia93@example.org,1998-03-13,M,2022,Computer Science,+39 0341234269
+1126,Pier,Ariasso,zcostanzi@example.net,1996-10-29,Other,2020,Engineering,+39 0784607238
+1127,Umberto,Galuppi,germana95@example.net,2002-04-05,M,2024,Engineering,+39 3510828046
+1128,Vanessa,Casagrande,zairazichichi@example.net,1998-01-07,Other,2022,Computer Science,0577082698
+1129,Raffaellino,Infantino,vigliottiorazio@example.net,2004-09-11,Other,2019,Architecture,0578613086
+1130,Giada,Combi,ornellatrotta@example.com,2005-03-22,M,2024,Physics,350014346
+1131,Bianca,Mattarella,elena00@example.org,2001-09-28,M,2020,Economics,3493008696
+1132,Arsenio,Caruso,mtencalla@example.org,2001-10-27,F,2024,Economics,+39 3363950018
+1133,Daria,Liguori,magnanielisa@example.net,1999-10-02,F,2021,Architecture,+39 3735076286
+1134,Eliana,Colletti,pacettigiancarlo@example.net,1997-10-29,M,2022,Economics,0532077796
+1135,Arturo,Salandra,lilianapincherle@example.com,2002-08-05,Other,2023,Medicine,+39 09632508170
+1136,Ernesto,Zetticci,iannellialessio@example.com,2001-07-22,M,2019,Law,018733373
+1137,Luca,Nugnes,gasparemurri@example.com,2001-04-18,Other,2023,Economics,+39 079817032
+1138,Chiara,Dalla,parisicostanzo@example.org,1998-05-07,Other,2019,Architecture,0461852776
+1139,Franco,Gaito,qborrani@example.net,1995-09-19,F,2021,Law,055490295
+1140,Stefani,Petrassi,tullio01@example.com,2004-08-29,F,2021,Economics,0541037347
+1141,Vittorio,Cannizzaro,ronaldotartaglia@example.net,1997-02-10,M,2023,Engineering,+39 382210217
+1142,Eliana,Ferrante,ugolino62@example.net,2005-02-02,M,2023,Medicine,345797363
+1143,Sandra,Totino,alessiametella@example.com,2002-05-29,F,2024,Physics,+39 0575397076
+1144,Rodolfo,Sobrero,pinamontesonia@example.com,2003-02-02,M,2024,Architecture,+39 3510682058
+1145,Emilio,Branciforte,filippogarrone@example.net,1998-04-25,F,2022,Medicine,05722165081
+1146,Giuseppina,Iannuzzi,uconti@example.org,1999-05-10,Other,2019,Engineering,+39 0199259673
+1147,Puccio,Venditti,mercedes80@example.org,1998-11-06,Other,2024,Engineering,+39 35050509398
+1148,Lamberto,Cesarotti,tonia95@example.net,2002-09-12,Other,2024,Architecture,+39 35201457801
+1149,Michele,Endrizzi,virginiavercelloni@example.com,2005-03-02,Other,2021,Economics,07217382041
+1150,Diana,Boccaccio,ntaliani@example.net,2004-06-24,M,2024,Physics,0718299682
+1151,Lucio,Tozzo,silviobaroffio@example.net,1998-04-18,M,2022,Physics,3398062350
+1152,Francesca,Onio,uparri@example.net,2003-04-23,F,2024,Physics,3607900128
+1153,Melania,Moschino,graziano42@example.net,2005-08-14,Other,2021,Mathematics,0784963252
+1154,Emma,Chiaramonte,monica63@example.org,1997-06-29,F,2020,Economics,+39 0577624157
+1155,Ferdinando,Munari,kdetti@example.org,1999-09-19,F,2021,Economics,3715933581
+1156,Sonia,Tiepolo,zaccojolanda@example.com,2001-07-26,F,2022,Mathematics,05870784607
+1157,Martina,Luna,gianfranco03@example.com,2000-04-11,M,2024,Mathematics,+39 3791891172
+1158,Gaetano,Trentin,beatrice34@example.org,2000-04-18,M,2023,Mathematics,+39 33115364141
+1159,Marcantonio,Mondadori,coriolanogagliano@example.net,2004-09-23,Other,2022,Economics,+39 058793678
+1160,Nedda,Redi,cmercantini@example.org,1999-08-20,M,2020,Physics,37162141026
+1161,Dina,Trupiano,trevisansalvatore@example.net,1997-03-31,F,2022,Architecture,+39 097427045
+1162,Rosina,Toso,pasquale22@example.com,1996-08-09,F,2024,Physics,07370598684
+1163,Lazzaro,Detti,silviomoresi@example.net,2003-09-26,M,2022,Law,34648596592
+1164,Tiziano,Cerquiglini,diana11@example.net,2002-01-28,M,2021,Computer Science,0574020005
+1165,Eugenia,Giacometti,benitoginese@example.org,1995-01-20,F,2021,Engineering,+39 3895513057
+1166,Valerio,Fischetti,vvitturi@example.org,2003-07-15,M,2023,Physics,+39 05414488962
+1167,Telemaco,Gargallo,osalandra@example.com,2000-06-28,M,2020,Medicine,3519620254
+1168,Giacobbe,Bonanno,olgadossi@example.net,2002-02-07,F,2022,Medicine,+39 345231239
+1169,Elena,Marini,biagiottinicolo@example.net,2005-10-28,F,2022,Computer Science,+39 3500183642
+1170,Letizia,Virgilio,bmurri@example.net,1995-06-04,Other,2020,Law,+39 3237681727
+1171,Ronaldo,Micheletti,ludovica58@example.net,2005-08-27,M,2021,Engineering,0824262902
+1172,Tullio,Sanguineti,pvisintini@example.net,1995-03-15,Other,2019,Engineering,+39 0731082712
+1173,Roman,Gabrieli,rembrandtgagliardi@example.net,1997-07-15,Other,2021,Economics,+39 3772052222
+1174,Ciro,Renault,flavia91@example.net,1996-06-12,M,2022,Economics,0461882325
+1175,Monica,Vecoli,luciovivaldi@example.com,1996-11-15,M,2019,Economics,0737177734
+1176,Gioffre,Antonucci,giulio49@example.com,2005-08-20,F,2022,Law,+39 042179970
+1177,Ranieri,Bonatti,arseniomontanari@example.org,1999-11-12,Other,2020,Law,320871375
+1178,Domenico,Contarini,caironidonato@example.com,2005-02-09,F,2021,Engineering,34308320089
+1179,Paola,Scarponi,rnecci@example.org,1996-11-06,F,2019,Engineering,335852386
+1180,Gaspare,Antonelli,leone36@example.net,1997-07-07,Other,2020,Engineering,+39 3939951712
+1181,Sylvia,Cabrini,contarinievangelista@example.net,2003-03-26,M,2023,Physics,+39 3289501434
+1182,Arturo,Ferretti,pragaruggiero@example.org,1996-05-19,F,2024,Computer Science,+39 3609719120
+1183,Lisa,Corbo,fogazzaroermenegildo@example.org,1999-03-17,Other,2021,Computer Science,073572019
+1184,Costanzo,Pasolini,icampano@example.org,2001-08-29,M,2024,Mathematics,+39 0344907253
+1185,Donna,Gabba,magrassiantonietta@example.org,2002-05-01,M,2019,Mathematics,0705380278
+1186,Enzio,Lombardo,cirobulzoni@example.com,1999-09-04,F,2022,Mathematics,+39 3808682502
+1187,Cassandra,Ludovisi,bcerquiglini@example.net,2001-02-19,F,2022,Physics,+39 36655610320
+1188,Maura,Cagnotto,rodolfocasale@example.org,1997-04-21,Other,2024,Computer Science,04236585862
+1189,Giacomo,Babati,benvenuto20@example.org,1998-05-18,F,2024,Mathematics,3760061593
+1190,Anita,Taliani,atenulf29@example.net,2002-06-06,Other,2021,Physics,+39 0775166903
+1191,Dino,Lombardi,moschinolucio@example.com,1999-09-12,M,2023,Mathematics,+39 379303403
+1192,Alderano,Orsini,ktamburello@example.net,1998-03-03,M,2019,Architecture,05886491595
+1193,Ippazio,Raurica,gioffregregorio@example.com,1997-03-24,Other,2020,Economics,+39 036447601
+1194,Marissa,Casale,barozzigiacinto@example.org,2004-04-28,Other,2020,Law,0932317642
+1195,Piersanti,Tozzo,vercellonialberico@example.net,2002-11-21,F,2021,Physics,+39 3925712900
+1196,Ronaldo,Branciforte,torquatobasso@example.com,1995-06-11,Other,2022,Engineering,033230735
+1197,Paoletta,Lupo,virgilio47@example.com,2002-09-19,F,2021,Engineering,+39 39062130028
+1198,Sonia,Tropea,riccardo66@example.net,1995-01-12,M,2024,Mathematics,0861031803
+1199,Clelia,Pinamonte,priscillarosselli@example.com,2005-03-03,M,2023,Architecture,350166215
+1200,Rita,Cicilia,cantonini@example.org,1996-09-02,M,2023,Mathematics,073466145
+1201,Natalia,Carullo,saffibianca@example.com,2003-02-11,Other,2019,Economics,034540049
+1202,Pina,Zanichelli,antonina05@example.org,2002-03-24,M,2022,Economics,+39 0566204999
+1203,Pina,Tamburi,ftrupiano@example.net,1997-12-17,F,2019,Mathematics,+39 3520137976
+1204,Chiara,Viviani,claudio66@example.org,2004-02-13,M,2019,Economics,+39 0434740773
+1205,Rita,Draghi,raffaello23@example.net,1999-01-15,Other,2021,Medicine,09591970122
+1206,Alfredo,Gabba,gberengario@example.com,2003-04-14,M,2019,Computer Science,+39 0341160201
+1207,Gianpietro,Pacomio,hcomencini@example.org,1995-02-09,M,2024,Physics,377608894
+1208,Alina,Piane,leopoldo82@example.org,1998-09-08,F,2022,Economics,+39 07825883987
+1209,Agostino,Vattimo,augustoasprucci@example.com,2004-11-07,Other,2019,Law,+39 0757571239
+1210,Leonardo,Pincherle,branciforteermenegildo@example.net,2004-02-21,F,2020,Mathematics,3379429686
+1211,Barbara,Sismondi,intermineiantonello@example.net,1999-06-30,F,2022,Economics,0445141966
+1212,Antonello,Tagliafierro,federigosquarcione@example.com,2004-05-16,F,2024,Architecture,+39 05746517920
+1213,Valeria,Quasimodo,romana96@example.com,2003-12-21,F,2024,Physics,+39 3414960472
+1214,Renzo,Amato,annamariamoretti@example.org,1996-04-08,M,2024,Computer Science,0365259368
+1215,Achille,Tedesco,goffredoudinesi@example.com,2005-07-27,M,2019,Medicine,+39 09840624629
+1216,Aria,Boldù,nargento@example.org,2005-03-21,Other,2022,Architecture,+39 0547131939
+1217,Pina,Fittipaldi,ocannizzaro@example.org,1997-01-12,Other,2022,Law,3416052305
+1218,Pasquale,Montanelli,dellemichelotto@example.com,2001-11-09,M,2024,Physics,0852419160
+1219,Ida,Luxardo,alphons96@example.com,2000-06-01,F,2019,Medicine,+39 080718249
+1220,Stefania,Piccio,jvigorelli@example.org,1999-12-11,M,2019,Economics,0307468139
+1221,Panfilo,Paolini,alina69@example.net,2002-05-06,F,2019,Engineering,+39 36396987491
+1222,Marcantonio,Morpurgo,luca01@example.org,2005-12-19,Other,2021,Mathematics,+39 34192075301
+1223,Benedetto,Sgarbi,raimondigiuliana@example.net,1999-11-08,Other,2024,Engineering,+39 0445988635
+1224,Piergiorgio,Cavanna,tostobarbara@example.com,2000-05-27,F,2024,Medicine,0599067002
+1225,Lazzaro,Turchetta,ferdinando04@example.com,1996-08-31,Other,2023,Computer Science,33948966706
+1226,Giuseppe,Cutrufo,mattarellaluchino@example.com,1995-02-17,Other,2020,Architecture,08327580943
+1227,Fredo,Toldo,rauricadomenico@example.org,2004-07-21,F,2020,Mathematics,0521662264
+1228,Corrado,Petrucci,claudia95@example.org,2003-06-05,F,2021,Engineering,+39 0122622122
+1229,Mariana,Salvo,ssobrero@example.net,1998-09-17,F,2019,Engineering,0564625910
+1230,Bernardo,Eco,jolanda11@example.com,2001-03-04,Other,2022,Medicine,083586008
+1231,Salvatore,Tozzo,tsollima@example.com,2004-02-29,M,2019,Architecture,+39 04251299507
+1232,Durante,Pizzetti,serena26@example.org,1999-12-25,Other,2022,Mathematics,+39 3431203845
+1233,Gianluigi,Riccati,ida96@example.net,2004-08-09,F,2022,Law,+39 0789852542
+1234,Delfino,Volterra,tizianomocenigo@example.com,1996-05-01,F,2024,Computer Science,38940064445
+1235,Loretta,Combi,rosinaborsiere@example.org,1996-02-25,F,2022,Computer Science,+39 3714327489
+1236,Roberto,Roncalli,pfoa@example.net,2001-04-01,Other,2019,Mathematics,3520272032
+1237,Viridiana,Sibilia,laura08@example.org,2003-11-18,Other,2023,Economics,+39 097563045
+1238,Orlando,Giacometti,liana88@example.org,2004-12-24,Other,2023,Engineering,351435340
+1239,Uberto,Bompiani,erossetti@example.net,2002-05-05,Other,2022,Law,08811652444
+1240,Giuseppe,Renier,turcigiacobbe@example.net,1999-01-28,M,2020,Architecture,361179937
+1241,Eva,Michelangeli,evangelistacastioni@example.org,1998-09-21,Other,2023,Architecture,3774884869
+1242,Valeria,Bignardi,luchino79@example.net,2003-01-14,Other,2021,Architecture,+39 3311714726
+1243,Amleto,Bruscantini,lgrimani@example.com,1996-04-12,M,2024,Engineering,+39 351138397
+1244,Gilberto,Zoppetto,coppolacostanzo@example.net,1995-01-09,F,2021,Economics,014162932
+1245,Fabio,Combi,bazzipatrizia@example.org,2001-02-21,Other,2021,Mathematics,+39 04223200176
+1246,Damiano,Beccaria,tomasettirosalia@example.net,1995-07-07,M,2022,Physics,3406108146
+1247,Natalia,Caboto,augusto38@example.com,2004-03-20,Other,2024,Medicine,3303198076
+1248,Fulvio,Medici,pierangelo95@example.net,1996-03-14,F,2023,Engineering,+39 0150307624
+1249,Marcello,Parini,vborrani@example.org,1997-02-07,M,2022,Engineering,+39 077366641
+1250,Fabrizia,Perozzo,leonardo11@example.net,2000-02-16,M,2024,Law,+39 05410785199
+1251,Ruggiero,Bassi,pacemartina@example.net,1996-03-17,F,2019,Mathematics,+39 0771683488
+1252,Liliana,Zoppetti,ycuomo@example.net,2003-08-29,F,2022,Physics,3290838688
+1253,Giuliana,Spallanzani,ortolaniamadeo@example.com,2005-10-22,F,2019,Computer Science,0421571970
+1254,Dino,Argento,chiappettapuccio@example.net,2001-03-16,F,2023,Architecture,0783898261
+1255,Angelica,Ajello,elladio17@example.com,2005-05-14,Other,2020,Physics,0874517771
+1256,Sergius,Malenchini,yfalloppio@example.org,2003-03-12,M,2019,Medicine,+39 09182419924
+1257,Federigo,Cuzzocrea,chiarasismondi@example.com,2002-05-17,Other,2023,Law,+39 0782045424
+1258,Niccolò,Speri,meucciraffaellino@example.net,2000-08-26,F,2022,Engineering,+39 010922570
+1259,Azeglio,Piane,irmamorucci@example.com,1998-01-25,F,2021,Economics,3716072327
+1260,Tiziano,Cuzzocrea,vanessa40@example.org,2000-01-29,M,2020,Medicine,+39 0825882243
+1261,Durante,Puccini,pellialessandra@example.com,2001-10-03,Other,2024,Economics,+39 082410580
+1262,Aria,Palazzo,emanuellirosina@example.com,2004-06-15,Other,2023,Law,+39 39315261030
+1263,Pina,Ciampi,antonelloballa@example.com,2002-12-25,Other,2023,Engineering,+39 39269500718
+1264,Lara,Monaco,gianluigi29@example.net,1997-04-02,M,2023,Economics,07369893624
+1265,Sabatino,Carpaccio,nbrunelleschi@example.net,2002-09-13,F,2024,Physics,+39 0813481315
+1266,Antonino,Cortese,matilda89@example.com,2002-12-19,Other,2020,Law,+39 3602174354
+1267,Martino,Corbo,dturati@example.com,2002-12-19,M,2021,Architecture,0921606734
+1268,Alessandra,Telesio,allegramarconi@example.org,2001-07-15,Other,2024,Medicine,3893646285
+1269,Arnulfo,Rusticucci,tlercari@example.org,2002-07-24,Other,2023,Economics,0586795516
+1270,Geronimo,Zeffirelli,linaaloisio@example.net,2004-11-03,F,2019,Mathematics,+39 091551074
+1271,Veronica,Giannotti,brambillaciro@example.com,1995-04-14,F,2020,Computer Science,0324902546
+1272,Giuseppina,Eco,emmaariosto@example.com,2002-07-08,M,2020,Economics,378035412
+1273,Gelsomina,Chinnici,raimondomazzini@example.net,2003-05-31,M,2021,Economics,3770002601
+1274,Martino,Gabbana,tinanadi@example.net,1996-08-22,M,2024,Economics,0774950741
+1275,Marina,Ruberto,rosinacerutti@example.com,1997-04-15,Other,2019,Law,+39 376059503
+1276,Agnolo,Perozzo,giorgia93@example.com,2004-02-17,F,2019,Engineering,+39 042991045
+1277,Tina,Gabbana,gbeccheria@example.net,2003-04-29,Other,2023,Medicine,0185184919
+1278,Dina,Draghi,mattia35@example.net,1997-08-31,Other,2024,Economics,0371056107
+1279,Antonia,Andreotti,petruzziantonietta@example.com,2002-10-09,Other,2019,Medicine,+39 0198677408
+1280,Goffredo,Cavalcanti,francescaferrante@example.net,1999-05-07,F,2024,Law,05595300672
+1281,Mario,Mondadori,gaitoernesto@example.net,2005-10-31,Other,2019,Computer Science,3710017364
+1282,Vittoria,Peranda,ivancamuccini@example.com,2003-05-05,F,2020,Architecture,042290292
+1283,Livio,Montalti,bonannoalberto@example.net,2004-04-22,M,2024,Law,+39 0934060538
+1284,Giosuè,Golino,corbovaleria@example.org,2003-06-20,Other,2023,Engineering,+39 07167329055
+1285,Margherita,Zanichelli,kmissoni@example.org,2003-09-15,Other,2020,Economics,+39 039996426
+1286,Rosaria,Giunti,zendrizzi@example.org,2000-01-13,M,2024,Mathematics,+39 07845582170
+1287,Griselda,Ceci,russodamiano@example.org,1997-02-04,M,2024,Mathematics,3703238022
+1288,Cirillo,Donini,niscoromnivenancio@example.org,1999-03-26,M,2022,Economics,3420591613
+1289,Adelasia,Pagnotto,amalia81@example.net,2001-03-29,F,2020,Physics,092577216
+1290,Luisa,Morosini,santeughi@example.net,2001-07-20,F,2019,Law,+39 01878692825
+1291,Tonia,Mattarella,cafarchiauberto@example.org,2000-03-25,Other,2020,Computer Science,+39 3417200288
+1292,Dionigi,Germano,francescacremonesi@example.org,1996-09-21,F,2023,Computer Science,032144743
+1293,Baccio,Quasimodo,aurora93@example.net,2003-09-04,Other,2023,Economics,+39 3372020302
+1294,Serena,Chechi,letiziarosiello@example.com,2000-07-02,Other,2023,Law,377821353
+1295,Tiziano,Cabrini,dmorabito@example.com,1995-10-26,Other,2021,Engineering,0732300597
+1296,Romeo,Nordio,ncafarchia@example.net,2005-09-24,M,2023,Mathematics,+39 03621029114
+1297,Nicolò,Barzini,bereniceturchi@example.org,2003-10-26,Other,2020,Medicine,+39 3714043846
+1298,Ettore,Contrafatto,fioravantidanilo@example.com,2001-02-02,Other,2022,Mathematics,01238056867
+1299,Marcella,Barzini,sgiannotti@example.com,1998-12-02,M,2020,Law,+39 03198655094
+1300,Leonardo,Barcella,zricolfi@example.org,1998-09-18,F,2021,Engineering,0974339659
+1301,Nicola,Desio,ifaugno@example.org,2005-08-28,Other,2023,Architecture,03636114232
+1302,Renata,Munari,goffredo21@example.net,2001-04-18,Other,2019,Mathematics,+39 0835799192
+1303,Lidia,Matteotti,parmitanogiuseppe@example.org,2002-07-02,F,2022,Engineering,+39 0923532470
+1304,Mirco,Turci,gianlucagovoni@example.com,2005-02-21,Other,2023,Engineering,+39 3716031156
+1305,Nico,Interiano,stefani76@example.net,2005-10-02,M,2024,Law,08615769433
+1306,Raffaello,Pagliaro,zjuvara@example.com,1999-04-12,M,2022,Economics,377616342
+1307,Massimo,Lucchesi,alessio80@example.net,2001-01-21,Other,2021,Computer Science,3500948159
+1308,Emilio,Miniati,aria66@example.com,2005-03-21,Other,2021,Architecture,042113074
+1309,Nanni,Casaleggio,filippo61@example.com,2000-06-16,M,2021,Engineering,+39 33548933215
+1310,Valeria,Mascheroni,letiziabertolucci@example.com,1998-08-05,Other,2019,Mathematics,0438731008
+1311,Pina,Nosiglia,elmocasellati@example.org,1996-11-16,Other,2023,Computer Science,343871845
+1312,Milo,Lippomano,raffaeletogliatti@example.com,2002-01-11,M,2020,Engineering,052370173
+1313,Greca,Trupiano,vmortati@example.org,2004-09-12,Other,2022,Mathematics,+39 35117772966
+1314,Francesco,Ferraris,hadinolfi@example.com,1997-04-22,Other,2024,Medicine,+39 352005278
+1315,Nanni,Modigliani,barcellaalfio@example.org,2002-04-02,M,2024,Physics,3732214253
+1316,Pietro,Avogadro,gianluigi91@example.org,1995-04-08,F,2024,Law,0891720319
+1317,Mattia,Nicolini,ugolinopepe@example.org,1995-06-05,M,2019,Computer Science,+39 0965297359
+1318,Mauro,Fusani,enricodoglioni@example.org,1996-12-30,F,2023,Mathematics,044593899
+1319,Ivo,Ortese,ygargallo@example.com,2001-06-13,M,2021,Medicine,+39 03623661806
+1320,Carlo,Bembo,gbeccheria@example.org,1999-05-09,F,2024,Medicine,0975718230
+1321,Alberto,Strangio,crespipaolo@example.org,1999-11-09,F,2019,Medicine,3520838826
+1322,Isabella,Iacobucci,melina67@example.org,2002-07-20,M,2023,Computer Science,077542233
+1323,Ernesto,Tomasini,canalimargherita@example.net,2002-03-12,Other,2023,Mathematics,0502589226
+1324,Arturo,Paolucci,pinamoresi@example.org,2003-06-24,Other,2023,Computer Science,331063731
+1325,Guarino,Petrucci,gleonetti@example.org,2002-11-10,M,2021,Mathematics,+39 0825538412
+1326,Vanessa,Bongiorno,matildapavarotti@example.org,1998-04-02,Other,2021,Mathematics,33408463951
+1327,Luca,Lercari,xbeccaria@example.com,1998-02-27,F,2022,Medicine,0925121514
+1328,Beppe,Zichichi,marcello64@example.org,2004-03-21,Other,2019,Architecture,+39 09416939585
+1329,Olga,Falloppio,sismondininetta@example.org,1996-10-02,Other,2020,Physics,+39 0124426201
+1330,Durante,Bruscantini,livioborghese@example.org,2003-05-17,F,2023,Economics,+39 3496967896
+1331,Annunziata,Treves,egadda@example.org,2005-10-07,Other,2020,Economics,0832731926
+1332,Gianna,Babbo,smorlacchi@example.net,2002-08-06,Other,2024,Law,3308653393
+1333,Chiara,Buscetta,tmonduzzi@example.org,2005-09-26,M,2023,Physics,+39 377289523
+1334,Antonino,Cugia,bompianimauro@example.org,1996-05-19,M,2019,Medicine,0825644977
+1335,Lara,Benigni,cimarosapierpaolo@example.net,2001-01-09,Other,2019,Economics,07324486749
+1336,Roberto,Maspero,puccinipatrizia@example.org,1997-05-10,Other,2024,Law,350156045
+1337,Pier,Gottardi,luchino37@example.org,1997-05-17,F,2024,Physics,+39 0961649697
+1338,Bernardo,Capone,edoardo96@example.org,1996-10-21,M,2020,Economics,0429059705
+1339,Costantino,Cusano,romoloponti@example.net,1997-03-06,M,2020,Computer Science,+39 07654315989
+1340,Panfilo,Navone,piergiuseppe63@example.com,2004-07-19,Other,2022,Mathematics,3494434419
+1341,Paolo,Gottardi,robertaguicciardini@example.com,1998-04-05,Other,2019,Economics,054139464
+1342,Ennio,Garzoni,mondainitemistocle@example.com,1996-02-07,M,2024,Architecture,+39 0974739881
+1343,Ermenegildo,Cammarata,rusticuccidomenico@example.org,2005-09-02,F,2021,Physics,+39 03437075436
+1344,Napoleone,Morandini,xcherubini@example.org,2002-07-12,Other,2020,Mathematics,+39 04810044941
+1345,Enrico,Garozzo,babatoelmo@example.net,1998-03-13,Other,2019,Engineering,03412137553
+1346,Marco,Morellato,jaccardo@example.com,1998-07-25,F,2022,Law,+39 35009931483
+1347,Giuliano,Monaco,opedrazzini@example.org,2001-11-29,Other,2021,Physics,+39 0444885032
+1348,Renata,Pistoletto,germanachittolini@example.org,2001-05-05,Other,2021,Law,+39 0424474243
+1349,Aldo,Manunta,francescasalvemini@example.net,2005-10-01,F,2020,Computer Science,08656800826
+1350,Marcella,Benigni,valeriabruscantini@example.net,1998-07-06,M,2020,Medicine,0774417433
+1351,Rosalia,Metella,costanzigianluigi@example.net,1998-02-07,F,2020,Law,37150228965
+1352,Filippo,Sagredo,lina23@example.org,2004-11-04,F,2022,Architecture,+39 088329302
+1353,Marco,Pietrangeli,gaddagastone@example.org,1999-01-09,F,2022,Mathematics,+39 0125334671
+1354,Germana,Rensi,aossani@example.com,1996-12-20,Other,2023,Mathematics,036579955
+1355,Fedele,Lettiere,giacobbe01@example.org,2004-06-09,F,2020,Engineering,+39 345984723
+1356,Greco,Cheda,cendronadriana@example.com,1997-12-14,Other,2024,Mathematics,018790172
+1357,Lamberto,Berlusconi,arturo76@example.com,2003-02-27,M,2019,Computer Science,343177546
+1358,Giustino,Benigni,oolivetti@example.net,2004-02-11,Other,2023,Medicine,+39 090727258
+1359,Ermanno,Mercalli,mozartorlando@example.com,2003-08-17,Other,2020,Computer Science,3854823739
+1360,Marissa,Borsellino,cirocesarotti@example.org,2001-03-09,F,2023,Architecture,+39 0166187808
+1361,Pierluigi,Benigni,santisilvia@example.org,2002-05-02,M,2021,Medicine,0544039255
+1362,Ferdinando,Merisi,tafuriclaudio@example.org,1997-07-03,Other,2024,Economics,+39 0365764332
+1363,Alessandro,Onio,enzio21@example.com,1996-07-02,F,2023,Mathematics,+39 065496330
+1364,Jacopo,Majewski,rembrandt04@example.net,1999-06-14,F,2023,Computer Science,0874995040
+1365,Agostino,Palumbo,rtomaselli@example.com,2002-06-07,M,2023,Physics,+39 0995377496
+1366,Emma,Forza,tinamercalli@example.com,2003-06-29,Other,2020,Architecture,+39 052327775
+1367,Micheletto,Zola,alderanoprodi@example.org,1996-10-14,M,2023,Physics,0583812929
+1368,Liliana,Cristoforetti,carlalucciano@example.org,2003-04-03,Other,2022,Law,+39 05716302953
+1369,Raffaello,Gottardi,pcossiga@example.com,1995-06-15,M,2022,Engineering,+39 37939420614
+1370,Eleanora,Toso,vigorellimartino@example.org,1995-09-15,F,2021,Engineering,+39 0429138009
+1371,Irma,Crispi,brancacciofederigo@example.org,1995-06-25,Other,2020,Law,+39 3716215488
+1372,Eraldo,Rocca,fvalentino@example.com,1999-05-09,F,2022,Computer Science,3505019184
+1373,Ottavio,Maspero,luisa20@example.org,1995-06-13,Other,2021,Mathematics,0419877878
+1374,Marcantonio,Pedrazzini,zlombardo@example.net,2002-11-22,Other,2024,Economics,327196234
+1375,Cristina,Cimini,lcollodi@example.org,2004-05-12,Other,2021,Physics,+39 0421041048
+1376,Gian,Carducci,livia78@example.net,1999-03-23,Other,2022,Law,+39 0322797269
+1377,Fernanda,Curiel,costantinovianello@example.org,2001-08-04,Other,2019,Economics,+39 043866602
+1378,Adelmo,Natta,ludovicacusano@example.net,1999-03-22,M,2023,Medicine,04248631002
+1379,Greco,Gottardi,amaliaabbagnale@example.com,1998-12-16,F,2022,Architecture,+39 350069299
+1380,Roberto,Pezzali,ddallape@example.com,2004-12-12,Other,2019,Physics,+39 3733283893
+1381,Patrizia,Sordi,gbrambilla@example.com,1999-12-07,M,2020,Mathematics,+39 350086267
+1382,Raffaellino,Villarosa,maura10@example.org,2000-10-08,Other,2021,Engineering,+39 037382339
+1383,Giada,Veltroni,mauriliofanucci@example.com,1996-09-07,M,2020,Law,+39 0897506771
+1384,Piersanti,Paganini,adrianovarano@example.net,2001-10-01,Other,2019,Engineering,+39 3734319276
+1385,Romeo,Telesio,nigglicarla@example.com,1999-08-26,F,2024,Mathematics,+39 09145720266
+1386,Vittorio,Pausini,darianitto@example.net,2000-05-26,Other,2022,Architecture,+39 0364573495
+1387,Gianfranco,Lattuada,walmagia@example.com,1997-05-13,Other,2020,Medicine,3500299077
+1388,Marina,Polizzi,emarinetti@example.com,1995-04-02,M,2019,Physics,08250808944
+1389,Annalisa,Nievo,pellegrino41@example.net,2001-06-07,Other,2020,Physics,+39 3909841677
+1390,Ugolino,Munari,pasqualvalguarnera@example.net,2002-01-22,Other,2019,Physics,+39 0704980440
+1391,Francesca,Tosto,ualonzi@example.org,1995-08-18,M,2021,Physics,+39 3777026276
+1392,Jacopo,Virgilio,antonettirosalia@example.net,2000-10-17,F,2023,Computer Science,+39 053284581
+1393,Angelina,Vecellio,tatianabasadonna@example.com,2004-11-07,Other,2024,Economics,05588399716
+1394,Stefania,Ginese,contariniriccardo@example.com,2005-08-15,M,2020,Architecture,+39 01660305613
+1395,Alderano,Nugnes,gmaglio@example.net,2001-10-20,F,2022,Physics,3239378469
+1396,Tiziano,Sokolov,casalevirgilio@example.com,1997-06-17,F,2023,Physics,+39 0737001361
+1397,Gianni,Lamborghini,leopoldo42@example.net,2003-11-29,Other,2020,Economics,+39 0731745685
+1398,Leone,Barozzi,ycivaschi@example.org,1996-11-17,Other,2024,Law,+39 0571599676
+1399,Marissa,Emo,silviafabbri@example.org,2005-05-05,F,2023,Mathematics,+39 05733347077
+1400,Zaira,Pellegrini,alessandra45@example.com,1997-07-30,F,2022,Physics,+39 0965652130
+1401,Severino,Bragadin,ivomontecchi@example.net,1996-03-20,M,2020,Medicine,0434129002
+1402,Flora,Falloppio,bolduletizia@example.com,2004-04-08,M,2023,Mathematics,+39 3500277268
+1403,Dolores,Naccari,lara58@example.com,1996-12-27,F,2023,Computer Science,+39 04219425211
+1404,Tiziano,Mondadori,npacetti@example.org,2004-11-04,Other,2023,Mathematics,0187050804
+1405,Giuliano,Sagnelli,rmartucci@example.com,1996-01-17,F,2024,Physics,+39 32253524711
+1406,Michele,Mantegazza,qfilippelli@example.com,2005-02-11,Other,2023,Computer Science,+39 016153788
+1407,Fulvio,Cattaneo,pierpaolobrambilla@example.org,2005-01-21,Other,2024,Medicine,+39 0471892608
+1408,Paola,Volta,niscoromninadia@example.org,2000-11-08,F,2021,Computer Science,09217304821
+1409,Luca,Fabrizi,russogreca@example.com,2002-10-28,Other,2022,Engineering,057235378
+1410,Ubaldo,Zeffirelli,nosigliapietro@example.net,2005-07-10,F,2022,Law,04234467172
+1411,Carla,Petruzzi,mastroiannigianfranco@example.org,2001-08-09,Other,2024,Mathematics,03639994640
+1412,Cristina,Badoer,cardanoantonio@example.net,1999-10-09,M,2021,Architecture,0823390832
+1413,Irma,Bresciani,strentini@example.com,2003-08-03,M,2019,Economics,+39 33046488497
+1414,Fausto,Zamorani,priscilla75@example.net,2001-09-16,Other,2022,Economics,383828190
+1415,Benedetto,Rossi,mvasari@example.net,1997-02-13,M,2024,Computer Science,+39 39724883910
+1416,Marcello,Trupiano,giuseppe51@example.com,2001-06-25,Other,2019,Computer Science,+39 076172868
+1417,Fiorenzo,Gaiatto,foscarivincenzo@example.net,1999-03-17,Other,2020,Law,3496811938
+1418,Guglielmo,Morandini,argurioloredana@example.net,1999-08-02,F,2019,Physics,+39 3777177905
+1419,Annalisa,Raurica,ofoletti@example.com,1999-10-12,Other,2023,Economics,+39 3515588073
+1420,Dino,Peruzzi,cassaradario@example.net,1997-12-06,Other,2022,Law,+39 3559103824
+1421,Fabia,Mengolo,dario36@example.org,2001-11-11,F,2024,Medicine,+39 3618581815
+1422,Augusto,Chittolini,giacomo73@example.com,2003-06-20,M,2022,Architecture,+39 35115873621
+1423,Gian,Navone,pzoppetto@example.org,1997-01-02,F,2023,Architecture,0471900586
+1424,Mirko,Maffei,fgozzi@example.net,1997-11-05,F,2023,Law,3755663975
+1425,Monica,Carpaccio,parisijacopo@example.org,2003-09-07,Other,2022,Physics,3772902837
+1426,Rolando,Babbo,alessiaquasimodo@example.net,2004-08-03,Other,2019,Engineering,0735053424
+1427,Girolamo,Bombieri,cborsellino@example.org,2000-01-04,Other,2020,Mathematics,3774535844
+1428,Nico,Catenazzi,farnesegemma@example.net,1997-05-28,Other,2022,Law,+39 0363730426
+1429,Piersanti,Chindamo,iannelliemma@example.com,2003-12-25,Other,2023,Computer Science,0783189393
+1430,Aria,Polizzi,prodisimone@example.com,1996-10-20,F,2024,Computer Science,36290922894
+1431,Sylvia,Micca,costanzo35@example.net,2004-01-08,M,2020,Architecture,0363717438
+1432,Annalisa,Casarin,passalacquarosa@example.com,2005-05-20,Other,2022,Mathematics,+39 0426439883
+1433,Allegra,Segni,goliboni@example.org,1995-09-20,F,2020,Law,+39 0432647701
+1434,Letizia,Alighieri,carduccimaurilio@example.org,1995-11-24,Other,2019,Medicine,3701028264
+1435,Milena,Depero,iacobuccibaldassare@example.net,2005-06-09,F,2023,Economics,+39 3755319057
+1436,Adriano,Inzaghi,baccio00@example.net,2002-12-24,Other,2019,Physics,3619419325
+1437,Rosalia,Vigorelli,bianchidonna@example.com,2002-03-07,F,2022,Computer Science,0331224872
+1438,Lucrezia,Pellico,stefania96@example.org,1997-04-06,Other,2023,Economics,+39 04151742203
+1439,Fedele,Pucci,canilvittorio@example.net,1997-03-08,M,2023,Engineering,+39 0161346863
+1440,Armando,Sibilia,contarinialina@example.com,2001-11-24,M,2024,Computer Science,36220200936
+1441,Licia,Chittolini,oniogabriele@example.com,1999-01-13,M,2024,Computer Science,+39 012257795
+1442,Cipriano,Taliani,durantemontesano@example.net,2005-12-10,M,2019,Economics,+39 013173971
+1443,Filippa,Salvini,ernestocabrini@example.org,2003-09-29,F,2021,Medicine,+39 0916908717
+1444,Flavio,Casarin,grittiluchino@example.net,1999-07-19,Other,2020,Computer Science,3476171920
+1445,Rodolfo,Guariento,gioele60@example.org,2003-04-07,Other,2019,Mathematics,+39 3204422520
+1446,Emilio,Moschino,giampaolojilani@example.org,2001-03-01,F,2024,Law,+39 37720944729
+1447,Alessio,Folliero,pierpaolonitti@example.com,1998-11-24,F,2020,Engineering,+39 0444276178
+1448,Giorgia,Chigi,matteo59@example.net,2000-02-06,F,2023,Computer Science,0342602118
+1449,Beatrice,Burcardo,olgariccati@example.net,1997-12-05,M,2022,Mathematics,38349864782
+1450,Giampaolo,Scarfoglio,abiagiotti@example.net,2001-04-07,M,2023,Economics,0564740838
+1451,Annunziata,Capecchi,storladilamberto@example.net,1998-10-24,M,2023,Economics,+39 0316400699
+1452,Lina,Ceravolo,michelamodugno@example.org,2004-10-28,Other,2023,Economics,091486470
+1453,Gianfranco,Tron,rmetella@example.com,2002-10-14,F,2022,Architecture,+39 0371021232
+1454,Micheletto,Monduzzi,follieromaria@example.org,2003-08-20,M,2021,Architecture,+39 0184008866
+1455,Rodolfo,Giradello,agostinelliadamo@example.net,2002-08-23,F,2023,Computer Science,+39 0345416009
+1456,Marcella,Corcos,elladiotagliafierro@example.org,2000-05-28,M,2021,Mathematics,34698979004
+1457,Alessia,Bragaglia,qsolari@example.com,1999-04-17,Other,2020,Engineering,+39 0163009983
+1458,Raffaellino,Casaleggio,gottardiriccardo@example.org,2003-12-22,F,2022,Law,+39 08831519848
+1459,Elmo,Mascheroni,aldofattori@example.net,2000-10-16,Other,2019,Economics,39101535360
+1460,Riccardo,Migliaccio,sgreggio@example.net,1997-10-13,F,2019,Medicine,375566720
+1461,Amalia,Cicala,tonia02@example.net,2002-07-22,Other,2021,Mathematics,+39 3618223870
+1462,Victoria,Pepe,amicoturchi@example.com,2001-03-21,M,2022,Law,+39 08614527334
+1463,Ermes,Garibaldi,rodolfo00@example.com,1998-12-19,M,2023,Economics,+39 0375918281
+1464,Giuseppina,Proietti,dusemichela@example.net,1997-01-18,Other,2024,Engineering,057890461
+1465,Ronaldo,Dossi,arsenioiannucci@example.com,2000-08-05,Other,2020,Engineering,0131012831
+1466,Amadeo,Bruscantini,galassocendron@example.net,2003-04-01,M,2021,Engineering,01875120406
+1467,Raffaellino,Modiano,patriziaguicciardini@example.com,1997-07-27,M,2020,Law,3420422766
+1468,Raffaella,Asmundo,brunelleschimariano@example.org,1996-09-30,M,2019,Mathematics,+39 05877347238
+1469,Pierpaolo,Brambilla,iplatini@example.org,2002-07-31,Other,2022,Computer Science,+39 3713512727
+1470,Torquato,Pergolesi,wpedersoli@example.net,2003-07-28,Other,2019,Architecture,37162241968
+1471,Simonetta,Jilani,salvatore71@example.net,1999-03-01,Other,2021,Architecture,+39 09420350018
+1472,Annunziata,Soranzo,ennio23@example.com,2005-01-26,Other,2021,Architecture,392340466
+1473,Enzo,Broggini,monica64@example.net,1997-01-19,Other,2021,Medicine,03765492041
+1474,Marisa,Catalano,tacchinimatilda@example.org,1997-06-28,Other,2020,Computer Science,+39 08927306339
+1475,Milena,Luna,lidiaboccioni@example.net,2000-11-23,F,2022,Computer Science,09616806601
+1476,Paulina,Callegaro,faggianicarlo@example.org,2000-08-20,F,2022,Physics,056434123
+1477,Isabella,Pigafetta,mattarellacristina@example.net,2000-02-16,M,2024,Architecture,011372186
+1478,Gaspare,Dalla,finetticoluccio@example.net,1998-07-16,Other,2019,Computer Science,0931999010
+1479,Alberico,Foscari,salvi13@example.org,2002-07-24,M,2022,Mathematics,3481978602
+1480,Maria,Nonis,tomaselligiuliano@example.org,1998-08-25,F,2023,Economics,353478550
+1481,Geronimo,Romiti,gianfranco58@example.org,1997-02-05,Other,2021,Engineering,+39 0125728872
+1482,Melina,Scialpi,gentileschiruggero@example.org,1998-01-08,F,2023,Law,0341608812
+1483,Vincenza,Fioravanti,egregorio@example.com,1999-02-07,M,2022,Medicine,+39 0903753078
+1484,Vittoria,Aldobrandi,neddaludovisi@example.net,1997-05-12,F,2024,Law,+39 337855780
+1485,Fernanda,Guarneri,fulvio23@example.com,1999-02-04,F,2021,Architecture,+39 03761690687
+1486,Giuliano,Pezzali,yantonucci@example.com,1997-01-06,Other,2020,Engineering,0185691392
+1487,Ludovico,Bersani,pisanovirginia@example.com,2004-02-17,M,2024,Economics,+39 0721107030
+1488,Paoletta,Tresoldi,vincenza24@example.org,2004-01-07,M,2023,Medicine,+39 3513839248
+1489,Giancarlo,Ariosto,manzonicoriolano@example.net,2004-08-08,F,2020,Physics,096510530
+1490,Nanni,Bondumier,usimeoni@example.com,2003-12-21,Other,2020,Architecture,3634633958
+1491,Carlo,Cabrini,modugnoalderano@example.org,2004-01-14,M,2020,Medicine,37376427817
+1492,Gioffre,Villarosa,ludovico12@example.net,2000-08-08,M,2024,Law,+39 3511775129
+1493,Stefano,Toldo,mortatimilo@example.com,2003-10-22,F,2021,Economics,+39 0609723604
+1494,Raffaellino,Padovano,piersanti77@example.org,2001-04-21,Other,2019,Medicine,+39 058517107
+1495,Ramona,Tartini,xcastellitto@example.com,1996-02-10,Other,2020,Computer Science,3837837035
+1496,Livio,Geraci,fantonivanessa@example.com,1997-06-01,F,2022,Mathematics,3773148570
+1497,Ernesto,Zanichelli,marianoguidotti@example.com,2000-01-17,Other,2021,Economics,0371728846
+1498,Pomponio,Gregori,agostinorusticucci@example.net,1999-01-18,F,2023,Economics,3393271357
+1499,Piermaria,Cicilia,claudia23@example.net,1998-11-10,M,2022,Mathematics,34187906089
+1500,Giovanna,Giannotti,arturomonteverdi@example.com,1998-12-09,Other,2023,Engineering,+39 0521050893
+1501,Aurora,Prodi,monacocassandra@example.com,2001-06-20,Other,2024,Physics,3716405357
+1502,Loredana,Sgalambro,ttartaglia@example.com,2005-12-25,F,2021,Law,0512619032
+1503,Sandro,Foà,dcesarotti@example.net,2002-07-20,Other,2022,Architecture,+39 042102227
+1504,Maria,Borromeo,ppagliaro@example.com,2004-12-22,M,2022,Economics,0975171622
+1505,Dina,Vento,damiano44@example.net,2000-03-14,Other,2020,Physics,0941830529
+1506,Agnolo,Fogazzaro,flaviobadoglio@example.org,2002-03-08,F,2022,Medicine,3776980144
+1507,Simone,Borzomì,querinialina@example.org,2004-07-09,M,2019,Physics,+39 0782703160
+1508,Vanessa,Moschino,ballalamberto@example.net,1998-11-08,M,2021,Law,+39 0431267246
+1509,Serena,Carfagna,kcuratoli@example.com,2002-04-28,F,2024,Economics,0771380835
+1510,Giulio,Bignardi,tonianibali@example.net,2001-10-15,Other,2022,Economics,03419393222
+1511,Adriana,Broschi,virginiacasagrande@example.com,2004-12-14,F,2021,Architecture,+39 0583049606
+1512,Rocco,Petralli,priscilla27@example.org,1999-08-23,M,2020,Computer Science,05853974900
+1513,Toni,Vergassola,amanzoni@example.com,1996-05-27,Other,2020,Economics,058760208
+1514,Annunziata,Donà,delleflavio@example.org,2005-07-19,Other,2024,Mathematics,327439044
+1515,Fedele,Crispi,fredo33@example.org,1997-05-12,M,2022,Mathematics,+39 3774235105
+1516,Matteo,Bianchi,gemitomartino@example.com,1996-01-27,M,2022,Computer Science,3880369883
+1517,Margherita,Govoni,teresacutuli@example.com,1995-04-18,F,2023,Mathematics,+39 0731296209
+1518,Ludovica,Varano,darioceci@example.com,1996-03-01,F,2023,Physics,0322290755
+1519,Arsenio,Casagrande,gioachinotamburello@example.com,1995-12-12,Other,2022,Economics,+39 027749542
+1520,Oreste,Fagiani,eva19@example.org,1997-07-28,M,2024,Economics,0577919227
+1521,Iolanda,Giacconi,sommaruganiccolo@example.org,1999-12-21,Other,2020,Physics,03564752841
+1522,Viridiana,Civaschi,ravagliolidante@example.com,2000-11-27,M,2019,Computer Science,+39 0131099285
+1523,Greco,Binaghi,fabiocamuccini@example.org,2002-06-10,F,2021,Architecture,3613550513
+1524,Ciro,Campise,gilberto08@example.com,2000-03-28,Other,2021,Architecture,3829724794
+1525,Sonia,Chechi,carmelotassoni@example.net,1996-07-07,Other,2023,Physics,+39 3814581928
+1526,Saverio,Surian,ricolfisilvio@example.net,2001-08-17,Other,2022,Medicine,3710933325
+1527,Micheletto,Bettoni,massimilianoschiavone@example.net,2000-11-14,Other,2024,Economics,3774640858
+1528,Renata,Vendetti,matildamichelangeli@example.net,2005-03-11,F,2022,Engineering,38172620862
+1529,Flora,Dibiasi,liberto35@example.net,2004-01-10,M,2022,Economics,0309628220
+1530,Margherita,Canali,mauropisacane@example.org,1999-02-07,F,2021,Physics,0776286392
+1531,Carlo,Donarelli,gioelelegnante@example.org,1998-05-28,M,2019,Physics,0925929006
+1532,Rita,Ruffini,chindamopierangelo@example.com,1998-11-09,F,2022,Computer Science,+39 052250956
+1533,Baldassare,Sismondi,fabrizia00@example.net,2002-09-18,F,2022,Economics,+39 0984101933
+1534,Adele,Einaudi,ernestomanacorda@example.com,1995-02-07,F,2021,Engineering,+39 0321936000
+1535,Romolo,Speri,michelangelipasqual@example.com,2003-12-08,M,2023,Law,0342607624
+1536,Isabella,Trincavelli,agostino09@example.com,1997-02-11,F,2023,Medicine,+39 0789234616
+1537,Simonetta,Garobbio,fostella@example.org,1999-06-05,M,2020,Medicine,0343094414
+1538,Galasso,Calbo,rnavone@example.com,2004-04-16,F,2020,Economics,+39 38237277670
+1539,Piersanti,Folliero,claudia42@example.net,1995-11-21,F,2024,Engineering,+39 3974617550
+1540,Calogero,Tagliafierro,fedelemanolesso@example.net,2000-10-17,Other,2024,Economics,+39 01632483741
+1541,Marissa,Tamburello,giancarloioppi@example.com,1998-03-12,Other,2024,Economics,3285386949
+1542,Ezio,Oliboni,martina85@example.net,1999-08-19,M,2019,Physics,+39 062689047
+1543,Ugo,Ritacca,azeglio00@example.net,1996-07-13,F,2019,Architecture,044585574
+1544,Ottone,Ligorio,ludovicoanichini@example.org,2001-12-05,F,2021,Architecture,+39 08238146071
+1545,Lando,Gargallo,htirabassi@example.com,1997-02-08,F,2019,Physics,04327066154
+1546,Virginia,Porzio,rcheda@example.com,1995-07-23,Other,2019,Physics,+39 0734815418
+1547,Atenulf,Contarini,ssiffredi@example.org,2005-11-26,M,2021,Economics,+39 01228450703
+1548,Mirco,Polizzi,vbalotelli@example.org,1996-05-27,Other,2022,Computer Science,+39 368374698
+1549,Alfredo,Petrocelli,qrossellini@example.org,1997-08-11,M,2020,Computer Science,+39 3976718226
+1550,Vanessa,Siffredi,maura19@example.org,2000-07-14,M,2021,Medicine,0874865389
+1551,Osvaldo,Semitecolo,antoninapozzecco@example.org,1998-06-30,F,2021,Architecture,3392898765
+1552,Sandra,Argenti,antonietta22@example.org,2002-10-25,M,2021,Mathematics,0184486187
+1553,Pier,Pepe,flaviobinaghi@example.org,2004-06-17,M,2019,Economics,322290739
+1554,Giada,Zito,silvestrocasarin@example.net,2003-09-13,F,2019,Architecture,+39 0755337174
+1555,Cristina,Iacovelli,pellegrinomaffei@example.org,1997-01-13,M,2021,Medicine,+39 0429983134
+1556,Costanzo,Lombroso,matilda99@example.com,2004-04-15,M,2019,Engineering,01316921983
+1557,Adamo,Pacelli,clelia82@example.com,1999-04-26,F,2020,Computer Science,+39 0923843028
+1558,Costanzo,Porzio,atebaldi@example.com,1997-03-26,F,2024,Mathematics,377243158
+1559,Nino,Grimani,zairatorlonia@example.org,2000-11-04,Other,2020,Architecture,0103701704
+1560,Ansaldo,Sabatini,fiorucciamadeo@example.net,1999-05-13,Other,2021,Law,+39 0882172628
+1561,Federico,Malatesta,rosaria85@example.org,1996-10-11,Other,2024,Computer Science,+39 0784288954
+1562,Camillo,Borromini,avecellio@example.com,2003-05-09,Other,2023,Mathematics,+39 3419612762
+1563,Anita,Balla,rosaliaantonacci@example.org,1997-11-03,F,2024,Economics,+39 0783026344
+1564,Manuel,Paruta,evagrisoni@example.com,1997-03-24,F,2019,Engineering,3510012042
+1565,Flavia,Paltrinieri,pierantonini@example.net,2005-11-30,M,2020,Medicine,+39 371323753
+1566,Amanda,Innocenti,tpirelli@example.org,1998-08-22,M,2020,Economics,+39 0996702435
+1567,Rosina,Mascagni,nievomichelangelo@example.org,2001-07-22,M,2022,Engineering,051818754
+1568,Tatiana,Piccinni,rosalia88@example.org,1995-02-06,M,2023,Architecture,+39 05849773846
+1569,Enzo,Fibonacci,giannirensi@example.org,2002-09-20,Other,2020,Law,0734799869
+1570,Domenico,Palmisano,antonella72@example.org,2003-08-24,M,2020,Physics,+39 371642986
+1571,Piergiorgio,Zarlino,agostinopastine@example.com,2000-08-09,M,2024,Law,0197996236
+1572,Bianca,Vespa,giampieromichelangeli@example.net,2005-06-09,Other,2019,Computer Science,3756688779
+1573,Niccolò,Ritacca,manuntadario@example.org,1998-12-27,Other,2020,Mathematics,088420849
+1574,Marcantonio,Filippini,marinabrenna@example.org,1996-05-30,F,2020,Law,+39 07340001406
+1575,Enrico,Boitani,lucia30@example.com,2001-04-06,Other,2021,Architecture,+39 0434410385
+1576,Zaira,Venturi,cchiappetta@example.net,2003-03-23,M,2019,Medicine,35195642209
+1577,Jolanda,Coppola,travagliofiorenzo@example.org,1999-01-07,Other,2020,Economics,3710309769
+1578,Donna,Gulotta,kcavalcanti@example.net,2005-01-28,M,2022,Architecture,+39 3305682015
+1579,Eliana,Acerbi,apizzetti@example.org,2001-04-08,F,2023,Architecture,09345724037
+1580,Girolamo,Casellati,lucianogatto@example.org,1997-02-16,Other,2020,Law,+39 0824956107
+1581,Simone,Ferretti,benitotamburello@example.com,1998-08-18,Other,2022,Economics,+39 0444619209
+1582,Lucrezia,Bondumier,ugosorrentino@example.org,2004-09-23,Other,2023,Physics,+39 07840342444
+1583,Amalia,Abatantuono,silvio60@example.com,1995-10-10,Other,2020,Architecture,37562351061
+1584,Melania,Bongiorno,sbandello@example.net,1998-04-26,F,2023,Law,03217328915
+1585,Oreste,Ferragamo,amleto91@example.net,2000-02-03,M,2024,Medicine,0874055817
+1586,Giulio,Lamborghini,postinelli@example.net,2003-03-25,M,2019,Law,+39 3780607700
+1587,Bianca,Gozzano,matteottilucio@example.com,2003-09-14,Other,2020,Law,+39 091403982
+1588,Ninetta,Vecellio,forzabianca@example.com,2003-02-01,M,2024,Medicine,3232038584
+1589,Flora,Ruggieri,corboottone@example.com,1997-02-16,Other,2024,Architecture,+39 097551646
+1590,Licia,Ginese,licia62@example.org,2003-08-03,Other,2020,Economics,+39 376039744
+1591,Mariana,Rienzo,gbataglia@example.net,1998-08-14,F,2024,Law,3701092013
+1592,Bernardo,Busoni,giuliacolumbo@example.com,1996-03-28,M,2023,Mathematics,0331158488
+1593,Massimo,Cuzzocrea,lgiusti@example.net,1995-06-29,M,2020,Computer Science,+39 034296047
+1594,Aldo,Mazzini,ceciliasegre@example.net,1997-04-07,M,2022,Engineering,+39 081745447
+1595,Eugenia,Ferretti,ruffiniluisa@example.org,1996-02-09,M,2023,Medicine,07211995366
+1596,Pier,Cherubini,perrigo@example.com,2002-05-18,F,2023,Economics,35000530210
+1597,Domenico,Paltrinieri,cvitturi@example.org,1995-07-21,F,2020,Mathematics,+39 3512686053
+1598,Ansaldo,Petrocelli,bgiorgetti@example.org,1995-02-23,M,2024,Architecture,016528164
+1599,Agostino,Gagliano,casaleezio@example.org,2005-05-30,M,2022,Computer Science,+39 3518025205
+1600,Gloria,Filippini,kpagliaro@example.com,1999-01-18,Other,2024,Medicine,0451926000
+1601,Sophia,Scarfoglio,patrizia74@example.net,2004-03-21,F,2024,Computer Science,05149205443
+1602,Uberto,Buonauro,volterraalderano@example.net,2004-03-27,Other,2021,Computer Science,+39 3408965584
+1603,Mariana,Montalcini,kpisani@example.org,2003-03-27,M,2021,Mathematics,03721797060
+1604,Gianpietro,Pizzetti,puglieserosalia@example.org,2005-08-05,M,2023,Mathematics,0916070476
+1605,Alderano,Chechi,mauroboaga@example.com,1996-02-19,Other,2020,Medicine,0131153013
+1606,Piersanti,Tamburi,mercadantepiersanti@example.org,1997-02-15,M,2023,Engineering,0884790524
+1607,Benvenuto,Forza,camillamogherini@example.com,2001-05-23,Other,2020,Medicine,092540645
+1608,Giulia,Micca,uberre@example.net,2003-05-15,M,2024,Law,03459189866
+1609,Beatrice,Gabbana,ymontalcini@example.org,2002-07-25,F,2024,Medicine,+39 0424597486
+1610,Nico,Scotti,fantonigioachino@example.net,2004-11-25,M,2020,Physics,353471843
+1611,Annetta,Fantoni,alfredoomma@example.com,2001-03-02,F,2023,Law,047133297
+1612,Giacobbe,Ziani,qluxardo@example.org,2002-05-17,M,2023,Architecture,+39 37578253279
+1613,Sonia,Fanucci,ezio77@example.org,2005-06-20,F,2021,Law,+39 044485202
+1614,Alessio,Caccianemico,gloria01@example.com,2004-06-22,F,2022,Medicine,+39 0445284427
+1615,Flora,Bonaventura,veronicaalmagia@example.net,2004-04-06,Other,2021,Engineering,0573515450
+1616,Rembrandt,Missoni,mbonanno@example.net,2001-04-25,Other,2020,Medicine,+39 034500643
+1617,Fiorino,Righi,dionigitacchini@example.com,2003-08-03,Other,2024,Economics,07933168067
+1618,Alphons,Ruberto,fogazzaroanita@example.com,1999-01-14,F,2022,Medicine,+39 0461605952
+1619,Elisa,Lupo,baresieugenia@example.com,1995-01-01,Other,2019,Economics,3430274065
+1620,Pomponio,Sanguineti,xcicala@example.net,2001-09-06,M,2023,Physics,+39 37036200336
+1621,Valentina,Iacovelli,sbondumier@example.net,2004-12-25,F,2019,Economics,052359793
+1622,Bianca,Spadafora,rosaria91@example.com,1997-06-27,M,2021,Computer Science,015995504
+1623,Priscilla,Prati,nmalenchini@example.org,2003-08-27,Other,2021,Physics,+39 347394612
+1624,Letizia,Vespa,campanellamarcello@example.net,1996-01-22,M,2022,Law,092353400
+1625,Giulietta,Salieri,idalla@example.org,1996-10-01,M,2021,Law,37137422571
+1626,Rossana,Toselli,dionigiflaiano@example.com,2004-12-22,Other,2020,Engineering,0183584161
+1627,Lisa,Filippini,aria56@example.com,1997-11-15,F,2019,Medicine,34899846087
+1628,Eleanora,Jacuzzi,rferragamo@example.net,2001-05-19,M,2024,Mathematics,+39 3701097231
+1629,Rosa,Vento,ciminipiermaria@example.org,2003-02-11,F,2022,Physics,07332016558
+1630,Pier,Letta,telemaco86@example.com,2000-06-22,Other,2024,Mathematics,34957512460
+1631,Adriano,Bernardi,ctrevisan@example.com,2001-09-04,Other,2021,Computer Science,39182405164
+1632,Manuel,Canetta,federicoguariento@example.com,2003-03-13,Other,2022,Mathematics,018789974
+1633,Nina,Finotto,vincenzopisano@example.net,2003-10-01,M,2021,Law,0124835700
+1634,Gioele,Pizzetti,antoninomanacorda@example.com,2004-11-12,F,2022,Mathematics,+39 3823860200
+1635,Amadeo,Lettiere,frescobaldigraziano@example.net,2004-10-02,M,2024,Computer Science,+39 09561979725
+1636,Eraldo,Vitturi,costantino35@example.com,2002-02-09,Other,2022,Computer Science,0884045076
+1637,Luisa,Stucchi,torquato09@example.com,1998-06-02,Other,2019,Law,351839405
+1638,Flavia,Righi,disderoletizia@example.net,2001-01-20,Other,2020,Law,0532203158
+1639,Hugo,Antonelli,tfederico@example.org,2000-08-19,Other,2020,Physics,+39 04451977787
+1640,Milo,Ossola,mascheronibaldassare@example.net,1995-07-26,Other,2024,Medicine,3454823088
+1641,Tatiana,Petrocelli,coriolano96@example.org,2005-11-21,F,2023,Mathematics,+39 35203260592
+1642,Romeo,Pugliese,hmaglio@example.org,1997-06-28,F,2021,Medicine,+39 377873066
+1643,Flavia,Broggini,carmelo81@example.com,1996-08-29,M,2021,Mathematics,+39 0545265596
+1644,Pierpaolo,Corradi,donatosbarbaro@example.net,2000-05-03,Other,2024,Computer Science,+39 043871798
+1645,Valentina,Donini,sabatinobertoni@example.org,2001-02-23,F,2021,Mathematics,05654870879
+1646,Luigi,Guidotti,russopierpaolo@example.com,1999-06-21,Other,2022,Physics,0565398183
+1647,Romolo,Toso,niscoromniberenice@example.org,2003-07-19,M,2022,Engineering,08590894528
+1648,Giacobbe,Togliatti,amalia87@example.com,2000-06-21,F,2024,Engineering,+39 088402076
+1649,Gilberto,Piane,espositodamiano@example.net,2001-04-17,Other,2024,Engineering,+39 3516518811
+1650,Tullio,Chigi,staglienoadriano@example.com,1997-09-19,M,2021,Medicine,340901079
+1651,Santino,Comencini,osvaldovisconti@example.net,1998-08-17,Other,2023,Mathematics,+39 0444486490
+1652,Laura,Mercadante,puglisisilvestro@example.com,1996-04-05,Other,2022,Medicine,08749683350
+1653,Nicoletta,Spinola,vgilardoni@example.org,1999-02-05,F,2020,Law,+39 3703315557
+1654,Giorgia,Balla,dionigi18@example.com,1998-11-12,Other,2024,Computer Science,+39 0882444048
+1655,Coluccio,Borsellino,azeglio47@example.org,2003-08-19,F,2020,Law,+39 34923503616
+1656,Pierina,Udinese,baresiberenice@example.net,2001-11-29,F,2023,Physics,379179780
+1657,Eugenia,Marazzi,michele68@example.com,1999-12-10,M,2020,Engineering,07367940360
+1658,Baccio,Rienzo,donatomeucci@example.com,2002-09-08,F,2020,Mathematics,+39 32078315952
+1659,Cecilia,Comeriato,ggiannotti@example.net,1996-04-05,Other,2019,Engineering,3776830298
+1660,Nanni,Marinetti,pinagentileschi@example.org,2005-08-22,Other,2020,Economics,+39 0547165184
+1661,Berenice,Rinaldi,darmani@example.org,1995-02-26,F,2024,Mathematics,0544674629
+1662,Michele,Verdi,federica17@example.com,1998-06-03,F,2022,Computer Science,+39 076117050
+1663,Beppe,Toselli,pirandelloannunziata@example.net,1998-09-21,M,2024,Engineering,+39 3520413446
+1664,Isa,Gualtieri,griseldaspinola@example.com,1997-04-14,Other,2023,Economics,0131292863
+1665,Marta,Bacosi,pietronatta@example.net,2001-02-25,F,2023,Physics,+39 0941962186
+1666,Rocco,Savorgnan,papafavapierluigi@example.com,2002-10-18,Other,2024,Computer Science,3716102562
+1667,Paola,Balbi,nadiaceri@example.org,1999-03-23,Other,2024,Computer Science,+39 0523998016
+1668,Angelica,Galvani,wsraffa@example.net,1997-11-12,M,2019,Economics,+39 0324779154
+1669,Paoletta,Pininfarina,leonardilando@example.org,1997-04-02,Other,2023,Economics,+39 04323517454
+1670,Elladio,Paolini,caponeamalia@example.com,1995-08-06,F,2024,Computer Science,+39 08322631965
+1671,Berenice,Cuda,sebastianorosiello@example.com,1995-09-30,F,2024,Economics,3921490030
+1672,Luciana,Monteverdi,azeglio34@example.com,2002-06-08,Other,2021,Mathematics,379186722
+1673,Leonardo,Scotto,gianpaoloboezio@example.com,1995-03-20,F,2024,Medicine,053561574
+1674,Micheletto,Caboto,gullottaida@example.net,1997-08-04,F,2023,Mathematics,088487953
+1675,Tatiana,Alfonsi,alberto95@example.com,2005-02-19,F,2022,Mathematics,+39 077476618
+1676,Ilaria,Trotta,tiziano00@example.org,1997-02-02,M,2023,Architecture,3779314391
+1677,Baccio,Greggio,raffaelesollima@example.net,2001-04-15,Other,2019,Computer Science,0391078181
+1678,Diana,Pisacane,piersanti42@example.com,1997-10-10,Other,2021,Law,3311068029
+1679,Gioele,Bonino,giuseppe23@example.org,2000-06-29,F,2024,Physics,01502302850
+1680,Gianna,Mogherini,fabrizioluria@example.net,1995-03-17,F,2024,Law,+39 0324420660
+1681,Luchino,Borromini,lucio99@example.org,1998-12-26,Other,2021,Engineering,+39 032466338
+1682,Durante,Cianciolo,angelo05@example.org,2005-12-20,Other,2021,Computer Science,+39 042220562
+1683,Francesca,Beffa,carneramaria@example.org,2002-01-07,F,2022,Computer Science,083543391
+1684,Eva,Draghi,filippo86@example.org,2005-08-03,Other,2021,Engineering,+39 0375394565
+1685,Giampiero,Marinetti,temistoclepiazzi@example.com,1996-09-13,F,2022,Physics,0997602496
+1686,Graziano,Draghi,notarbartologioffre@example.com,1995-12-26,Other,2022,Engineering,35177349823
+1687,Michele,Pirandello,monteverdigloria@example.org,1999-09-06,M,2023,Physics,37746559172
+1688,Napoleone,Gozzi,pratipiermaria@example.com,1999-10-13,F,2023,Law,+39 05237533627
+1689,Melania,Juvara,urizzo@example.com,2000-01-14,Other,2020,Engineering,+39 0575389623
+1690,Jacopo,Finzi,ltafuri@example.org,2002-04-26,M,2023,Engineering,0332571273
+1691,Luigi,Lamborghini,floraluciani@example.com,2004-09-03,M,2021,Physics,0862639068
+1692,Enrico,Malatesta,nginese@example.net,1999-10-28,M,2024,Physics,+39 0737153818
+1693,Filippa,Ferretti,bbrunello@example.org,1998-07-24,M,2023,Mathematics,+39 0861372602
+1694,Cesare,Legnante,jsonnino@example.net,1997-01-24,F,2020,Computer Science,+39 093326493
+1695,Dario,Lucchesi,lferretti@example.com,2003-08-02,F,2022,Medicine,0732254294
+1696,Matteo,Pisacane,patriziafederico@example.net,1998-05-27,F,2024,Economics,+39 0784299409
+1697,Giuseppe,Togliatti,capecchifilippo@example.net,1996-09-14,M,2019,Physics,3666497197
+1698,Piergiorgio,Vigliotti,gianmonduzzi@example.org,1997-01-26,M,2023,Economics,+39 015161259
+1699,Pasquale,Gradenigo,lisa90@example.org,2001-10-16,Other,2023,Engineering,+39 0444344377
+1700,Giuseppina,Legnante,lombardiantonino@example.net,2001-09-08,M,2020,Computer Science,032101679
+1701,Benito,Gregorio,cammaratapasquale@example.org,1999-01-11,M,2024,Architecture,094291004
+1702,Enzo,Trussardi,hpriuli@example.com,1996-07-03,Other,2023,Architecture,+39 348199034
+1703,Rosina,Filogamo,temistocle54@example.net,2002-12-26,Other,2021,Physics,3501203530
+1704,Ida,Sobrero,spanevelloromina@example.net,2004-07-22,F,2022,Architecture,+39 0429860151
+1705,Monica,Taliercio,fiorucciteresa@example.org,1996-07-17,M,2020,Engineering,+39 095402470
+1706,Jacopo,Busoni,chiappettarosalia@example.net,1995-05-13,F,2019,Economics,3778452717
+1707,Sandra,Toninelli,silvestro64@example.com,2005-08-28,F,2020,Engineering,+39 0974138104
+1708,Flavia,Parini,lucianifabrizio@example.org,2003-07-01,M,2019,Physics,+39 0344540133
+1709,Marco,Bergoglio,qrismondo@example.org,2005-05-25,F,2023,Architecture,0187684552
+1710,Maria,Tamburi,vincenza10@example.org,2002-09-18,F,2022,Engineering,05417179886
+1711,Ottavio,Lombroso,arturobaglioni@example.com,1999-10-18,F,2019,Medicine,+39 0962567565
+1712,Melania,Tiepolo,valeria22@example.com,2003-01-28,F,2022,Computer Science,+39 0783266255
+1713,Giuliano,Pasolini,simeonialessio@example.net,2000-11-02,M,2022,Architecture,+39 03144130620
+1714,Milena,Torricelli,acamilleri@example.org,2004-04-10,M,2020,Medicine,0735890412
+1715,Adriano,Serlupi,mdisdero@example.net,2003-03-31,M,2023,Medicine,+39 034552232
+1716,Federico,Vivaldi,ippazioandreotti@example.net,2000-10-15,Other,2019,Engineering,0805283590
+1717,Guarino,Busoni,vismaragraziano@example.com,1998-04-07,F,2022,Economics,+39 0445511353
+1718,Lucio,Ruberto,ezioturchetta@example.net,2003-09-04,F,2022,Physics,+39 3500064158
+1719,Caterina,Scarpa,alphonsceravolo@example.net,1999-09-27,F,2023,Computer Science,+39 3778104195
+1720,Leone,Borzomì,sylvia28@example.org,2002-09-27,Other,2020,Architecture,054378674
+1721,Federico,Bresciani,alessiopavarotti@example.org,2004-04-22,Other,2022,Mathematics,086180378
+1722,Cipriano,Gargallo,pgregori@example.net,2003-02-07,Other,2019,Physics,09639055855
+1723,Carla,Marrone,verdimaria@example.com,2003-09-25,Other,2024,Physics,+39 0941069695
+1724,Vincenza,Correr,yanguillara@example.org,1999-05-30,F,2021,Architecture,+39 07215673347
+1725,Vincenza,Battaglia,pianeluciano@example.org,1995-04-13,M,2022,Engineering,0737136819
+1726,Elladio,Nugnes,erikaaporti@example.net,2004-11-23,F,2019,Economics,04247699244
+1727,Romeo,Tarantino,luigialmagia@example.net,1998-08-20,Other,2024,Physics,3372324238
+1728,Marisa,Balbi,bernardo72@example.com,2003-01-21,Other,2019,Mathematics,+39 34155369185
+1729,Roman,Lombardo,pastinefederico@example.com,1996-04-12,Other,2022,Law,012324257
+1730,Mariana,Fusani,flaviacollina@example.net,1995-12-16,Other,2024,Medicine,3379452318
+1731,Venancio,Pederiva,antoninolippomano@example.org,2003-02-25,Other,2023,Physics,+39 0974662992
+1732,Cirillo,Spanevello,ermenegildo92@example.org,1999-04-01,Other,2022,Computer Science,+39 0549167823
+1733,Camilla,Durante,mpasolini@example.org,2003-08-13,M,2021,Physics,373063250
+1734,Rosa,Gianetti,temistoclebeccaria@example.com,1996-10-26,M,2020,Computer Science,011220619
+1735,Aurora,Giradello,giacomopaltrinieri@example.net,1999-09-15,F,2021,Architecture,+39 083297190
+1736,Fabia,Argenti,isabellamortati@example.com,1998-03-28,Other,2020,Mathematics,+39 06225647150
+1737,Lilla,Salata,gianluigiabatantuono@example.com,2005-01-28,M,2020,Computer Science,3433231678
+1738,Ippazio,Montanari,cluzi@example.net,2001-12-25,F,2019,Architecture,3311370195
+1739,Giorgia,Campanella,salvinitelemaco@example.com,2000-07-31,F,2023,Computer Science,3856505271
+1740,Alfredo,Curatoli,michelettisandro@example.net,2001-10-26,F,2020,Engineering,+39 073519022
+1741,Gianna,Carnera,osobrero@example.net,2001-08-08,Other,2022,Architecture,013167635
+1742,Enzo,Fieramosca,icastioni@example.com,1999-08-07,F,2019,Computer Science,+39 01926848531
+1743,Bruno,Lucciano,cleliamazzacurati@example.org,1997-09-29,Other,2021,Engineering,+39 016303753
+1744,Iolanda,Bonomo,emilioguidotti@example.com,1995-07-20,M,2020,Computer Science,0965866938
+1745,Laura,Guglielmi,stradivariflora@example.net,2002-04-29,F,2019,Physics,+39 390765915
+1746,Ansaldo,Caccioppoli,leoncavallogelsomina@example.org,2004-07-29,M,2024,Economics,3905266427
+1747,Sylvia,Pacillo,collinasergius@example.org,1998-09-18,M,2019,Mathematics,05655337559
+1748,Ruggiero,Polani,vincenzo78@example.com,1999-09-04,M,2020,Economics,037524945
+1749,Livio,Pisaroni,luchinoajello@example.com,2001-11-08,Other,2024,Physics,+39 3701965681
+1750,Pierina,Berrè,wceci@example.com,2005-11-01,F,2024,Law,3857293509
+1751,Girolamo,Jacuzzi,benitochechi@example.net,2005-06-12,M,2019,Economics,+39 0549650227
+1752,Romolo,Vidoni,ludovisimatteo@example.com,1998-08-15,F,2022,Mathematics,3732518400
+1753,Gianmarco,Trussardi,carmelomaglio@example.com,2003-07-04,F,2023,Mathematics,+39 3273372095
+1754,Letizia,Peruzzi,xpiccinni@example.net,1998-04-14,F,2020,Mathematics,0123636323
+1755,Costanzo,Boitani,valentinacorbo@example.org,2002-10-16,F,2021,Medicine,+39 3505848424
+1756,Gastone,Frescobaldi,rsalvini@example.net,2000-11-18,M,2024,Engineering,0125828961
+1757,Orazio,Alighieri,eugenia49@example.com,2001-11-11,M,2019,Mathematics,3791920854
+1758,Damiano,Farina,giuliopacomio@example.org,2000-06-04,Other,2024,Economics,+39 05900115415
+1759,Michela,Turchetta,veltronitina@example.org,1999-10-16,Other,2021,Economics,+39 3716889041
+1760,Ignazio,Binaghi,gioacchino15@example.com,2000-11-22,Other,2023,Law,350585135
+1761,Guglielmo,Tosto,sandromastroianni@example.com,2005-05-25,M,2023,Architecture,058480309
+1762,Patrizio,Tozzo,orazio47@example.org,2000-10-29,Other,2024,Architecture,370378401
+1763,Vanessa,Scandone,pirelliviridiana@example.net,2000-07-10,M,2023,Engineering,+39 08241611561
+1764,Calcedonio,Segni,wrosiello@example.net,2002-12-12,F,2020,Computer Science,+39 33432617008
+1765,Giacinto,Panatta,giovanninotarbartolo@example.net,1996-04-29,M,2022,Mathematics,+39 09615657233
+1766,Gioffre,Tomei,ignaziocuomo@example.com,2003-04-09,M,2023,Medicine,333217758
+1767,Giulia,Montalcini,pietro68@example.com,1999-08-23,M,2021,Law,+39 0113028532
+1768,Sante,Pastine,zzaguri@example.net,2001-04-14,Other,2020,Computer Science,+39 0515150254
+1769,Pompeo,Canetta,adelmovercelloni@example.com,2002-03-08,M,2024,Economics,+39 3713089723
+1770,Angelina,Depero,esiffredi@example.com,1997-11-08,M,2021,Economics,+39 03448425283
+1771,Achille,Binaghi,rubbiabruno@example.org,2000-09-06,Other,2021,Computer Science,+39 0166242347
+1772,Vanessa,Berlusconi,loretta77@example.com,1996-04-11,Other,2021,Law,+39 3839619975
+1773,Jolanda,Rizzo,martina66@example.com,1999-06-11,Other,2023,Computer Science,054509968
+1774,Ivo,Infantino,antonellidiana@example.net,2004-05-01,M,2020,Law,0372242659
+1775,Galasso,Fagiani,rominabrunelleschi@example.net,2004-05-08,F,2024,Architecture,+39 32043907043
+1776,Pierpaolo,Benigni,monteverdisilvio@example.net,2005-04-10,F,2019,Physics,+39 0315010160
+1777,Amadeo,Terragni,chindamopasquale@example.com,2000-05-26,M,2024,Architecture,+39 336475978
+1778,Lucio,Lussu,michelettostucchi@example.org,2005-01-01,Other,2021,Architecture,+39 0341496796
+1779,Gioachino,Tirabassi,spedersoli@example.net,2003-10-17,F,2024,Computer Science,+39 39220317262
+1780,Melania,Travaglia,lodovicoperozzo@example.net,2004-05-13,Other,2021,Law,052292724
+1781,Paola,Baracca,alessandrovergassola@example.com,2001-03-24,Other,2019,Engineering,+39 0321460514
+1782,Giacinto,Cociarelli,zcarocci@example.net,2001-06-23,Other,2021,Law,+39 3430335639
+1783,Paola,Andreotti,biagiarturo@example.net,1995-09-29,M,2021,Computer Science,+39 0961089938
+1784,Damiano,Agazzi,silvia80@example.org,1998-10-21,F,2024,Physics,+39 057441589
+1785,Donna,Giammusso,iacovelliisa@example.org,2001-05-27,Other,2022,Physics,073761366
+1786,Ubaldo,Bragaglia,edoardorespighi@example.net,2001-09-03,M,2021,Law,+39 0583947473
+1787,Benito,Brunelleschi,navonegiulia@example.net,2002-12-17,M,2021,Medicine,+39 33730967392
+1788,Cesare,Zabarella,mascagnielladio@example.net,1995-12-22,F,2020,Law,0975376507
+1789,Pompeo,Soderini,tomeisimone@example.com,2000-01-26,F,2020,Economics,3757288368
+1790,Vincentio,Nugnes,brugnarolina@example.net,1996-12-17,M,2021,Computer Science,379227629
+1791,Pietro,Righi,gruggeri@example.net,2003-09-21,M,2019,Architecture,+39 0925376162
+1792,Amalia,Vanvitelli,scarfogliolamberto@example.net,2000-09-03,M,2022,Physics,+39 39159812597
+1793,Rosario,Corcos,mmimun@example.com,1997-02-18,F,2022,Economics,0545083850
+1794,Benito,Maderna,rossetticorrado@example.com,2003-09-12,F,2020,Mathematics,0824893916
+1795,Maurizio,Caboto,pbotticelli@example.org,2004-03-21,Other,2024,Physics,088460050
+1796,Giuseppe,Jilani,valeriosaffi@example.net,1997-04-20,Other,2019,Architecture,058370302
+1797,Delfino,Camanni,massimilianoandreozzi@example.org,1999-05-07,Other,2023,Mathematics,3777074299
+1798,Matteo,Contarini,ernestogentili@example.org,1995-01-17,F,2019,Mathematics,097431806
+1799,Alberico,Tarantini,alessandrociampi@example.com,1998-09-27,F,2019,Mathematics,+39 3511662495
+1800,Ruggiero,Luria,mogherinisimone@example.net,2000-11-02,Other,2024,Economics,+39 3914469564
+1801,Liana,Parpinel,xfolliero@example.net,1995-04-03,Other,2021,Engineering,05053451465
+1802,Tatiana,Tosi,gelsominainterminelli@example.net,1998-08-07,M,2020,Economics,+39 3554835867
+1803,Giampiero,Rizzo,hmanolesso@example.com,1998-02-07,Other,2021,Architecture,+39 03730775803
+1804,Ermes,Pizzetti,flaviagremese@example.com,2002-07-11,M,2021,Physics,+39 37706958005
+1805,Nicoletta,Bianchini,licia09@example.org,1996-10-07,F,2019,Computer Science,0733720072
+1806,Maria,Ferrazzi,schicchiriccardo@example.org,2005-09-30,Other,2023,Mathematics,351229545
+1807,Annamaria,Bacosi,quasimodoedoardo@example.com,1997-04-26,Other,2021,Law,0342502040
+1808,Annamaria,Caccianemico,giacobbe53@example.org,1998-01-15,M,2024,Economics,+39 35127943393
+1809,Bernardo,Callegari,coardigino@example.net,2001-06-09,M,2020,Mathematics,0941042654
+1810,Enzio,Villadicani,lparmitano@example.net,1998-06-29,Other,2021,Architecture,0342085735
+1811,Lamberto,Morucci,guidottielvira@example.com,1995-07-27,M,2019,Architecture,+39 3899193514
+1812,Matteo,Nugnes,margherita37@example.net,2005-02-16,Other,2019,Mathematics,+39 3500627287
+1813,Galasso,Gramsci,ygreggio@example.org,1999-04-21,M,2019,Medicine,+39 3534157564
+1814,Valentina,Calvo,marcellarapisardi@example.org,1999-05-25,M,2024,Architecture,088418762
+1815,Pietro,Giannuzzi,ricolfigioacchino@example.org,2001-11-29,F,2021,Law,+39 35009951605
+1816,Amedeo,Monicelli,pinacavalcanti@example.net,2004-03-02,M,2024,Mathematics,077431234
+1817,Livio,Tebaldi,serafina14@example.net,2005-12-02,F,2023,Physics,+39 0183259365
+1818,Sole,Collodi,michelagioberti@example.org,1996-01-16,Other,2022,Mathematics,+39 0512755762
+1819,Costantino,Montanari,camilla04@example.net,2000-02-10,F,2024,Architecture,04241834393
+1820,Natalia,Brenna,crispigabriella@example.net,2000-04-11,M,2020,Physics,082411506
+1821,Giada,Schicchi,ottaviomorosini@example.org,2004-08-28,Other,2021,Law,043228162
+1822,Lisa,Tencalla,ngermano@example.org,1999-05-25,M,2024,Law,+39 0331983697
+1823,Gian,Scaduto,hsorrentino@example.org,2003-11-05,F,2022,Architecture,03649877049
+1824,Lucia,Bottigliero,stefani30@example.com,1995-05-04,M,2022,Mathematics,0566002028
+1825,Annalisa,Tagliafierro,fusanilucrezia@example.com,1998-12-10,F,2022,Physics,37920295870
+1826,Gilberto,Bellocchio,agnolo93@example.com,1998-03-02,F,2023,Physics,3607541828
+1827,Toni,Caffarelli,borrominivanessa@example.org,2000-09-11,M,2022,Mathematics,+39 077621051
+1828,Hugo,Panicucci,callegarialina@example.com,1998-08-27,Other,2024,Mathematics,+39 0372013883
+1829,Fedele,Bajardi,giuliettaborsiere@example.net,2003-11-20,F,2023,Architecture,088316360
+1830,Federica,Soderini,loredanaparpinel@example.net,1999-06-30,Other,2022,Engineering,+39 079894767
+1831,Ansaldo,Ariasso,domenico14@example.net,2001-12-18,M,2023,Physics,+39 3280707168
+1832,Mirco,Babato,coluccio23@example.com,2005-12-03,F,2022,Mathematics,+39 08951191944
+1833,Mirco,Pugliese,ncivaschi@example.com,1998-10-27,M,2024,Medicine,0575619277
+1834,Gianpietro,Rosmini,scarullo@example.net,2003-10-18,F,2023,Law,349263956
+1835,Lucia,Pigafetta,irossetti@example.org,2001-02-08,Other,2020,Physics,+39 0595737134
+1836,Ezio,Cilibrasi,giuseppinalussu@example.net,2002-06-07,Other,2019,Architecture,3776144666
+1837,Gastone,Galeati,malenchinigiulia@example.org,1996-04-13,Other,2023,Architecture,+39 39176142128
+1838,Gianluigi,Carducci,vturrini@example.com,1998-08-25,Other,2019,Architecture,+39 35016470458
+1839,Annunziata,Pedersoli,nargenti@example.com,1996-12-22,F,2022,Mathematics,+39 0100483793
+1840,Graziella,Bosurgi,aurora22@example.net,2001-09-16,M,2024,Medicine,+39 3342706591
+1841,Antonello,Iannucci,paolucciluciana@example.net,1998-09-03,F,2024,Computer Science,+39 094211872
+1842,Hugo,Sokolov,travagliofredo@example.org,1996-01-06,M,2020,Computer Science,+39 09017960779
+1843,Sandro,Lucarelli,ubettin@example.org,2003-06-28,M,2024,Physics,+39 03417114855
+1844,Ugo,Cadorna,aloisioraffaele@example.org,2000-01-30,Other,2021,Medicine,043256316
+1845,Fabrizio,Scalera,roberta57@example.org,2001-11-26,Other,2022,Engineering,0332694968
+1846,Tonino,Bondumier,franceschivincentio@example.net,1997-04-22,Other,2021,Economics,+39 0731820131
+1847,Pompeo,Tafuri,francesco21@example.com,2001-05-24,Other,2021,Medicine,+39 3903613174
+1848,Margherita,Beccaria,gloria90@example.org,2003-01-19,F,2019,Computer Science,3372954588
+1849,Massimiliano,Pulci,giuliavespa@example.org,2001-11-09,Other,2022,Physics,+39 0824439225
+1850,Raimondo,Lanfranchi,fallaciluigi@example.net,2004-07-23,F,2019,Law,+39 351647621
+1851,Pellegrino,Baresi,venezianopaolo@example.org,2005-02-07,Other,2019,Computer Science,0585413843
+1852,Luca,Pelli,maurabernardi@example.net,2002-11-20,Other,2021,Mathematics,+39 0122796854
+1853,Milo,Varano,ochittolini@example.com,2004-08-28,F,2019,Engineering,+39 09239921731
+1854,Piero,Piccio,boiardotina@example.org,1999-11-04,Other,2023,Medicine,+39 3776973672
+1855,Dante,Soderini,isamagrassi@example.org,2002-01-04,F,2024,Medicine,+39 055222419
+1856,Piergiorgio,Gozzano,liviagianvecchio@example.com,1999-07-22,F,2022,Engineering,05501814428
+1857,Sylvia,Juvara,gemmabajamonti@example.org,2002-06-06,M,2022,Physics,0481509475
+1858,Danilo,Tosto,vbocelli@example.com,1997-02-09,Other,2022,Law,0122994145
+1859,Donatella,Vattimo,ferragamoruggero@example.org,2004-06-02,F,2020,Economics,056424519
+1860,Orlando,Borroni,babatievangelista@example.org,2004-10-14,Other,2020,Physics,071594299
+1861,Emma,Druso,santepascarella@example.net,1995-02-17,M,2024,Computer Science,0771969223
+1862,Adele,Passalacqua,greggiocarmelo@example.org,1996-08-12,Other,2022,Medicine,+39 09750934220
+1863,Nicolò,Rastelli,ubaldofarina@example.com,2005-12-07,M,2019,Physics,042334889
+1864,Girolamo,Fornaciari,gpagliaro@example.net,2002-03-15,F,2022,Medicine,0773940864
+1865,Ippazio,Gravina,orestechiesa@example.net,2001-12-27,M,2022,Medicine,0577074352
+1866,Maria,Zacchia,concetta47@example.net,2001-03-11,F,2022,Law,+39 0499696459
+1867,Cipriano,Segrè,cmondaini@example.com,1997-07-13,M,2022,Computer Science,0345883004
+1868,Amalia,Tomasini,rfranzese@example.com,2001-06-25,F,2024,Engineering,3356866797
+1869,Pierangelo,Canetta,bargento@example.net,2002-12-26,Other,2021,Medicine,+39 0314971107
+1870,Claudio,Morandini,wsolari@example.com,2005-05-23,Other,2023,Law,3435051880
+1871,Oreste,Strangio,giulio92@example.org,1995-05-18,M,2023,Architecture,36235969805
+1872,Maria,Antonacci,melissa66@example.net,2002-11-27,F,2019,Architecture,+39 0825540241
+1873,Sabatino,Valier,vittoriamontanari@example.com,2005-10-14,Other,2019,Physics,+39 05470250372
+1874,Margherita,Paoletti,uberto16@example.org,2003-03-10,Other,2023,Economics,0934368068
+1875,Maurizio,Galvani,brennaalessio@example.org,2000-03-19,Other,2019,Mathematics,+39 077489695
+1876,Achille,Majewski,enrico77@example.com,1997-10-01,F,2024,Mathematics,320703656
+1877,Fulvio,Raimondi,giosuemarenzio@example.net,2002-09-02,Other,2023,Economics,0432946893
+1878,Coluccio,Valmarana,contrafattogabriele@example.org,2001-11-16,M,2021,Computer Science,077461707
+1879,Valeria,Sabbatini,hugo57@example.com,2000-04-04,F,2023,Architecture,04062636707
+1880,Giustino,Tamborini,daria44@example.net,2001-06-08,Other,2021,Medicine,+39 37134852937
+1881,Milena,Gritti,giuliettisalvi@example.com,1998-12-16,F,2021,Physics,0758740426
+1882,Ruggero,Nonis,mascagnicassandra@example.com,1995-05-25,Other,2023,Economics,042641157
+1883,Atenulf,Biagi,belletiniantonietta@example.com,2003-02-25,Other,2021,Computer Science,+39 3886565824
+1884,Massimo,Gottardi,filippa65@example.org,2002-01-21,F,2023,Physics,377223266
+1885,Sophia,Barese,rosario09@example.net,2001-06-04,M,2024,Economics,+39 0187034951
+1886,Cecilia,Tassoni,fmazzocchi@example.org,2004-01-27,Other,2023,Computer Science,+39 33958374614
+1887,Ruggiero,Sagredo,gcaboto@example.net,1998-03-20,F,2019,Physics,08747047968
+1888,Valeria,Comeriato,palmisanolara@example.org,2000-09-01,M,2021,Economics,0734599502
+1889,Iolanda,Giannini,adamoesposito@example.net,1996-06-26,Other,2021,Economics,+39 08616405432
+1890,Ermanno,Boitani,arsenio51@example.org,2004-08-14,F,2019,Mathematics,+39 0835660477
+1891,Giampaolo,Villarosa,grisonirodolfo@example.net,2001-10-09,M,2023,Physics,038247442
+1892,Marcantonio,Iacovelli,claudio02@example.net,2002-05-23,F,2021,Physics,+39 32987351867
+1893,Sante,Marazzi,fischetticarlo@example.org,1997-12-06,Other,2020,Architecture,0283025856
+1894,Martina,Merisi,neccigiacobbe@example.net,1997-01-10,Other,2019,Law,3518217895
+1895,Paloma,Tresoldi,isa12@example.net,1995-12-12,M,2023,Physics,0573581679
+1896,Giampiero,Vanvitelli,silviacagnin@example.net,2004-05-23,F,2022,Medicine,+39 056489180
+1897,Vito,Bocelli,stefania63@example.com,1997-09-01,Other,2022,Physics,+39 36892421993
+1898,Mariana,Berlusconi,dovaraazeglio@example.net,1997-05-13,Other,2024,Law,0373734116
+1899,Gabriele,Gravina,montanellitonia@example.net,1995-08-11,Other,2021,Mathematics,058630153
+1900,Atenulf,Martucci,agostino77@example.net,1995-08-04,M,2022,Medicine,+39 33610965957
+1901,Pier,Righi,luiginamarino@example.com,2000-05-04,F,2022,Engineering,0344829919
+1902,Sole,Interiano,eraldo06@example.com,1999-04-05,Other,2024,Medicine,+39 3711910616
+1903,Alderano,Biagiotti,ermesgreggio@example.org,2000-04-27,F,2020,Medicine,+39 073482682
+1904,Emma,Tarchetti,etta62@example.net,1995-02-18,F,2022,Medicine,3777996207
+1905,Antonina,Brichese,amaldimatteo@example.net,2002-08-11,F,2023,Computer Science,+39 0364572280
+1906,Ermenegildo,Combi,belletinifabia@example.net,1996-02-03,Other,2024,Law,37348597231
+1907,Ennio,Nibali,malacarnemario@example.org,2005-09-21,F,2023,Economics,+39 0573802860
+1908,Ivo,Viola,dovaramorena@example.org,1998-10-04,F,2021,Mathematics,01236547460
+1909,Letizia,Ariasso,susanna18@example.net,1997-11-11,Other,2023,Medicine,07736430156
+1910,Olga,Chindamo,ubertozaccardo@example.com,2000-03-03,Other,2024,Engineering,343656993
+1911,Ottavio,Bernardi,iceri@example.net,2003-03-27,Other,2023,Engineering,+39 3500113867
+1912,Rita,Lerner,wbottaro@example.net,2000-10-30,F,2024,Physics,+39 04328035183
+1913,Annalisa,Disdero,livio19@example.net,1998-07-07,Other,2019,Computer Science,+39 0521790537
+1914,Annamaria,Giradello,tonia16@example.com,2004-04-29,M,2019,Medicine,+39 3518095327
+1915,Ornella,Viviani,stefani88@example.com,1996-02-05,Other,2019,Architecture,3777562928
+1916,Sylvia,Cundari,letiziavalguarnera@example.org,1998-12-10,M,2024,Economics,+39 0884323538
+1917,Uberto,Mozart,uungaretti@example.com,1997-10-28,M,2019,Computer Science,08256780948
+1918,Giancarlo,Sokolov,livia49@example.com,2001-12-12,M,2019,Engineering,0574213535
+1919,Viridiana,Murialdo,cecilia28@example.net,2005-08-29,Other,2024,Mathematics,05358741182
+1920,Pomponio,Ruffini,maria11@example.net,2002-12-10,M,2019,Physics,07614534951
+1921,Marisa,Odescalchi,hmattarella@example.net,1999-03-20,Other,2024,Physics,077489630
+1922,Maurizio,Terragni,augustocapone@example.com,2005-01-18,M,2024,Physics,+39 331101597
+1923,Hugo,Collodi,venanciolollobrigida@example.net,1997-11-03,F,2022,Mathematics,+39 0559276686
+1924,Filippa,Bembo,tognazziamico@example.com,2002-03-01,F,2021,Medicine,+39 38833480133
+1925,Nico,Trombetta,vpiccinni@example.com,2002-10-06,Other,2021,Economics,+39 3505554463
+1926,Bettina,Cossiga,nbarzini@example.com,1996-10-25,M,2021,Computer Science,37346272034
+1927,Eleanora,Boaga,correrjolanda@example.net,1999-04-17,F,2021,Computer Science,073572850
+1928,Tiziana,Novaro,licia38@example.org,1997-11-23,F,2020,Architecture,+39 337775582
+1929,Orlando,Fagiani,nguinizzelli@example.net,1995-10-12,F,2020,Medicine,0732784468
+1930,Cristina,Argento,fmunari@example.net,1996-12-31,Other,2022,Mathematics,+39 0975817751
+1931,Antonina,Lerner,cipriano49@example.org,1996-08-12,Other,2022,Engineering,042916498
+1932,Ugo,Morandi,clanfranchi@example.com,2001-11-19,Other,2019,Architecture,0583659075
+1933,Leopoldo,Iannelli,ettamarrone@example.org,2003-01-09,F,2019,Computer Science,090771569
+1934,Liliana,Acerbi,marissa90@example.com,1995-10-26,M,2023,Economics,37153415397
+1935,Delfino,Berengario,capecchidelfino@example.com,2003-09-19,F,2019,Architecture,078973494
+1936,Pierina,Iacovelli,lchiesa@example.com,1996-09-01,Other,2024,Computer Science,07985641344
+1937,Cesare,Persico,teresa57@example.org,2005-06-18,M,2024,Medicine,0372328558
+1938,Romana,Muratori,fmanzoni@example.com,1997-12-27,M,2024,Law,+39 331660284
+1939,Piergiorgio,Detti,giampaolomarangoni@example.com,2005-02-22,F,2023,Computer Science,+39 05470714617
+1940,Gemma,Stefanelli,jacopocatenazzi@example.net,2000-10-12,Other,2022,Architecture,38559508346
+1941,Amleto,Castiglione,masprucci@example.net,1999-11-22,F,2024,Mathematics,033101759
+1942,Maria,Campano,ybarberini@example.com,2001-01-21,M,2019,Medicine,0941078695
+1943,Giulia,Cainero,hcrespi@example.net,2005-09-13,Other,2022,Mathematics,09423896733
+1944,Monica,Renzi,xgiulietti@example.net,2001-05-12,Other,2021,Law,3688960702
+1945,Vittorio,Varano,grecobresciani@example.org,2002-08-24,F,2022,Computer Science,+39 3905139013
+1946,Claudia,Scialpi,ezio74@example.net,2002-02-02,Other,2019,Law,+39 0771635797
+1947,Griselda,Interminelli,ferrazziirma@example.net,2000-12-29,F,2019,Architecture,+39 3350735650
+1948,Ubaldo,Draghi,filippo63@example.net,2003-07-12,F,2024,Engineering,3929412886
+1949,Camillo,Ceci,gabrieledellucci@example.org,1996-12-24,Other,2019,Medicine,3515252618
+1950,Antonella,Comencini,paloma94@example.com,2002-05-30,M,2021,Medicine,0782446535
+1951,Hugo,Luciani,capecchiumberto@example.org,2005-01-19,M,2024,Law,0313673802
+1952,Geronimo,Viola,gaglianorenzo@example.net,2000-06-15,M,2024,Architecture,0881418476
+1953,Germana,Chindamo,alphonsborrani@example.com,2003-03-31,M,2020,Computer Science,+39 042535401
+1954,Rembrandt,Doglioni,ottavioamato@example.org,1997-03-01,M,2024,Engineering,+39 087476477
+1955,Pierpaolo,Soranzo,icanova@example.org,2000-06-26,F,2019,Economics,0629507672
+1956,Cesare,Tarantino,ansaldolombardo@example.net,2000-08-08,Other,2022,Computer Science,092304186
+1957,Gianluca,Cutrufo,pmalpighi@example.com,1995-06-01,F,2019,Law,0519674190
+1958,Luigi,Gianetti,pederivamercedes@example.com,2003-11-01,Other,2019,Medicine,+39 3779970341
+1959,Isa,Salieri,castioniamanda@example.org,1996-04-29,M,2024,Architecture,0923913687
+1960,Agostino,Scamarcio,federico15@example.org,2005-07-17,Other,2023,Physics,+39 0965362520
+1961,Federico,Carfagna,jasmundo@example.net,2003-04-24,Other,2020,Mathematics,058748029
+1962,Martina,Pacelli,mariatencalla@example.com,1995-06-01,Other,2020,Architecture,+39 3399106571
+1963,Sante,Matteotti,giosue69@example.org,2002-05-02,M,2022,Computer Science,034502140
+1964,Alessia,Gottardi,calogeromontalcini@example.com,1997-09-21,Other,2024,Physics,09229035917
+1965,Biagio,Speri,ferraboscoamedeo@example.com,1995-02-28,M,2024,Computer Science,0862709416
+1966,Adelmo,Monicelli,perinigiosue@example.net,2005-02-22,F,2019,Architecture,+39 32089533781
+1967,Maria,Volterra,dpininfarina@example.com,2001-11-08,M,2023,Mathematics,37300643493
+1968,Rosaria,Bottaro,cginese@example.org,2004-03-03,M,2019,Architecture,+39 0414967575
+1969,Melina,Abatantuono,alessandra48@example.org,2001-09-03,Other,2020,Mathematics,36673181504
+1970,Ettore,Sordi,santoriocarolina@example.net,2004-01-09,M,2022,Law,397947611
+1971,Saverio,Serraglio,cmartinelli@example.com,2004-02-06,Other,2024,Medicine,3375657282
+1972,Osvaldo,Foà,tonino54@example.net,1998-08-21,M,2024,Physics,+39 32039098486
+1973,Agostino,Ritacca,pfaggiani@example.net,1998-08-10,M,2019,Physics,01873826807
+1974,Veronica,Saraceno,dpanatta@example.org,1998-10-06,M,2019,Economics,+39 0925962637
+1975,Tiziana,Ruggeri,brescianiarsenio@example.com,1996-08-01,F,2020,Law,+39 058512896
+1976,Fortunata,Balbo,pvecellio@example.org,2001-03-16,M,2022,Engineering,042623330
+1977,Dina,Giacometti,hugo60@example.com,2005-05-19,Other,2019,Physics,+39 37776943092
+1978,Franco,Morrocco,zvanvitelli@example.com,1996-02-14,Other,2023,Medicine,+39 0965412850
+1979,Amedeo,Pasolini,giosue88@example.com,2003-09-21,M,2019,Architecture,0835753112
+1980,Milo,Nibali,emilio80@example.com,1995-11-27,M,2019,Physics,+39 37837642508
+1981,Sonia,Rapisardi,zvercelloni@example.org,2005-05-21,M,2024,Economics,+39 016339221
+1982,Santino,Baracca,modugnoannalisa@example.com,1999-09-01,Other,2022,Physics,35003992892
+1983,Valeria,Traversa,zfioravanti@example.net,1997-04-24,M,2024,Economics,+39 0502495629
+1984,Ottone,Mastandrea,damiano60@example.org,2000-11-12,F,2022,Engineering,+39 320288807
+1985,Luigi,Bossi,endrizzivincentio@example.com,2005-07-09,M,2023,Computer Science,057512022
+1986,Lidia,Stefanelli,lazzaro54@example.org,2001-09-08,M,2024,Architecture,0535879216
+1987,Pierluigi,Cheda,pmezzetta@example.net,2001-11-11,M,2024,Economics,+39 3281526974
+1988,Raffaella,Berengario,stellapezzali@example.org,1998-11-25,F,2019,Engineering,0835548338
+1989,Silvio,Civaschi,gloriavitturi@example.org,1997-02-25,M,2023,Mathematics,0835060147
+1990,Gianmarco,Chindamo,espanevello@example.com,2001-12-10,F,2023,Engineering,0862197010
+1991,Annunziata,Righi,qsoranzo@example.org,2000-03-16,Other,2024,Engineering,+39 351325192
+1992,Sandra,Zanazzo,amalianiscoromni@example.org,1998-02-06,M,2020,Mathematics,+39 0445297049
+1993,Massimiliano,Togliatti,carlacamiscione@example.com,2003-12-07,M,2024,Architecture,38251163919
+1994,Ezio,Antonioni,dmontessori@example.com,2000-07-30,M,2020,Computer Science,+39 38042487322
+1995,Mattia,Bottaro,grecabonatti@example.org,1995-08-10,Other,2021,Economics,33197736724
+1996,Franco,Marrone,elisamoschino@example.com,1997-05-08,F,2021,Law,08827296516
+1997,Marcella,Martucci,vincenzatravaglia@example.net,2001-12-01,F,2019,Mathematics,+39 3777299038
+1998,Eva,Malenchini,landosemitecolo@example.net,2003-04-21,M,2023,Physics,377600094
+1999,Piero,Nolcini,egeraci@example.com,1996-10-09,M,2022,Mathematics,+39 0543266224
+2000,Amedeo,Galvani,dgianetti@example.net,1995-10-18,M,2024,Architecture,+39 340401527
+2001,Jolanda,Carli,lfallaci@example.com,2001-08-24,Other,2021,Medicine,373147569
+2002,Emma,Bodoni,dino93@example.org,1997-03-25,Other,2024,Law,0998474229
+2003,Piermaria,Prada,zsinisi@example.org,1997-07-31,M,2021,Engineering,0499022627
+2004,Patrizio,Mocenigo,bataglialiana@example.org,1996-02-06,M,2024,Medicine,+39 09749090046
+2005,Baldassare,Mazzacurati,ennio78@example.com,2004-10-03,M,2022,Engineering,+39 370355404
+2006,Delfino,Piccio,ucolletti@example.net,1995-10-29,F,2023,Architecture,+39 3456754933
+2007,Giulietta,Piccinni,lernerlucio@example.org,1995-08-11,F,2020,Engineering,+39 3805287837
+2008,Gionata,Torlonia,gangemigioffre@example.org,2005-05-28,Other,2022,Physics,0454533024
+2009,Ciro,Endrizzi,landosilvestri@example.com,1999-05-06,F,2020,Architecture,+39 351798537
+2010,Gioacchino,Giammusso,antonello51@example.com,2003-01-27,M,2024,Law,+39 0353251075
+2011,Manuel,Udinesi,zbernini@example.net,2005-12-09,F,2020,Law,35170422461
+2012,Bernardo,Crisafulli,paoletta51@example.org,1996-06-05,M,2024,Computer Science,045807819
+2013,Priscilla,Musatti,neccilauretta@example.net,1998-02-23,M,2019,Architecture,+39 3434941977
+2014,Sole,Mazzocchi,stefano16@example.com,2000-02-22,F,2020,Law,+39 04082463012
+2015,Rosina,Borrani,victoria63@example.com,1997-06-19,F,2023,Physics,+39 0122076152
+2016,Arsenio,Mazzocchi,ztasca@example.com,2003-11-08,Other,2023,Physics,0963771430
+2017,Toni,Basso,cantimoriantonello@example.org,2001-06-25,Other,2020,Mathematics,3226103928
+2018,Adele,Fogazzaro,lollobrigidanicoletta@example.com,1999-08-14,Other,2022,Engineering,+39 07138816881
+2019,Vincenzo,Nitti,wbeccheria@example.net,2001-08-20,F,2022,Economics,+39 3349656887
+2020,Federigo,Trevisani,ammanitisante@example.org,1995-03-01,Other,2022,Engineering,037508147
+2021,Roman,Fracci,pierpaolo40@example.com,1997-10-12,F,2022,Engineering,+39 34308306981
+2022,Eva,Gualtieri,ippazio98@example.org,2004-12-31,Other,2020,Computer Science,0789146746
+2023,Vincentio,Tosto,xsalata@example.org,1999-09-08,M,2019,Architecture,32271164509
+2024,Natalia,Ossola,tfogazzaro@example.org,2003-03-24,Other,2019,Medicine,+39 086207392
+2025,Donato,Necci,pomponio53@example.org,2000-12-15,F,2022,Mathematics,36877303171
+2026,Carla,Curiel,xcanil@example.com,2000-01-28,F,2020,Mathematics,3372012404
+2027,Martino,Micheletti,bevilacquamassimo@example.com,2001-04-06,M,2024,Medicine,+39 08650998363
+2028,Umberto,Toninelli,tchinnici@example.com,2005-08-26,M,2020,Law,+39 073130343
+2029,Alphons,Baggio,madernogianfranco@example.com,1998-04-26,M,2024,Mathematics,+39 09844930719
+2030,Annunziata,Pontecorvo,greco66@example.org,1995-03-07,F,2024,Economics,362351896
+2031,Martino,Costanzi,omonaco@example.com,1996-10-24,Other,2022,Computer Science,+39 01122302306
+2032,Luciana,Scialpi,lcamicione@example.com,2005-12-13,F,2022,Physics,+39 333589041
+2033,Martino,Bonanno,bpinamonte@example.org,2004-10-20,Other,2022,Physics,+39 37782392749
+2034,Amico,Volta,aferrante@example.org,2003-11-10,F,2024,Architecture,03647695842
+2035,Alberto,Collodi,nicolettaguidotti@example.net,2002-11-23,Other,2019,Mathematics,+39 05088631331
+2036,Leonardo,Ovadia,gemitobenito@example.org,1999-04-26,Other,2021,Computer Science,+39 363266914
+2037,Gemma,Pizziol,pasquacalcedonio@example.org,1998-04-29,F,2021,Engineering,0783189116
+2038,Flavia,Cocci,liliana76@example.net,2003-11-01,Other,2019,Law,+39 0544103411
+2039,Margherita,Bonanno,capuanasole@example.net,2003-04-02,M,2023,Law,+39 05640513219
+2040,Gemma,Accardo,lorenzo70@example.net,2004-12-16,M,2019,Medicine,07370940618
+2041,Roman,Troisi,bartolomeoargenti@example.org,1999-02-06,F,2023,Computer Science,+39 052256457
+2042,Roman,Mondadori,yioppi@example.org,1999-02-06,F,2020,Mathematics,34240337490
+2043,Claudia,Giacometti,concettacanetta@example.net,2001-04-15,Other,2020,Physics,+39 0731941261
+2044,Roberta,Pavarotti,garzonifabio@example.com,1998-10-03,M,2023,Mathematics,0583318056
+2045,Calogero,Barcella,avogadrovittorio@example.net,2002-04-12,F,2024,Engineering,35195461230
+2046,Osvaldo,Lussu,binaghihugo@example.com,2003-06-12,Other,2020,Law,37168679498
+2047,Giosuè,Traetta,schicchialberico@example.net,1998-12-15,F,2023,Medicine,+39 073410077
+2048,Renzo,Speri,fiammasolimena@example.com,1998-02-09,M,2019,Law,096333078
+2049,Valeria,Borgia,kcanetta@example.net,1998-11-15,F,2022,Mathematics,377700490
+2050,Graziano,Luciani,calogero55@example.net,2000-04-09,Other,2023,Economics,07764333895
+2051,Nico,Cutrufo,antonellacantimori@example.com,2000-01-26,Other,2021,Mathematics,+39 3973353009
+2052,Oreste,Piovani,giampaolo61@example.net,1997-02-10,F,2019,Mathematics,3520731736
+2053,Guarino,Toldo,mcorcos@example.net,1999-05-20,M,2021,Mathematics,3534865396
+2054,Angelica,Sanguineti,gulottaiolanda@example.org,1996-03-23,M,2021,Mathematics,+39 0535931797
+2055,Puccio,Albertini,mirco81@example.com,2002-10-26,M,2022,Physics,+39 3793579212
+2056,Martino,Armellini,nvolterra@example.org,2004-10-23,M,2023,Computer Science,3494646390
+2057,Laureano,Mondadori,sebastiano03@example.net,1998-04-15,F,2024,Physics,+39 0502718665
+2058,Dino,Bersani,alfio92@example.com,2000-04-25,F,2022,Architecture,+39 01101101511
+2059,Rossana,Savorgnan,annamariaguglielmi@example.com,2003-04-10,Other,2019,Economics,+39 036413008
+2060,Virgilio,Marcacci,wberengario@example.net,1997-02-13,M,2019,Engineering,0823233104
+2061,Silvio,Schiaparelli,elianapontecorvo@example.com,2004-05-12,Other,2024,Law,342619221
+2062,Alessandro,Polani,luisabragadin@example.net,1999-08-14,Other,2021,Law,377341761
+2063,Ermanno,Faugno,wiacobucci@example.org,2000-06-14,Other,2024,Architecture,0975368357
+2064,Raffaellino,Legnante,gorienrico@example.org,2000-02-19,F,2023,Physics,+39 3859325287
+2065,Claudio,Dulbecco,dgiunti@example.net,2005-01-27,F,2020,Economics,09749952224
+2066,Giuliano,Manzoni,maria36@example.net,1997-07-17,F,2021,Economics,086511143
+2067,Pompeo,Gucci,traviaalfio@example.com,2003-08-19,M,2020,Law,0823155592
+2068,Melina,Sommaruga,kberlusconi@example.com,1998-03-10,F,2020,Physics,+39 361204637
+2069,Piergiuseppe,Emo,upetralli@example.org,2002-12-25,Other,2021,Physics,+39 037135841
+2070,Donna,Mezzetta,flavia99@example.net,2005-11-30,M,2024,Physics,07937939595
+2071,Baldassare,Zecchini,giovannisalvini@example.com,1996-10-22,M,2019,Computer Science,+39 0191736702
+2072,Michelangelo,Perozzo,gricciardi@example.org,1998-07-20,Other,2020,Architecture,+39 058784233

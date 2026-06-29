@@ -1,0 +1,21 @@
+course_id,course_code,course_name,department,credits
+1,CS101,Introduction to Programming,Computer Science,6
+2,CS201,Data Structures,Computer Science,6
+3,CS301,Database Systems,Computer Science,6
+4,CS401,Machine Learning,Computer Science,6
+5,CS501,Computer Networks,Computer Science,6
+6,MA101,Calculus I,Mathematics,6
+7,MA201,Linear Algebra,Mathematics,6
+8,MA301,Statistics,Mathematics,6
+9,PH101,Classical Mechanics,Physics,6
+10,PH201,Electromagnetism,Physics,6
+11,EN101,Structural Engineering,Engineering,6
+12,EN201,Thermodynamics,Engineering,6
+13,EC101,Microeconomics,Economics,6
+14,EC201,Macroeconomics,Economics,6
+15,LW101,Introduction to Law,Law,6
+16,ME101,Human Anatomy,Medicine,6
+17,AR101,Architectural Design,Architecture,6
+18,CS601,Software Engineering,Computer Science,6
+19,MA401,Discrete Mathematics,Mathematics,6
+20,PH301,Quantum Mechanics,Physics,6
